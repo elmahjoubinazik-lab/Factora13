@@ -1,0 +1,39 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "The first drug like Ozempic came from this lizard's venom."
+  ]
+ },
+ {
+  "scene": "gut",
+  "text": [
+   "Your gut already makes a hormone called GLP-1 after you eat. It tells your brain you're full, and helps control blood sugar."
+  ]
+ },
+ {
+  "scene": "fade",
+  "text": [
+   "The problem? Your body destroys it in about two minutes."
+  ]
+ },
+ {
+  "scene": "venom",
+  "text": [
+   "In the early nineties, a scientist found a look-alike in Gila monster venom... and it lasted for hours."
+  ]
+ },
+ {
+  "scene": "week",
+  "text": [
+   "It became the first GLP-1 drug in two thousand five. Today's versions last about a week."
+  ]
+ },
+ {
+  "scene": "end",
+  "text": [
+   "So next time you hear \"Ozempic\"... think of this lizard."
+  ],
+  "pause": 0.4
+ }
+]

@@ -1,0 +1,71 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "finish": "photo",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4)",
+  "max_pause": 0.3
+ },
+ "theme": "why",
+ "ai_generated": true,
+ "test": "S2-duree-30-35s",
+ "runway_music_task": "9be53baf-8300-4ed0-9d00-241e2689ed6e",
+ "title": "A Lizard Led to Drugs Like Ozempic 🦎",
+ "short_title": "A Lizard Led to Drugs Like Ozempic 🦎",
+ "title_options": [
+  "A Lizard Led to Drugs Like Ozempic 🦎",
+  "Your Gut Makes Its Own Ozempic 🤯",
+  "Ozempic's Story Starts With a Lizard 🦎"
+ ],
+ "hashtags": [
+  "#ozempic",
+  "#glp1",
+  "#gilamonster"
+ ],
+ "seo_intro": "How did a lizard lead to GLP-1 drugs like Ozempic? Your gut makes GLP-1 after meals, but the body breaks it down in about 2 minutes.\nA longer-lasting look-alike found in Gila monster venom (exendin-4) became exenatide, the first GLP-1 drug, approved in 2005; today's versions last about a week.",
+ "related": [
+  "IRl4HGDMvr0",
+  "ymTHFVe6oNg",
+  "Z81hQPpo0zw"
+ ],
+ "sources_text": "Eng J. et al., Journal of Biological Chemistry, 1992 (isolation of exendin-4 from Gila monster venom); Holst J.J., Physiological Reviews, 2007 (GLP-1 physiology; native GLP-1 is degraded by DPP-4 within about 2 minutes); Drucker D.J., Cell Metabolism, 2018 (GLP-1 discovery and drugs); U.S. FDA, 2005 (approval of exenatide, Byetta, for type 2 diabetes); Lau J. et al., Journal of Medicinal Chemistry, 2015 (semaglutide, engineered from human GLP-1, half-life of about one week). Semaglutide is not made from lizard venom: exenatide, the first drug of this class, came from it.",
+ "disclaimer": "Illustrations created with AI tools (simplified diagrams). Synthetic voice and AI-generated music. For information only, not medical advice. Ozempic is a trademark of its owner; this video is not affiliated with or sponsored by any drug maker.",
+ "comment": "Would you have guessed a lizard? 🦎👇",
+ "tags": [
+  "ozempic",
+  "glp-1",
+  "glp1",
+  "gila monster",
+  "gila monster ozempic",
+  "how does ozempic work",
+  "what is glp-1",
+  "semaglutide",
+  "exenatide",
+  "exendin-4",
+  "ozempic lizard",
+  "weight loss drugs science",
+  "factora",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "The first drug like Ozempic came from a lizard 🦎 Your gut makes a hormone called GLP-1 after meals: it tells your brain you're full and helps control blood sugar. But your body destroys it in about 2 minutes. In 1992, a scientist described a longer-lasting look-alike from Gila monster venom. It became the first GLP-1 drug in 2005. Today's versions last about a week.\n\nWould you have guessed a lizard? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "The first drug like Ozempic came from a lizard 🦎 Your gut makes a hormone called GLP-1 after meals: it tells your brain you're full and helps control blood sugar. But your body destroys it in about 2 minutes. In 1992, a scientist described a longer-lasting look-alike from Gila monster venom. It became the first GLP-1 drug in 2005. Today's versions last about a week.\n\nWould you have guessed a lizard? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #science #didyouknow #learnoninstagram",
+ "facebook_text": "The first drug like Ozempic came from a lizard 🦎 Your gut makes a hormone called GLP-1 after meals: it tells your brain you're full and helps control blood sugar. But your body destroys it in about 2 minutes. In 1992, a scientist described a longer-lasting look-alike from Gila monster venom. It became the first GLP-1 drug in 2005. Today's versions last about a week.\n\nWould you have guessed a lizard? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #gilamonster",
+ "x_text": "The first drug like Ozempic came from a lizard 🦎\n\nYour gut's GLP-1 hormone breaks down in ~2 minutes. A look-alike in Gila monster venom lasted hours, and became the first GLP-1 drug in 2005.\n\nWould you have guessed? #glp1 #ozempic",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<id>"
+}
