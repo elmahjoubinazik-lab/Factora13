@@ -1,0 +1,71 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "finish": "photo",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4)",
+  "max_pause": 0.22
+ },
+ "theme": "why",
+ "ai_generated": true,
+ "test": "S2-duree-30-35s",
+ "runway_music_task": "1123a7fa-70bd-48ac-b436-8b24561c9335",
+ "title": "How Ozempic Really Works 💉",
+ "short_title": "How Ozempic Really Works 💉",
+ "title_options": [
+  "How Ozempic Really Works 💉",
+  "Ozempic Doesn't Burn Fat 💉",
+  "Ozempic Copies Your Own Hormone 🤯"
+ ],
+ "hashtags": [
+  "#ozempic",
+  "#glp1",
+  "#weightloss"
+ ],
+ "seo_intro": "How does Ozempic work? It doesn't burn fat: semaglutide copies GLP-1, a gut hormone that tells your brain you're full, slows your stomach and helps lower blood sugar.\nNatural GLP-1 is destroyed in about 2 minutes; the drug lasts about a week, so the \"I'm full\" signal stays on. Ozempic is approved for type 2 diabetes; Wegovy (same molecule, higher dose) for weight management.",
+ "related": [
+  "IRl4HGDMvr0",
+  "ymTHFVe6oNg",
+  "Z81hQPpo0zw"
+ ],
+ "sources_text": "Drucker D.J., Cell Metabolism, 2018 (GLP-1 physiology and GLP-1 receptor agonists: satiety, gastric emptying, glucose-dependent insulin release); Holst J.J., Physiological Reviews, 2007 (native GLP-1 is degraded by the enzyme DPP-4 within about 2 minutes); Lau J. et al., Journal of Medicinal Chemistry, 2015 (semaglutide: half-life of about one week, once-weekly dosing); Wilding J.P.H. et al., New England Journal of Medicine, 2021 (STEP 1 trial: gastrointestinal side effects such as nausea are the most common); Wilding J.P.H. et al., Diabetes, Obesity and Metabolism, 2022 (weight regain after stopping semaglutide); U.S. FDA labels for Ozempic (type 2 diabetes) and Wegovy (chronic weight management).",
+ "disclaimer": "Illustrations created with AI tools (simplified diagrams). Synthetic voice and AI-generated music. For information only, not medical advice: these medicines require a prescription and medical follow-up. Ozempic and Wegovy are trademarks of their owner; this video is not affiliated with or sponsored by any drug maker.",
+ "comment": "Did you know it works by turning down hunger? 💉👇",
+ "tags": [
+  "how does ozempic work",
+  "how ozempic works",
+  "ozempic",
+  "semaglutide",
+  "glp-1",
+  "glp1",
+  "what is glp-1",
+  "ozempic explained",
+  "ozempic side effects",
+  "wegovy",
+  "weight loss drugs",
+  "does ozempic burn fat",
+  "factora",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "Ozempic doesn't burn fat 💉 It copies GLP-1, a hormone your gut releases after meals. GLP-1 tells your brain you're full, slows your stomach and helps lower blood sugar, but your body destroys it in about 2 minutes. Ozempic is a lab-made version that lasts about a week, so the \"I'm full\" signal stays on. The catch: nausea is common, and when people stop, the weight often comes back.\n\nDid you know it works by turning down hunger? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "Ozempic doesn't burn fat 💉 It copies GLP-1, a hormone your gut releases after meals. GLP-1 tells your brain you're full, slows your stomach and helps lower blood sugar, but your body destroys it in about 2 minutes. Ozempic is a lab-made version that lasts about a week, so the \"I'm full\" signal stays on. The catch: nausea is common, and when people stop, the weight often comes back.\n\nDid you know it works by turning down hunger? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #science #didyouknow #learnoninstagram",
+ "facebook_text": "Ozempic doesn't burn fat 💉 It copies GLP-1, a hormone your gut releases after meals. GLP-1 tells your brain you're full, slows your stomach and helps lower blood sugar, but your body destroys it in about 2 minutes. Ozempic is a lab-made version that lasts about a week, so the \"I'm full\" signal stays on. The catch: nausea is common, and when people stop, the weight often comes back.\n\nDid you know it works by turning down hunger? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#ozempic #glp1 #weightloss",
+ "x_text": "Ozempic doesn't burn fat 💉\n\nIt copies GLP-1, a gut hormone that says \"you're full\". Your body destroys GLP-1 in ~2 minutes; Ozempic lasts ~a week.\n\nIt turns down hunger. #ozempic #glp1",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<id>"
+}

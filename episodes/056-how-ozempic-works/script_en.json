@@ -1,0 +1,44 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "Ozempic doesn't burn fat. It copies a hormone your gut already makes."
+  ]
+ },
+ {
+  "scene": "gut",
+  "text": [
+   "After you eat, your gut releases GLP-1. It tells your brain: you're full."
+  ]
+ },
+ {
+  "scene": "organs",
+  "text": [
+   "It also slows your stomach, and helps lower blood sugar."
+  ]
+ },
+ {
+  "scene": "fade",
+  "text": [
+   "But your body destroys GLP-1 in about two minutes."
+  ]
+ },
+ {
+  "scene": "week",
+  "text": [
+   "Ozempic is a lab-made copy that lasts a whole week, so the \"I'm full\" signal stays on."
+  ]
+ },
+ {
+  "scene": "catch",
+  "text": [
+   "The catch: nausea is common, and when people stop, the weight often comes back."
+  ]
+ },
+ {
+  "scene": "end",
+  "text": [
+   "It doesn't burn fat. It turns down hunger."
+  ]
+ }
+]

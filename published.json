@@ -1387,7 +1387,29 @@
    "publication_conseillee": "lundi 30 nov, 18h30 New York",
    "thumbnail_check": "liens YouTube inchangés après 2 envois : à vérifier dans Studio",
    "playlist_item": true,
-   "cover": "OZEMPIC + THIS LIZARD / WHAT'S THE LINK?"
+   "cover": "OZEMPIC + THIS LIZARD / WHAT'S THE LINK?",
+   "remplace_par": "z_1vHzuQwd4 (ép. 056, demande de Nazik : pas de lézard) — reste privé, ne pas publier"
+  },
+  {
+   "episode": "056",
+   "topic": "How Ozempic Really Works (GLP-1 copié : satiété, estomac plus lent, glycémie ; GLP-1 naturel ~2 min vs ~1 semaine ; nausée, reprise de poids à l'arrêt)",
+   "dir": "episodes/056-how-ozempic-works",
+   "date": "2026-11-28",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": "z_1vHzuQwd4",
+   "status": "private",
+   "playlist": "why",
+   "thumbnail_set": false,
+   "urls": {
+    "short": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/bde4d46bfb96f62d1097748b591e32934599562a/ep056/how-ozempic-really-works.mp4",
+    "short_cover": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/bde4d46bfb96f62d1097748b591e32934599562a/ep056/short_cover.jpg",
+    "short_cover_yt": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/bde4d46bfb96f62d1097748b591e32934599562a/ep056/short_cover_yt.jpg"
+   },
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "S2-duree-30-35s",
+   "publication_conseillee": "lundi 30 nov, 18h30 New York"
   }
  ]
 }
