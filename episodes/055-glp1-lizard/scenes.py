@@ -129,16 +129,16 @@ SCENES = dict(hook=sc_hook, gut=sc_gut, fade=sc_fade, venom=sc_venom, week=sc_we
 SHORT_SCENES = ["hook", "gut", "fade", "venom", "week", "end"]
 
 def cover(ctx):
-    """Affiche TikTok/Instagram : le monstre de Gila, « A LIZARD LED TO / DRUGS LIKE OZEMPIC », bandeau « THE GLP-1 STORY »."""
+    """Affiche TikTok/Instagram : « OZEMPIC » en très gros, « + THIS LIZARD », bandeau « WHAT'S THE LINK? »."""
     paint(ctx, load_img(os.path.join(IMG, "g_hook.png")), 0.40, 0.62, 1.30)
     scrim(ctx, 0.34, 0.62)
-    poster_text(ctx, "A LIZARD LED TO", W * 0.46, H * 0.165, 120 * U, WHITE, W * 0.80)
-    poster_text(ctx, "DRUGS LIKE", W * 0.46, H * 0.235, 130 * U, GOLD, W * 0.80)
-    poster_text(ctx, "OZEMPIC", W * 0.46, H * 0.310, 150 * U, GOLD, W * 0.80)
-    txt = "THE GLP-1 STORY"; fs = 66 * U; font(ctx, fs)
+    # Nazik (2026-11-28) : « je veux qqch qui mentionne Ozempic » → OZEMPIC d'abord, en très gros ; le lien reste une question
+    poster_text(ctx, "OZEMPIC", W * 0.46, H * 0.175, 230 * U, GOLD, W * 0.84)
+    poster_text(ctx, "+ THIS LIZARD", W * 0.46, H * 0.270, 130 * U, WHITE, W * 0.80)
+    txt = "WHAT'S THE LINK?"; fs = 74 * U; font(ctx, fs)
     if ctx.text_extents(txt).width > W * 0.74: fs *= W * 0.74 / ctx.text_extents(txt).width; font(ctx, fs)
     w_ = ctx.text_extents(txt).width + 80 * U; h_ = fs * 1.9; y_ = H * 0.775
     glow(ctx, W * 0.46, y_, w_ * 0.6, GREEN, 0.30)
     rrect(ctx, W * 0.46 - w_ / 2, y_ - h_ / 2, w_, h_, h_ / 2); rgba(ctx, GREEN, 0.97); ctx.fill()
     text(ctx, txt, W * 0.46, y_, fs, DARK)
-    tag(ctx, y=0.375)
+    tag(ctx, y=0.330)

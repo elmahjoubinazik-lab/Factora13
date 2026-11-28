@@ -1375,16 +1375,19 @@
    "short_id": "cmJyZJ3Uh0I",
    "status": "private",
    "playlist": "why",
-   "thumbnail_set": false,
+   "thumbnail_set": true,
    "urls": {
     "short": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/a80ed682ce0f956887e0f07c5de3d1baac10c80c/ep055/a-lizard-led-to-drugs-like-ozempic.mp4",
-    "short_cover": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/a80ed682ce0f956887e0f07c5de3d1baac10c80c/ep055/short_cover.jpg",
-    "short_cover_yt": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/a80ed682ce0f956887e0f07c5de3d1baac10c80c/ep055/short_cover_yt.jpg"
+    "short_cover": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/aaf7c771cee5181571c6fe27801de9d39919496f/ep055/short_cover.jpg",
+    "short_cover_yt": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/aaf7c771cee5181571c6fe27801de9d39919496f/ep055/short_cover_yt.jpg"
    },
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-30-35s",
-   "publication_conseillee": "lundi 30 nov, 18h30 New York"
+   "publication_conseillee": "lundi 30 nov, 18h30 New York",
+   "thumbnail_check": "liens YouTube inchangés après 2 envois : à vérifier dans Studio",
+   "playlist_item": true,
+   "cover": "OZEMPIC + THIS LIZARD / WHAT'S THE LINK?"
   }
  ]
 }
