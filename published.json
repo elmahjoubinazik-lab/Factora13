@@ -1338,7 +1338,13 @@
    "playlist_item": true,
    "thumbnail": "C (TV OFF, BRAIN ON)",
    "comment": "à publier et épingler par Nazik après la mise en ligne",
-   "public_at": "2026-11-28T06:00:34Z"
+   "public_at": "2026-11-28T06:00:34Z",
+   "stats": {
+    "~27h": {
+     "vues": 8,
+     "source": "API 2026-11-29"
+    }
+   }
   },
   {
    "episode": "054",
@@ -1363,7 +1369,8 @@
    "playlist_item": true,
    "comment": "à publier et épingler par Nazik après le passage en public",
    "cover": "NEED THE TV TO SLEEP + 💤 / HERE'S WHY",
-   "replaced_private": "mBJdxM8Fojs (supprimé, jamais public : texte « TOO QUIET? » remplacé)"
+   "replaced_private": "mBJdxM8Fojs (supprimé, jamais public : texte « TOO QUIET? » remplacé)",
+   "publish_at": "2026-11-30T00:00:00Z (programmé par Nazik : 19 h New York le 29/11)"
   },
   {
    "episode": "055",
@@ -1398,7 +1405,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": "z_1vHzuQwd4",
-   "status": "private",
+   "status": "public",
    "playlist": "why",
    "thumbnail_set": true,
    "urls": {
@@ -1411,7 +1418,30 @@
    "test": "S2-duree-30-35s",
    "publication_conseillee": "lundi 30 nov, 18h30 New York",
    "thumbnail_check": "liens YouTube inchangés après 2 envois : à vérifier dans Studio",
-   "playlist_item": true
+   "playlist_item": true,
+   "public_at": "2026-11-28T21:11:39Z",
+   "stats": {
+    "~10h": {
+     "source": "captures Studio de Nazik (2026-11-29 08:45)",
+     "vues": 44,
+     "vues_engagees": 23,
+     "ont_continue": 78.6,
+     "ont_balaye": 21.4,
+     "trafic": {
+      "recherche_youtube": 86.4,
+      "pages_chaine": 6.8,
+      "flux_shorts": 4.6,
+      "navigation": 2.3
+     },
+     "termes_recherche": {
+      "ozempic": 15.8,
+      "how does ozempic work": 5.3,
+      "ozempic side effects": 5.3
+     },
+     "likes": 1,
+     "commentaires": 0
+    }
+   }
   }
  ]
 }
