@@ -1,0 +1,69 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "finish": "photo",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4)",
+  "max_pause": 0.22
+ },
+ "theme": "why",
+ "ai_generated": true,
+ "test": "S2-duree-30s",
+ "runway_music_task": "d6e8123a-fe4c-4862-a18d-c7bf3765c5b5",
+ "title": "10,000 Steps a Day Started as an Ad 👟",
+ "short_title": "10,000 Steps a Day Started as an Ad 👟",
+ "title_options": [
+  "10,000 Steps a Day Started as an Ad 👟",
+  "10,000 Steps Was a Marketing Slogan 👟",
+  "The Truth About 10,000 Steps a Day 👟"
+ ],
+ "hashtags": [
+  "#walking",
+  "#10000steps",
+  "#health"
+ ],
+ "seo_intro": "Where does 10,000 steps a day come from? Not from doctors: it was the name of a 1965 Japanese pedometer, the manpo-kei (\"10,000-step meter\").\nStudies later found the benefits level off around 6,000-8,000 steps a day after 60 and 8,000-10,000 for younger adults; even about 4,000 steps is linked to lower risk of early death than barely moving.",
+ "related": [
+  "z_1vHzuQwd4",
+  "IRl4HGDMvr0",
+  "Z81hQPpo0zw"
+ ],
+ "sources_text": "Lee I-M. et al., JAMA Internal Medicine, 2019 (the 10,000-step goal likely began as a marketing tool, the 1965 Japanese manpo-kei pedometer; about 4,400 steps/day linked to lower mortality vs about 2,700 in older women, leveling off near 7,500); Tudor-Locke C. & Bassett D.R., Sports Medicine, 2004 (history of the 10,000-step guideline); Paluch A.E. et al., Lancet Public Health, 2022 (15 cohorts, about 47,000 adults: mortality benefits level off at about 6,000-8,000 steps/day for adults 60+ and 8,000-10,000 for adults under 60); Banach M. et al., European Journal of Preventive Cardiology, 2023 (lower all-cause mortality starting around 4,000 steps/day). Observational studies: associations, not proof of cause. 10,000 steps is about 4-5 miles depending on stride.",
+ "disclaimer": "Illustrations created with AI tools (simplified diagram). Synthetic voice and AI-generated music. For information only, not medical advice.",
+ "comment": "How many steps did you take today? 👟👇",
+ "tags": [
+  "10000 steps a day",
+  "10k steps a day",
+  "10000 steps",
+  "where does 10000 steps come from",
+  "is 10000 steps a day necessary",
+  "how many steps a day",
+  "steps per day",
+  "walking benefits",
+  "manpo-kei",
+  "daily steps health",
+  "factora",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "10,000 steps a day wasn't invented by doctors 👟 It came from a 1965 Japanese pedometer called the manpo-kei, the \"10,000-step meter\". When scientists finally tested it, the benefits leveled off around 6,000 to 8,000 steps after 60, and 8,000 to 10,000 for younger adults. Even about 4,000 steps is linked to living longer than barely moving.\n\nHow many steps did you take today? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#10000steps #walking #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "10,000 steps a day wasn't invented by doctors 👟 It came from a 1965 Japanese pedometer called the manpo-kei, the \"10,000-step meter\". When scientists finally tested it, the benefits leveled off around 6,000 to 8,000 steps after 60, and 8,000 to 10,000 for younger adults. Even about 4,000 steps is linked to living longer than barely moving.\n\nHow many steps did you take today? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#10000steps #walking #science #didyouknow #learnoninstagram",
+ "facebook_text": "10,000 steps a day wasn't invented by doctors 👟 It came from a 1965 Japanese pedometer called the manpo-kei, the \"10,000-step meter\". When scientists finally tested it, the benefits leveled off around 6,000 to 8,000 steps after 60, and 8,000 to 10,000 for younger adults. Even about 4,000 steps is linked to living longer than barely moving.\n\nHow many steps did you take today? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice. Not medical advice.\n\n#10000steps #walking #health",
+ "x_text": "10,000 steps a day wasn't invented by doctors 👟\n\nIt was the name of a 1965 Japanese pedometer. Studies later found benefits level off around 6–8k steps after 60, 8–10k if younger.\n\nA sales slogan... almost right. #walking",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<id>"
+}
