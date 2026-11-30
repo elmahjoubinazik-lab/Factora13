@@ -125,6 +125,68 @@ def mascot(ctx, cx, cy, size, a=1.0, t=0.0):
     ctx.set_source_surface(img, -img.get_width() / 2, -img.get_height() / 2); ctx.paint_with_alpha(a)
     ctx.restore()
 
+_EMO = {}
+def _emoji(name):
+    if name not in _EMO:
+        try: _EMO[name] = cairo.ImageSurface.create_from_png(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", name))
+        except Exception: _EMO[name] = None
+    return _EMO[name]
+
+def _arrow(ctx, x0, y0, x1, y1, bend, w, col, a):
+    """Flèche épaisse et courbe (contour sombre) de (x0, y0) vers (x1, y1)."""
+    if a <= 0: return
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2; dx, dy = x1 - x0, y1 - y0
+    cx_, cy_ = mx - dy * bend, my + dx * bend
+    ang = math.atan2(y1 - cy_, x1 - cx_); hl = w * 2.6
+    bx, by = x1 - math.cos(ang) * hl * 0.8, y1 - math.sin(ang) * hl * 0.8
+    for lw, c, al in ((w + 10 * U, (0.02, 0.02, 0.06), 0.85 * a), (w, col, a)):
+        ctx.new_path(); ctx.move_to(x0, y0); ctx.curve_to(cx_, cy_, cx_, cy_, bx, by)
+        ctx.set_line_width(lw); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, c, al); ctx.stroke()
+        ex = (lw - w) / 2
+        ctx.new_path(); ctx.move_to(x1 + math.cos(ang) * ex, y1 + math.sin(ang) * ex)
+        for s_ in (1, -1):
+            ctx.line_to(x1 - math.cos(ang) * (hl + ex) + math.cos(ang + s_ * math.pi / 2) * (hl * 0.62 + ex),
+                        y1 - math.sin(ang) * (hl + ex) + math.sin(ang + s_ * math.pi / 2) * (hl * 0.62 + ex))
+        ctx.close_path(); rgba(ctx, c, al); ctx.fill()
+
+def end_card(ctx, t, d):
+    """Écran de fin systématique des Shorts (demande de Nazik, 2026-11-30) : la chouette Factora + FACTORA + signature,
+    « 👍 LIKE » avec une flèche vers le bouton J'aime (rail de droite de l'interface Shorts/TikTok) et « SUBSCRIBE 🔔 »
+    avec une flèche vers le bouton S'abonner (en bas à gauche). Par-dessus la dernière image, assombrie (jamais d'écran noir)."""
+    k0 = clamp(t / 0.35)
+    rgba(ctx, (0.01, 0.01, 0.05), 0.58 * k0); ctx.paint()
+    mk = clamp(t / 0.45); msc = ease(mk) * (1 + 0.22 * math.sin(mk * math.pi) * (1 - mk))
+    mascot(ctx, CX, H * 0.255 + 10 * U * math.sin(t * 3), 360 * U * msc, min(1.0, mk * 2), t)
+    kt = prog(t, 0.15, 0.45)
+    if kt > 0:
+        text(ctx, "FACTORA", CX + 4 * U, H * 0.392 + 5 * U, 92 * U, (0, 0, 0), 0.5 * kt)
+        text(ctx, "FACTORA", CX, H * 0.392, 92 * U, GOLD, kt)
+        text(ctx, "Think fast. Learn something amazing.", CX, H * 0.432, 36 * U, WHITE, 0.9 * kt)
+    def block(label, emoji, x, y, col, fg, k, emoji_left=True):
+        if k <= 0: return
+        sc_ = 0.6 + 0.4 * ease(k) + 0.1 * math.sin(math.pi * clamp(k))
+        ctx.save(); ctx.translate(x, y); ctx.scale(sc_, sc_)
+        font(ctx, 64 * U); tw_ = ctx.text_extents(label).width; em = _emoji(emoji); es = 92 * U
+        w_ = tw_ + es + 110 * U; h_ = 118 * U
+        glow(ctx, 0, 0, w_ * 0.7, col, 0.4 * k)
+        rrect(ctx, -w_ / 2, -h_ / 2, w_, h_, h_ / 2); rgba(ctx, col, 0.98 * k); ctx.fill()
+        ex = -w_ / 2 + 40 * U if emoji_left else w_ / 2 - 40 * U - es
+        tx = ex + es + 20 * U + tw_ / 2 if emoji_left else -w_ / 2 + 40 * U + tw_ / 2
+        text(ctx, label, tx, 0, 64 * U, fg, k)
+        if em is not None:
+            kk = es / max(em.get_width(), em.get_height())
+            ctx.save(); ctx.translate(ex, -es / 2 + (es - em.get_height() * kk) / 2); ctx.scale(kk, kk)
+            ctx.set_source_surface(em, 0, 0); ctx.paint_with_alpha(k); ctx.restore()
+        ctx.restore()
+    kl = prog(t, 0.35, 0.7); ks = prog(t, 0.7, 1.05)
+    bob = 14 * U * math.sin(t * 8)
+    # LIKE → bouton J'aime (à droite)
+    block("LIKE", "emoji_like.png", W * 0.50, H * 0.545, WHITE, (0.03, 0.03, 0.08), kl)
+    _arrow(ctx, W * 0.70, H * 0.545, W * 0.885 + bob, H * 0.585, -0.25, 22 * U, WHITE, kl)
+    # SUBSCRIBE → bouton S'abonner (en bas à gauche)
+    block("SUBSCRIBE", "emoji_bell.png", W * 0.50, H * 0.665, (0.92, 0.12, 0.12), WHITE, ks, emoji_left=False)
+    _arrow(ctx, W * 0.36, H * 0.715, W * 0.27 - bob * 0.5, H * 0.855 + bob, 0.25, 22 * U, (0.92, 0.12, 0.12), ks)
+
 def cta(ctx, t, d, line1="WANT MORE?", line2="MORE THINGS YOU NEVER NOTICED", y=None):
     """Appel à l'abonnement final (commun à toutes les vidéos) : bouton qui claque à l'écran avec rebond,
     curseur qui clique, bouton qui passe à SUBSCRIBED, cloche qui sonne, explosion de confettis.
@@ -401,6 +463,10 @@ for i, s in enumerate(segs):
 if MODE == "long" and plan[-1]["end"] - plan[-1]["start"] < 20:
     extra = 20 - (plan[-1]["end"] - plan[-1]["start"])
     pieces.append(np.zeros(int(extra * SR), np.float32)); plan[-1]["end"] += extra; t0 += extra
+ENDCARD_T0 = None
+if MODE == "short" and _cm.get("end_card", True):   # écran de fin systématique (Nazik, 2026-11-30)
+    ENDCARD_T0 = t0 + 0.15
+    pieces.append(np.zeros(int(2.4 * SR), np.float32)); plan[-1]["end"] += 2.4; t0 += 2.4
 TOTAL = t0 + 0.6
 vo = np.concatenate(pieces + [np.zeros(int(0.6 * SR), np.float32)])
 # meta « cap_hold_last » : le dernier sous-titre reste affiché jusqu'à la dernière image (fin sans image vide, ép. 044)
@@ -801,7 +867,7 @@ for f in (STILLS or range(nf)):
     ctx.save(); ctx.translate(CX + px, CY); ctx.scale(z, z); ctx.translate(-CX, -CY)
     SCENES[seg["scene"]](ctx, lt, d)
     ctx.restore()
-    for (a, b, s, wt) in seg["caps"]:
+    for (a, b, s, wt) in (seg["caps"] if ENDCARD_T0 is None or TNOW < ENDCARD_T0 else []):
         if a <= TNOW < b:
             act = None if wt is None else max([0] + [i for i, (u, v) in enumerate(wt) if u <= TNOW + 0.02])
             draw_caption(ctx, s, (TNOW - a) / max(b - a, 1e-6), act); break
@@ -810,6 +876,7 @@ for f in (STILLS or range(nf)):
     if MODE == "short" and seg is plan[0]: fade = clamp((d - lt) / _FD)   # Short : pas d'écran noir au départ
     if _NOFADE: fade = 1.0   # meta « fade » = 0 : coupes franches, jamais d'image noire (ni entre les scènes ni à la fin)
     if MODE == "short": draw_hook(ctx, 1 - prog(TNOW, 2.6, 3.2))
+    if ENDCARD_T0 is not None and TNOW >= ENDCARD_T0: end_card(ctx, TNOW - ENDCARD_T0, TOTAL - ENDCARD_T0)
     if fade < 1: ctx.set_source_rgba(0, 0, 0, 1 - fade); ctx.paint()
     surf.flush()
     ff.stdin.write(surf.get_data())

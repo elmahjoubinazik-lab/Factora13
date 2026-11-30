@@ -129,12 +129,11 @@ def sc_end(ctx, t, d):
     T = S0("end") + t
     still(ctx, "s_hook.png", t, d, 1.12, 1.04, 0.5, 0.55)        # retour à l'image 1 : la boucle se referme
     scrim(ctx, 0.30, 0.55)
-    big(ctx, "10,000 STEPS?", W * 0.46, H * 0.120, 160, GOLD)
-    pill(ctx, "A SALES SLOGAN…", W * 0.46, H * 0.205, WHITE, 52, pk(T, S0("end") + 0.05))
-    pill(ctx, "…ALMOST RIGHT!", W * 0.46, H * 0.280, GREEN, 56, pk(T, WT("end", "almost") - 0.3))
-    k = pk(T, END_T - 1.8, 0.4)
-    small_box(ctx, "10,000 steps ≈ 4-5 miles · Not medical advice", 0.345, 30, k)
-    small_box(ctx, "FACTORA", 0.390, 40, k)
+    e = 1 - pk(T, (ENDCARD_T0 or 1e9) - 0.3, 0.3)                 # les textes s'effacent avant l'écran de fin (moteur)
+    big(ctx, "10,000 STEPS?", W * 0.46, H * 0.120, 160, GOLD, e)
+    pill(ctx, "A SALES SLOGAN\u2026", W * 0.46, H * 0.205, WHITE, 52, pk(T, S0("end") + 0.05) * e)
+    pill(ctx, "\u2026ALMOST RIGHT!", W * 0.46, H * 0.280, GREEN, 56, pk(T, WT("end", "almost") - 0.3) * e)
+    small_box(ctx, "10,000 steps \u2248 4-5 miles \u00b7 Not medical advice", 0.345, 30, pk(T, WT("end", "almost") - 0.1) * e)
 
 SCENES = dict(hook=sc_hook, origin=sc_origin, science=sc_science, low=sc_low, end=sc_end)
 SHORT_SCENES = ["hook", "origin", "science", "low", "end"]
