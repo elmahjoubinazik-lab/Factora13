@@ -1450,21 +1450,22 @@
    "date": "2026-11-30",
    "format": "short_seul",
    "long_id": null,
-   "short_id": "Ytl_s--BuQA",
+   "short_id": "jbmP3WiIBVw",
    "status": "private",
    "playlist": "why",
-   "thumbnail_set": true,
+   "thumbnail_set": false,
    "urls": {
-    "short": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/4f6af72adc37d87fdd0657d0b37fb6f6451824c2/ep057/10-000-steps-a-day-started-as-an-ad.mp4",
-    "short_cover": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/4f6af72adc37d87fdd0657d0b37fb6f6451824c2/ep057/short_cover.jpg",
-    "short_cover_yt": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/4f6af72adc37d87fdd0657d0b37fb6f6451824c2/ep057/short_cover_yt.jpg"
+    "short": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/ba1affa48172c2f793bbde6ea2dedeeaa51655ef/ep057/10-000-steps-a-day-started-as-an-ad.mp4",
+    "short_cover": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/ba1affa48172c2f793bbde6ea2dedeeaa51655ef/ep057/short_cover.jpg",
+    "short_cover_yt": "https://raw.githubusercontent.com/elmahjoubinazik-lab/Factora13/ba1affa48172c2f793bbde6ea2dedeeaa51655ef/ep057/short_cover_yt.jpg"
    },
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-30s",
-   "publish_at": "2026-11-30T23:30:00Z (18 h 30 New York ; demande de Nazik « à poster ce soir »)",
+   "publish_at": "2026-11-30T23:30:00Z (18 h 30 New York)",
    "playlist_item": true,
-   "thumbnail_check": "liens YouTube inchangés après 2 envois : à vérifier dans Studio"
+   "replaced_private": "Ytl_s--BuQA (supprimé avec l'accord de Nazik, jamais public : version sans écran de fin)",
+   "end_card": true
   }
  ]
 }
