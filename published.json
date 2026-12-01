@@ -1124,7 +1124,10 @@
      "commentaires": 1,
      "note": "meilleur départ récent (titre affirmatif)"
     }
-   ]
+   ],
+   "stats_2026-12-01": {
+    "vues": 1135
+   }
   },
   {
    "episode": "048",
@@ -1265,7 +1268,10 @@
      "jaime": 0,
      "commentaires": 0
     }
-   ]
+   ],
+   "stats_2026-12-01": {
+    "vues": 1735
+   }
   },
   {
    "episode": "051",
@@ -1293,7 +1299,8 @@
      "commentaires": 1,
      "classement": "1 sur 10",
      "source": "Studio (capture Nazik, 2026-11-26 16:20)"
-    }
+    },
+    "vues_2026-12-01_23h45": 1339
    }
   },
   {
@@ -1315,7 +1322,10 @@
    "instagram": "manuel (Nazik)",
    "test": "S1-image1",
    "public_at": "2026-11-26T23:09:00Z",
-   "comment_id": "UgzroghO542UrIsO-9F4AaABAg"
+   "comment_id": "UgzroghO542UrIsO-9F4AaABAg",
+   "stats": {
+    "vues_2026-12-01_23h45": 95
+   }
   },
   {
    "episode": "053",
@@ -1347,7 +1357,8 @@
     "~3j": {
      "vues": 8,
      "source": "API 2026-12-01"
-    }
+    },
+    "vues_2026-12-01_23h45": 8
    }
   },
   {
@@ -1381,7 +1392,8 @@
      "vues": 78,
      "likes": 0,
      "source": "API 2026-12-01"
-    }
+    },
+    "vues_2026-12-01_23h45": 91
    }
   },
   {
@@ -1392,7 +1404,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": "cmJyZJ3Uh0I",
-   "status": "private (réserve)",
+   "status": "public",
    "playlist": "why",
    "thumbnail_set": true,
    "urls": {
@@ -1407,7 +1419,11 @@
    "thumbnail_check": "liens YouTube inchangés après 2 envois : à vérifier dans Studio",
    "playlist_item": true,
    "cover": "OZEMPIC + THIS LIZARD / WHAT'S THE LINK?",
-   "remplace_par": "z_1vHzuQwd4 (ép. 056). Décision de Nazik (2026-11-28) : garder en privé, réutilisable si le sujet Ozempic/GLP-1 suscite l'attention"
+   "remplace_par": "z_1vHzuQwd4 (ép. 056). Décision de Nazik (2026-11-28) : garder en privé, réutilisable si le sujet Ozempic/GLP-1 suscite l'attention",
+   "stats": {
+    "vues_2026-12-01_23h45": 0
+   },
+   "note_publication": "Passé en public par Nazik le 2026-12-01 à 16:30 UTC (publishedAt API) ; 0 vue après 6 h."
   },
   {
    "episode": "056",
@@ -1457,7 +1473,8 @@
      "vues": 91,
      "likes": 1,
      "source": "API 2026-12-01"
-    }
+    },
+    "vues_2026-12-01_23h45": 92
    }
   },
   {
@@ -1489,7 +1506,8 @@
     "26min": {
      "vues": 0,
      "source": "capture Studio + API"
-    }
+    },
+    "vues_2026-12-01_23h45": 2
    }
   },
   {
