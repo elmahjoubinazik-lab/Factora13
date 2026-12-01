@@ -14,7 +14,7 @@ first = tl[0]["scene"]
 dur = {s["scene"]: s["end"] - (0.0 if s["scene"] == first else s["start"]) for s in tl}
 for c in meta["clips"]:
     name, src = c["name"], os.path.join(B, "rw", c["file"])
-    a, b = float(c.get("from", 0.0)), float(c["to"]); d = float(c.get("dur", dur[name]))
+    a, b = float(c.get("from", 0.0)), float(c["to"]); d = float(c["dur"] if "dur" in c else dur[name])   # "dur" seul : clip libre, pas lié à une scène (ép. 058)
     out = os.path.join(B, "clips", name); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     vf = f"setpts=PTS*{d / (b - a):.5f},framerate=fps=30,scale=1440:2560:flags=lanczos"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a), "-t", str(b - a), "-i", src, "-vf", vf, "-q:v", "2", f"{out}/%04d.jpg"], check=True)

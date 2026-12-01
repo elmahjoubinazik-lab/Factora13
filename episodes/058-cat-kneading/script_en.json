@@ -1,0 +1,7 @@
+[
+ {"scene": "hook", "text": ["Your cat isn't making biscuits. It's acting like a newborn kitten!"]},
+ {"scene": "milk", "text": ["Kittens knead their mom's belly to make the milk flow."]},
+ {"scene": "safe", "text": ["Grown cats keep doing it when they feel safe and happy."]},
+ {"scene": "scent", "text": ["And their paws have scent glands, so every push says: you're mine."]},
+ {"scene": "lesson", "text": ["So if those claws hurt, don't push your cat away. Grab a blanket. It's a sign of trust."], "pause": 0.9}
+]

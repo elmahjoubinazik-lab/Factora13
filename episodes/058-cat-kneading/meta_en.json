@@ -1,0 +1,109 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "finish": "photo",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4)",
+  "max_pause": 0.22
+ },
+ "theme": "why",
+ "ai_generated": true,
+ "test": "S2-duree-25s",
+ "clips": [
+  {
+   "name": "hero",
+   "file": "clips/hero.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "paws",
+   "file": "clips/paws.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "nursing",
+   "file": "clips/nursing.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "newborn",
+   "file": "clips/newborn.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  }
+ ],
+ "runway_tasks": {
+  "hero_img": "390c7c77-150b-4aee-8d89-de1408aadcbc",
+  "music": "ff13853c-2b39-4926-add4-dea03b4a48e2",
+  "clips": {
+   "hero": "dc3a6c61-1802-4107-8d31-34d0f3f15e19",
+   "paws": "45248c6c-7b15-454e-a180-32b9803796c6",
+   "nursing": "06ab60a9-5c85-41de-a4ac-6905d385ee1f",
+   "newborn": "83c27335-1684-440f-a58c-62fcbbafbc70"
+  }
+ },
+ "title": "Your Cat Kneads Like a Newborn Kitten 🐱",
+ "short_title": "Your Cat Kneads Like a Newborn Kitten 🐱",
+ "title_options": [
+  "Your Cat Kneads Like a Newborn Kitten 🐱",
+  "Cats Knead You to Say You're Mine 🐾",
+  "Cat Biscuits Are a Baby Habit 🍪"
+ ],
+ "hashtags": [
+  "#cats",
+  "#catbehavior",
+  "#makingbiscuits"
+ ],
+ "seo_intro": "Why do cats knead (make biscuits)? It starts at birth: nursing kittens push on their mom's belly to make the milk flow.\nGrown cats keep kneading when they feel safe and content, and scent glands in their paw pads leave their smell on you. If the claws hurt, put a thick blanket on your lap instead of pushing your cat away.",
+ "related": [
+  "14Nf9GaRO70",
+  "O_yDL-awTao",
+  "4tlibpU_sgs"
+ ],
+ "sources_text": "Cornell Feline Health Center, Cornell University College of Veterinary Medicine (kneading begins when nursing kittens knead to stimulate milk flow; adult cats often knead when relaxed and content); VCA Animal Hospitals, \"Why Do Cats Knead?\" (comfort behavior carried over from kittenhood; scent glands in the paw pads may mark the spot; trim nails or use a thick blanket rather than punishing); ASPCA (scent glands in cats' paws). Why adult cats keep kneading is not fully settled: these are the leading explanations.",
+ "disclaimer": "Illustrations, animations and music generated with AI tools.",
+ "lesson": "Kneading = trust. If the claws hurt, grab a blanket instead of pushing your cat away.",
+ "comment": "Does your cat make biscuits on you? 🍪🐾👇",
+ "tags": [
+  "why do cats knead",
+  "cat kneading",
+  "cats making biscuits",
+  "why do cats make biscuits",
+  "cat kneading meaning",
+  "why does my cat knead me",
+  "cat behavior explained",
+  "kitten kneading",
+  "cat kneading blanket",
+  "cat facts",
+  "factora",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "Your cat isn't making biscuits 🐱 Kneading starts at birth: newborn kittens push on their mom's belly to make the milk flow. Grown cats keep doing it when they feel safe and happy, and scent glands in their paws leave their smell on you.\n\nSo if those claws hurt, don't push your cat away: grab a blanket. It's a sign of trust ❤️\n\nDoes your cat make biscuits on you? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#cats #catsoftiktok #makingbiscuits #sciencetok #learnontiktok #factora",
+ "instagram_text": "Your cat isn't making biscuits 🐱 Kneading starts at birth: newborn kittens push on their mom's belly to make the milk flow. Grown cats keep doing it when they feel safe and happy, and scent glands in their paws leave their smell on you.\n\nSo if those claws hurt, don't push your cat away: grab a blanket. It's a sign of trust ❤️\n\nDoes your cat make biscuits on you? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#cats #catsofinstagram #makingbiscuits #didyouknow #learnoninstagram",
+ "facebook_text": "Your cat isn't making biscuits 🐱 Kneading starts at birth: newborn kittens push on their mom's belly to make the milk flow. Grown cats keep doing it when they feel safe and happy, and scent glands in their paws leave their smell on you.\n\nSo if those claws hurt, don't push your cat away: grab a blanket. It's a sign of trust ❤️\n\nDoes your cat make biscuits on you? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#cats #catbehavior #makingbiscuits",
+ "x_text": "Your cat isn't making biscuits 🍪\n\nKneading starts at birth: kittens push on mom's belly to make the milk flow. Grown cats keep doing it when they feel safe.\n\nClaws hurt? Grab a blanket. It's trust ❤️ #cats",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}
