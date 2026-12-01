@@ -142,20 +142,21 @@ SCENES = {sc: _mk(sc) for sc in ("hook", "milk", "safe", "scent", "lesson")}
 SHORT_SCENES = ["hook", "milk", "safe", "scent", "lesson"]
 
 def cover(ctx):
-    """Affiche : le chat aux grands yeux plein cadre, « YOUR CAT ISN'T / MAKING BISCUITS 🍪 », bandeau « HERE'S WHAT IT MEANS »."""
+    """Affiche = le titre choisi par Nazik (2026-12-01) : « CATS KNEAD / BECAUSE OF / THIS 🍪 », flèche rouge vers les pattes
+    qui pétrissent (le « this » sans donner la réponse), bandeau « IT STARTS AT BIRTH »."""
     paint(ctx, load_img(os.path.join(IMG, "c_hero.png")), 0.5, 0.44, 1.10)
-    scrim(ctx, 0.40, 0.72)
-    poster_text(ctx, "YOUR CAT ISN'T", W * 0.46, H * 0.145, 124 * U, WHITE, W * 0.84)
-    font(ctx, 150 * U); tw = ctx.text_extents("MAKING").width
-    poster_text(ctx, "MAKING", W * 0.46, H * 0.232, 150 * U, GOLD, W * 0.84)
-    font(ctx, 150 * U); tw = ctx.text_extents("BISCUITS").width; eh = 150 * U * 1.05
+    scrim(ctx, 0.40, 0.74)
+    poster_text(ctx, "CATS KNEAD", W * 0.46, H * 0.140, 170 * U, WHITE, W * 0.86)
+    poster_text(ctx, "BECAUSE OF", W * 0.46, H * 0.222, 140 * U, GOLD, W * 0.80)
+    font(ctx, 190 * U); tw = ctx.text_extents("THIS").width; eh = 190 * U * 0.95
     ew = emo("cookie").get_width() * eh / emo("cookie").get_height()
     x0 = W * 0.46 - (tw + ew + 40 * U) / 2
-    poster_text(ctx, "BISCUITS", x0 + tw / 2, H * 0.325, 150 * U, GOLD)
-    draw_emoji(ctx, "cookie", x0 + tw + 40 * U + ew / 2, H * 0.322, eh)
-    txt = "HERE'S WHAT IT MEANS"; fs = 66 * U; font(ctx, fs)
+    poster_text(ctx, "THIS", x0 + tw / 2, H * 0.318, 190 * U, PINKY)
+    draw_emoji(ctx, "cookie", x0 + tw + 40 * U + ew / 2, H * 0.314, eh)
+    red_arrow(ctx, W * 0.90, H * 0.385, W * 0.72, H * 0.690, bend=0.32, width=30)    # vers la patte qui pétrit
+    txt = "IT STARTS AT BIRTH"; fs = 70 * U; font(ctx, fs)
     if ctx.text_extents(txt).width > W * 0.74: fs *= W * 0.74 / ctx.text_extents(txt).width; font(ctx, fs)
-    w_ = ctx.text_extents(txt).width + 80 * U; h_ = fs * 1.9; y_ = H * 0.800
-    glow(ctx, W * 0.46, y_, w_ * 0.6, PINKY, 0.35)
-    rrect(ctx, W * 0.46 - w_ / 2, y_ - h_ / 2, w_, h_, h_ / 2); rgba(ctx, PINKY, 0.97); ctx.fill()
-    text(ctx, txt, W * 0.46, y_, fs, WHITE)
+    w_ = ctx.text_extents(txt).width + 80 * U; h_ = fs * 1.9; y_ = H * 0.815
+    glow(ctx, W * 0.46, y_, w_ * 0.6, GOLD, 0.35)
+    rrect(ctx, W * 0.46 - w_ / 2, y_ - h_ / 2, w_, h_, h_ / 2); rgba(ctx, GOLD, 0.97); ctx.fill()
+    text(ctx, txt, W * 0.46, y_, fs, DARK)
