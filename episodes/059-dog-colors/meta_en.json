@@ -1,0 +1,86 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12)",
+  "max_pause": 0.22
+ },
+ "theme": "animal_mysteries",
+ "ai_generated": false,
+ "visuels": "dessins maison (aucune image d'IA) — données Studio 2026-12-02 : dessins maison 500–1 700 vues, images IA 3–93",
+ "test": "S2-duree-25s",
+ "runway_tasks": {
+  "music": "810c8ec4-df85-4fbb-9b4a-fd20a27950bf",
+  "voice": {
+   "hook": "5696762a-8b2e-4df6-a7f4-5881edcdd589",
+   "cones": "a7f4d754-ff1b-4cdc-846f-e453e06dfe33",
+   "colors": "06c5daee-227d-4f08-8d5e-1530b1615bd5",
+   "grass": "fb311ca2-9491-4abb-ac6e-fd98c184869e",
+   "toys": "99964692-e49e-4543-8d78-f7be6f4173c8",
+   "lesson": "2826d625-f070-4708-bb0a-b5f7cd6ee6cd"
+  }
+ },
+ "finish": "flat",
+ "title": "Dogs Can't See Red 🔴",
+ "short_title": "Dogs Can't See Red 🔴",
+ "title_options": [
+  "Dogs Can't See Red 🔴",
+  "Your Dog Sees Red Toys as Brown 🐶",
+  "Your Dog Can't Find the Red Ball 🎾"
+ ],
+ "hashtags": [
+  "#dogvision",
+  "#dogfacts",
+  "#dogtoys",
+  "#dogs"
+ ],
+ "seo_intro": "Can dogs see red? Not really: dogs have only two types of color cones (we have three), so they see blues and yellows, while red looks like a dull brown.\nThat's why a red ball on green grass is hard for your dog to spot. Pick a blue or yellow dog toy instead: it pops right out.",
+ "related": [
+  "4tlibpU_sgs",
+  "14Nf9GaRO70",
+  "O_yDL-awTao"
+ ],
+ "sources_text": "American Kennel Club, Stanley Coren, \"Are Dogs Color Blind?\" (dogs see mostly blues and yellows; red and safety orange, the most popular dog toy colors, are hard for dogs to see, especially on grass); Neitz J., Geist T. & Jacobs G. H. (1989), \"Color vision in the dog\", Visual Neuroscience (dogs have two types of cones); VCA Animal Hospitals (dog color vision). The \"dog view\" in this video is a simplified simulation (dichromat model of Machado, Oliveira & Fernandes, 2009): it shows the idea, not exactly what a dog sees.",
+ "disclaimer": "Original illustrations. Synthetic voice. Dog view = simplified simulation.",
+ "lesson": "Buy blue (or yellow) toys, not red: on grass, your dog sees blue best.",
+ "comment": "What color is your dog's favorite toy? 🎾👇",
+ "tags": [
+  "can dogs see red",
+  "dogs can't see red",
+  "dog color vision",
+  "what colors can dogs see",
+  "how dogs see colors",
+  "are dogs color blind",
+  "what your dog sees",
+  "dog vision vs human vision",
+  "best color for dog toys",
+  "blue dog toys",
+  "red ball dog",
+  "dog facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "Your dog isn't ignoring the red ball 🐶 Dogs have only two types of color cones (we have three), so they see blues and yellows, but red looks like a dull brown. On green grass, which also looks dull to them, a red ball is hard to spot.\n\nFunny thing: red and orange are among the most popular dog toy colors 🤦 So grab a blue (or yellow) toy instead. To your dog, it pops right out 💙\n\nWhat color is your dog's favorite toy? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogvision #dogfacts #dogsoftiktok #learnontiktok #factora",
+ "instagram_text": "Your dog isn't ignoring the red ball 🐶 Dogs have only two types of color cones (we have three), so they see blues and yellows, but red looks like a dull brown. On green grass, which also looks dull to them, a red ball is hard to spot.\n\nFunny thing: red and orange are among the most popular dog toy colors 🤦 So grab a blue (or yellow) toy instead. To your dog, it pops right out 💙\n\nWhat color is your dog's favorite toy? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogvision #dogfacts #dogsofinstagram #learnoninstagram #dogtoys",
+ "facebook_text": "Your dog isn't ignoring the red ball 🐶 Dogs have only two types of color cones (we have three), so they see blues and yellows, but red looks like a dull brown. On green grass, which also looks dull to them, a red ball is hard to spot.\n\nFunny thing: red and orange are among the most popular dog toy colors 🤦 So grab a blue (or yellow) toy instead. To your dog, it pops right out 💙\n\nWhat color is your dog's favorite toy? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogvision #dogfacts #dogtoys",
+ "x_text": "Your dog isn't ignoring the red ball 🐶\n\nDogs have only 2 types of color cones: red looks like a dull brown, and on green grass it blends in.\n\nGrab a blue toy instead. It pops right out 💙 #dogs #dogfacts",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}

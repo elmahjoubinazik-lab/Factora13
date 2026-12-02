@@ -1517,13 +1517,34 @@
    "date": "2026-12-01",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "livre_a_nazik",
+   "short_id": "zB_9t8pKRGE",
+   "status": "public (mis en ligne par Nazik)",
    "thumbnail_set": false,
    "test": "S2-duree-25s",
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
-   "youtube": "manuel (Nazik) — décision du 2026-12-01 : Nazik publie elle-même"
+   "youtube": "manuel (Nazik) — décision du 2026-12-01 : Nazik publie elle-même",
+   "stats": {
+    "vues_2026-12-02": 3,
+    "source": "API 2026-12-02"
+   }
+  },
+  {
+   "episode": "059",
+   "topic": "Dogs can't see red (dog color vision) — Short seul, dessins maison",
+   "dir": "episodes/059-dog-colors",
+   "date": "2026-12-02",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik",
+   "theme": "animal_mysteries",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "S2-duree-25s",
+   "visuels": "dessins maison",
+   "stats": null
   }
  ]
 }

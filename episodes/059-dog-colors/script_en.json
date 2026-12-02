@@ -1,0 +1,8 @@
+[
+ {"scene": "hook", "text": ["Your dog isn't ignoring the red ball. On grass, it can barely see it!"]},
+ {"scene": "cones", "text": ["Your eyes have three types of color cones. Dogs only have two."]},
+ {"scene": "colors", "text": ["So they see blue and yellow, but red looks like a dull brown."]},
+ {"scene": "grass", "text": ["Green grass looks dull too, so the red ball blends right in."]},
+ {"scene": "toys", "text": ["Yet red and orange are the most popular dog toy colors!"]},
+ {"scene": "lesson", "text": ["So grab a blue toy instead. To your dog, it pops right out!"], "pause": 0.6}
+]

@@ -840,6 +840,9 @@ if MODE == "short": FINISH += ",unsharp=5:5:0.5:5:5:0.0"
 # séquences filmées (clips générés par IA, meta « finish » = "photo") : finition légère, sinon la peau devient orange
 if _mm.get("finish") == "photo":
     FINISH = "eq=saturation=1.12:contrast=1.04,vibrance=intensity=0.18,vignette=angle=PI/5" + (",unsharp=5:5:0.6:5:5:0.0" if MODE == "short" else "")   # Short rendu nativement en 1440×2560, sans grain, léger piqué (demande de Nazik 2026-11-08)
+# couleurs exactes (meta « finish » = "flat", ép. 059 : simulation de la vision du chien, la saturation +75 % rendait le brun terne jaune vif)
+if _mm.get("finish") == "flat":
+    FINISH = "eq=saturation=1.05:contrast=1.04,vignette=angle=PI/5" + (",unsharp=5:5:0.5:5:5:0.0" if MODE == "short" else "")
 if MODE == "short" and _mm.get("out_size"):   # ex. "1080x1920" : export à la taille demandée (rendu interne 1440×2560)
     FINISH += ",scale=%s:flags=lanczos" % _mm["out_size"].replace("x", ":")
 class _N:
