@@ -1011,7 +1011,8 @@
      "j_aime": 1,
      "commentaires": 1,
      "note": "commentaire = celui de la chaîne ; % « ont continué de regarder » pas encore fourni"
-    }
+    },
+    "vues_2026-12-03_00h30": 83
    }
   },
   {
@@ -1041,33 +1042,9 @@
    "public_date": "2026-11-22",
    "comment_id": "UgwxtIuTGAotQ-73V2t4AaABAg",
    "thumbnail_note": "short_cover_yt.jpg posée après le traitement (shortsAspectRatio et maxres présents)",
-   "stats": [
-    {
-     "date": "2026-11-22",
-     "age": "6 h 30",
-     "source": "API YouTube (~22h20 heure suisse)",
-     "vues": 379,
-     "jaime": 11,
-     "commentaires": 1,
-     "note": "encore en hausse ; taux de j'aime 2,9 % (wombat : 0,7 %)"
-    },
-    {
-     "date": "2026-11-24 (00 h 43 Suisse)",
-     "age": "≈ 33 h",
-     "source": "API YouTube",
-     "vues": 471,
-     "jaime": 12,
-     "commentaires": 1
-    },
-    {
-     "date": "2026-11-24",
-     "age": "≈ 46 h",
-     "source": "API YouTube",
-     "vues": 506,
-     "jaime": 13,
-     "commentaires": 1
-    }
-   ]
+   "stats": {
+    "vues_2026-12-03_00h30": 531
+   }
   },
   {
    "episode": "046",
@@ -1098,33 +1075,9 @@
    "comment": "publié par l'API le 2026-11-23 à 23:43 UTC (à épingler par Nazik)",
    "public_date": "2026-11-23T23:30:00Z (mardi 00 h 30 Suisse, lundi 18 h 30 New York)",
    "comment_id": "UgxNiUONpS3A59M8Uqh4AaABAg",
-   "stats": [
-    {
-     "date": "2026-11-23",
-     "age": "13 min",
-     "source": "API YouTube",
-     "vues": 9,
-     "jaime": 1,
-     "commentaires": 0
-    },
-    {
-     "date": "2026-11-24",
-     "age": "1 h 07",
-     "source": "Nazik (Studio)",
-     "vues": "≈ 400",
-     "jaime": "19+",
-     "note": "très bon départ : ≈ 400 vues et 19 j'aime en 1 h 07"
-    },
-    {
-     "date": "2026-11-24",
-     "age": "≈ 13 h",
-     "source": "API YouTube",
-     "vues": 1117,
-     "jaime": 24,
-     "commentaires": 1,
-     "note": "meilleur départ récent (titre affirmatif)"
-    }
-   ],
+   "stats": {
+    "vues_2026-12-03_00h30": 1135
+   },
    "stats_2026-12-01": {
     "vues": 1135
    }
@@ -1171,7 +1124,8 @@
      "likes": 36,
      "commentaires": 1,
      "source": "Studio (capture Nazik, 2026-11-26 16:20)"
-    }
+    },
+    "vues_2026-12-03_00h30": 1028
    }
   },
   {
@@ -1203,33 +1157,9 @@
    "comment": "publié par Nazik",
    "version": "v2 retenue : chouette Runway au style du logo, fond nébuleuse, voix féminine (Nazik : « remets la voix féminine »)",
    "public_date": "2026-11-22 (vers 22h45 heure suisse, par Nazik)",
-   "stats": [
-    {
-     "date": "2026-11-22",
-     "age": "quelques minutes",
-     "source": "API YouTube",
-     "vues": 8,
-     "jaime": 0,
-     "commentaires": 1
-    },
-    {
-     "date": "2026-11-24 (00 h 43 Suisse)",
-     "age": "≈ 1 j",
-     "source": "API YouTube",
-     "vues": 11,
-     "jaime": 0,
-     "commentaires": 1
-    },
-    {
-     "date": "2026-11-24",
-     "age": "≈ 36 h",
-     "source": "API YouTube",
-     "vues": 11,
-     "jaime": 0,
-     "commentaires": 1,
-     "note": "format 2 min 34 très peu diffusé par le flux Shorts"
-    }
-   ],
+   "stats": {
+    "vues_2026-12-03_00h30": 13
+   },
    "versions_supprimees": "_XwniJqHEME (v1) et WJjQ-l5Yiek (v3, voix Puck) : privées, jamais publiques, supprimées le 2026-11-22 à la demande de Nazik"
   },
   {
@@ -1259,16 +1189,9 @@
    "public_date": "2026-11-24T22:57:01Z (23 h 57 Suisse, mise en ligne manuelle par Nazik dans Studio)",
    "titre_youtube": "Birds Never Pee. Here's Why 😳 (hashtags retirés du titre par Nazik)",
    "comment": "publié par Nazik",
-   "stats": [
-    {
-     "date": "2026-11-25",
-     "age": "≈ 20 min",
-     "source": "API YouTube",
-     "vues": 30,
-     "jaime": 0,
-     "commentaires": 0
-    }
-   ],
+   "stats": {
+    "vues_2026-12-03_00h30": 1743
+   },
    "stats_2026-12-01": {
     "vues": 1735
    }
@@ -1300,7 +1223,8 @@
      "classement": "1 sur 10",
      "source": "Studio (capture Nazik, 2026-11-26 16:20)"
     },
-    "vues_2026-12-01_23h45": 1339
+    "vues_2026-12-01_23h45": 1339,
+    "vues_2026-12-03_00h30": 1339
    }
   },
   {
@@ -1324,7 +1248,8 @@
    "public_at": "2026-11-26T23:09:00Z",
    "comment_id": "UgzroghO542UrIsO-9F4AaABAg",
    "stats": {
-    "vues_2026-12-01_23h45": 95
+    "vues_2026-12-01_23h45": 95,
+    "vues_2026-12-03_00h30": 95
    }
   },
   {
@@ -1358,7 +1283,8 @@
      "vues": 8,
      "source": "API 2026-12-01"
     },
-    "vues_2026-12-01_23h45": 8
+    "vues_2026-12-01_23h45": 8,
+    "vues_2026-12-03_00h30": 9
    }
   },
   {
@@ -1393,7 +1319,8 @@
      "likes": 0,
      "source": "API 2026-12-01"
     },
-    "vues_2026-12-01_23h45": 91
+    "vues_2026-12-01_23h45": 91,
+    "vues_2026-12-03_00h30": 91
    }
   },
   {
@@ -1421,7 +1348,8 @@
    "cover": "OZEMPIC + THIS LIZARD / WHAT'S THE LINK?",
    "remplace_par": "z_1vHzuQwd4 (ép. 056). Décision de Nazik (2026-11-28) : garder en privé, réutilisable si le sujet Ozempic/GLP-1 suscite l'attention",
    "stats": {
-    "vues_2026-12-01_23h45": 0
+    "vues_2026-12-01_23h45": 0,
+    "vues_2026-12-03_00h30": 6
    },
    "note_publication": "Passé en public par Nazik le 2026-12-01 à 16:30 UTC (publishedAt API) ; 0 vue après 6 h."
   },
@@ -1474,7 +1402,8 @@
      "likes": 1,
      "source": "API 2026-12-01"
     },
-    "vues_2026-12-01_23h45": 92
+    "vues_2026-12-01_23h45": 92,
+    "vues_2026-12-03_00h30": 93
    }
   },
   {
@@ -1507,7 +1436,8 @@
      "vues": 0,
      "source": "capture Studio + API"
     },
-    "vues_2026-12-01_23h45": 2
+    "vues_2026-12-01_23h45": 2,
+    "vues_2026-12-03_00h30": 4
    }
   },
   {
@@ -1526,7 +1456,8 @@
    "youtube": "manuel (Nazik) — décision du 2026-12-01 : Nazik publie elle-même",
    "stats": {
     "vues_2026-12-02": 3,
-    "source": "API 2026-12-02"
+    "source": "API 2026-12-02",
+    "vues_2026-12-03_00h30": 3
    }
   },
   {
@@ -1536,15 +1467,17 @@
    "date": "2026-12-02",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "livre_a_nazik",
+   "short_id": "sFpsWJsxgXA",
+   "status": "public (mis en ligne par Nazik, 2026-12-02 23:05 UTC)",
    "theme": "animal_mysteries",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-25s",
    "visuels": "dessins maison",
-   "stats": null
+   "stats": {
+    "vues_2026-12-03_00h30": 1
+   }
   }
  ]
 }
