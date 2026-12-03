@@ -1,0 +1,8 @@
+[
+ {"scene": "hook", "text": ["Less than an ounce of dark chocolate can make this puppy sick!"]},
+ {"scene": "why", "text": ["Chocolate contains theobromine, a cousin of caffeine."]},
+ {"scene": "slow", "text": ["You clear it much faster. A dog needs about seventeen hours just to get rid of half."]},
+ {"scene": "builds", "text": ["So it builds up: vomiting, a racing heart, even seizures."]},
+ {"scene": "dark", "text": ["And the darker the chocolate, the more dangerous it is."]},
+ {"scene": "lesson", "text": ["So keep chocolate, even advent calendars, out of reach. If your dog eats some, call your vet right away."], "pause": 0.6}
+]

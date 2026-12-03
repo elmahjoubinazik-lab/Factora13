@@ -1,0 +1,86 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12)",
+  "max_pause": 0.22
+ },
+ "finish": "photo",
+ "theme": "animal_mysteries",
+ "ai_generated": false,
+ "visuels": "dessins maison (même chiot que l'ép. 059, décor intérieur de Noël)",
+ "test": "S2-duree-25s",
+ "runway_tasks": {
+  "music": "0343f83c-71a1-45f8-a009-0ea55027da45",
+  "voice": {
+   "hook": "253ce2a2-2e35-4a08-bec0-1113164665b1",
+   "why": "c3ecccfb-46ea-42cd-bb0c-2d4a00ca4947",
+   "slow": "8748fb75-5167-46a5-a651-4104d21d249d",
+   "builds": "63fce361-97cf-4e8f-bf53-d645275e9927",
+   "dark": "d9331209-757d-44a1-9c3d-73f0046f7aa2",
+   "lesson": "368e32a9-1126-4350-a68f-18a5aab5b8a6"
+  }
+ },
+ "title": "Chocolate Is Toxic to Dogs 🍫",
+ "short_title": "Chocolate Is Toxic to Dogs 🍫",
+ "title_options": [
+  "Chocolate Is Toxic to Dogs 🍫",
+  "Dark Chocolate Can Make Dogs Sick 🍫",
+  "Your Dog Can't Handle Chocolate 🐶"
+ ],
+ "hashtags": [
+  "#dogsafety",
+  "#dogfacts",
+  "#chocolate",
+  "#dogs"
+ ],
+ "seo_intro": "Why is chocolate toxic to dogs? It contains theobromine, a cousin of caffeine, and a dog needs about 17 hours just to clear half of it.\nSo it builds up: vomiting, a racing heart, even seizures. The darker the chocolate, the more dangerous. Keep chocolate and advent calendars out of reach, and call your vet if your dog eats some.",
+ "related": [
+  "sFpsWJsxgXA",
+  "4tlibpU_sgs",
+  "14Nf9GaRO70"
+ ],
+ "sources_text": "Merck Veterinary Manual, \"Chocolate Toxicosis in Animals\" (theobromine and caffeine; mild signs from about 20 mg/kg, heart effects at 40–50 mg/kg, seizures from about 60 mg/kg; theobromine half-life in dogs about 17.5 hours; the darker the chocolate, the more theobromine). Our calculation from the same source: a 65%-cocoa dark chocolate bar has about 286 mg of theobromine + caffeine per ounce, so less than one ounce can cause mild signs in a dog under about 30 lb (about 0.6 oz for a 20-lb dog). Molecules: theobromine = 3,7-dimethylxanthine, caffeine = 1,3,7-trimethylxanthine (one extra methyl group). Diagrams are simplified.",
+ "disclaimer": "Original illustrations. Synthetic voice. General information, not veterinary advice: if your dog ate chocolate, call your vet or the ASPCA Animal Poison Control Center, (888) 426-4435 (a fee may apply).",
+ "lesson": "Keep chocolate (and advent calendars) out of your dog's reach; if your dog eats some, call your vet right away.",
+ "comment": "Has your dog ever snuck some chocolate? 🍫🐶👇",
+ "tags": [
+  "chocolate toxic to dogs",
+  "why is chocolate bad for dogs",
+  "can dogs eat chocolate",
+  "dog ate chocolate",
+  "theobromine dogs",
+  "how much chocolate can kill a dog",
+  "dark chocolate dogs",
+  "chocolate poisoning dog",
+  "advent calendar dog",
+  "dog safety christmas",
+  "dog facts",
+  "puppy",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶 Chocolate contains theobromine, a cousin of caffeine. You clear it fast, but a dog needs about 17 hours just to get rid of half. So it builds up: vomiting, a racing heart, even seizures. And the darker the chocolate, the more dangerous.\n\nKeep chocolate (and advent calendars 🎄) out of reach. If your dog eats some, call your vet right away.\n\nHas your dog ever snuck some chocolate? 👇 Send this to a dog owner before the holidays.\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogsafety #dogfacts #dogsoftiktok #learnontiktok #chocolate",
+ "instagram_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶 Chocolate contains theobromine, a cousin of caffeine. You clear it fast, but a dog needs about 17 hours just to get rid of half. So it builds up: vomiting, a racing heart, even seizures. And the darker the chocolate, the more dangerous.\n\nKeep chocolate (and advent calendars 🎄) out of reach. If your dog eats some, call your vet right away.\n\nHas your dog ever snuck some chocolate? 👇 Send this to a dog owner before the holidays.\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogsafety #dogfacts #dogsofinstagram #learnoninstagram #chocolate",
+ "facebook_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶 Chocolate contains theobromine, a cousin of caffeine. You clear it fast, but a dog needs about 17 hours just to get rid of half. So it builds up: vomiting, a racing heart, even seizures. And the darker the chocolate, the more dangerous.\n\nKeep chocolate (and advent calendars 🎄) out of reach. If your dog eats some, call your vet right away.\n\nHas your dog ever snuck some chocolate? 👇 Share this with a dog owner before the holidays.\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogsafety #dogfacts #chocolate",
+ "x_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶\n\nTheobromine, a cousin of caffeine: a dog needs ~17 hours just to clear half of it.\n\nKeep advent calendars out of reach 🎄 #dogs #dogsafety",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}
