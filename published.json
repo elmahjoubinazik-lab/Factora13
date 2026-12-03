@@ -1476,8 +1476,18 @@
    "test": "S2-duree-25s",
    "visuels": "dessins maison",
    "stats": {
-    "vues_2026-12-03_00h30": 1
-   }
+    "vues_2026-12-03_00h30": 1,
+    "~10h13": {
+     "source": "capture Studio de Nazik (2026-12-03)",
+     "vues": 1200,
+     "pct_moyen_regarde": 86.3,
+     "likes": 12,
+     "commentaires": 0,
+     "classement": "1 sur 10",
+     "abonnes_chaine": 28
+    }
+   },
+   "lecon": "Le Short chien (dessins maison, chiot mignon, sujet très demandé, enseignement pratique, ~30 s, musique mystère) fait 1 200 vues en 10 h alors que les 4 Shorts précédents (images d'IA réalistes ou sujets santé) faisaient 3–6 vues : pas de blocage de la chaîne ; la formule compte."
   }
  ]
 }
