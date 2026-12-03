@@ -763,12 +763,21 @@ def cover(ctx):
     puppy(ctx, W * 0.64, H * 0.455, W * 0.255, T, -0.16, (-0.85, 0.80), "confused")
     choc_bar(ctx, W * 0.265, H * 0.675, W * 0.44, -0.14, CH_D, 0.40)
     sniff(ctx, W * 0.45, H * 0.565, 0.15, 1.0)
-    draw_emoji(ctx, "warn", W * 0.15, H * 0.53, 170 * U)
+    B = os.environ.get("COVER_VARIANT") == "B"     # variante B (avis externe du 2026-12-03 : moins de texte, plus de mystère)
+    draw_emoji(ctx, "question" if B else "warn", W * 0.15, H * 0.53, 170 * U)
     scrim(ctx, 0.40, 0.65)
     def fit(txt, size, emoji=None, maxw=W * 0.90):
         font(ctx, size * U); tw = ctx.text_extents(txt).width; ew = 0
         if emoji: ew = emo(emoji).get_width() * size * U * 0.92 / emo(emoji).get_height() + 75 * U
         f = min(1.0, maxw / (tw + ew)); return size * f, tw * f, ew * f
+    if B:
+        sz, tw, _ = fit("HOW MUCH", 230)
+        poster_text(ctx, "HOW MUCH", W * 0.5, H * 0.195, sz * U, WHITE)
+        sz, tw, ew = fit("IS TOO MUCH?", 185, "choco")
+        x0 = W * 0.5 - (tw + ew) / 2
+        poster_text(ctx, "IS TOO MUCH?", x0 + tw / 2, H * 0.288, sz * U, (1.0, 0.80, 0.50))
+        draw_emoji(ctx, "choco", x0 + tw + ew - (ew - 75 * U * sz / 185) / 2, H * 0.285, sz * U * 0.92)
+        return
     sz, tw, _ = fit("CHOCOLATE", 200)
     poster_text(ctx, "CHOCOLATE", W * 0.5, H * 0.190, sz * U, (1.0, 0.80, 0.50))
     sz, tw, ew = fit("TOXIC TO DOGS", 170, "warn")

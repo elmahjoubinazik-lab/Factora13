@@ -36,12 +36,12 @@
    "lesson": "368e32a9-1126-4350-a68f-18a5aab5b8a6"
   }
  },
- "title": "Chocolate Is Toxic to Dogs 🍫",
- "short_title": "Chocolate Is Toxic to Dogs 🍫",
+ "title": "Even a Little Chocolate Can Harm Dogs 🍫",
+ "short_title": "Even a Little Chocolate Can Harm Dogs 🍫",
  "title_options": [
+  "Even a Little Chocolate Can Harm Dogs 🍫",
   "Chocolate Is Toxic to Dogs 🍫",
-  "Dark Chocolate Can Make Dogs Sick 🍫",
-  "Your Dog Can't Handle Chocolate 🐶"
+  "Dark Chocolate Can Make Dogs Sick 🍫"
  ],
  "hashtags": [
   "#dogsafety",
@@ -82,5 +82,9 @@
  "instagram_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶 Chocolate contains theobromine, a cousin of caffeine. You clear it fast, but a dog needs about 17 hours just to get rid of half. So it builds up: vomiting, a racing heart, even seizures. And the darker the chocolate, the more dangerous.\n\nKeep chocolate (and advent calendars 🎄) out of reach. If your dog eats some, call your vet right away.\n\nHas your dog ever snuck some chocolate? 👇 Send this to a dog owner before the holidays.\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogsafety #dogfacts #dogsofinstagram #learnoninstagram #chocolate",
  "facebook_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶 Chocolate contains theobromine, a cousin of caffeine. You clear it fast, but a dog needs about 17 hours just to get rid of half. So it builds up: vomiting, a racing heart, even seizures. And the darker the chocolate, the more dangerous.\n\nKeep chocolate (and advent calendars 🎄) out of reach. If your dog eats some, call your vet right away.\n\nHas your dog ever snuck some chocolate? 👇 Share this with a dog owner before the holidays.\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#dogsafety #dogfacts #chocolate",
  "x_text": "Less than an ounce of dark chocolate can make a puppy sick 🍫🐶\n\nTheobromine, a cousin of caffeine: a dog needs ~17 hours just to clear half of it.\n\nKeep advent calendars out of reach 🎄 #dogs #dogsafety",
- "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "cover_variants": {
+  "A": "short_cover.jpg / short_cover_yt.jpg — CHOCOLATE / TOXIC TO DOGS + HOW MUCH IS TOO MUCH?",
+  "B": "short_cover_B.jpg / short_cover_yt_B.jpg — HOW MUCH / IS TOO MUCH? (moins de texte, avis externe du 2026-12-03 ; COVER_VARIANT=B python3 engine/cover.py …)"
+ }
 }
