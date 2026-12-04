@@ -1,0 +1,7 @@
+[
+ {"scene": "hook", "text": ["You're drifting off to sleep… then suddenly, you're falling!"]},
+ {"scene": "name", "text": ["That jolt is called a hypnic jerk, and about seven in ten people get it."]},
+ {"scene": "why", "text": ["As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling, and jerks you awake."]},
+ {"scene": "harmless", "text": ["It's harmless. But caffeine, stress, and too little sleep can make it happen more."]},
+ {"scene": "lesson", "text": ["So skip the late coffee, and keep a regular bedtime. Does this happen to you?"], "pause": 0.6}
+]

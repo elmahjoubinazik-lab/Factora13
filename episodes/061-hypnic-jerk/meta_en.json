@@ -1,0 +1,495 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12)",
+  "max_pause": 0.22
+ },
+ "finish": "photo",
+ "theme": "why",
+ "ai_generated": false,
+ "visuels": "dessins maison (personnage mignon en pyjama, chambre la nuit)",
+ "test": "S2-duree-25s",
+ "runway_tasks": {
+  "music": "1ba39fa8-7054-4e12-9064-c3b32a6ada1a",
+  "voice": {
+   "hook": "bed0b8d6-40b5-44b9-9f88-aa5d92cb691a",
+   "name": "50f3e98b-05e6-4855-a0e4-3239a92bed34",
+   "why": "99f27840-f050-4ebd-9405-54159fbaf2ef",
+   "harmless": "66cb2de9-3717-4892-9185-27a7aac2557e",
+   "lesson": "d19ca7a0-6e26-4cc6-8a40-a4ff96479e18"
+  }
+ },
+ "title": "That Falling Jolt in Bed Has a Name 😳",
+ "short_title": "That Falling Jolt in Bed Has a Name 😳",
+ "title_options": [
+  "That Falling Jolt in Bed Has a Name 😳",
+  "7 in 10 People Jerk Awake Like This 😳",
+  "Your Brain Thinks You're Falling 😳"
+ ],
+ "hashtags": [
+  "#hypnicjerk",
+  "#sleep",
+  "#sleepfacts",
+  "#bodyfacts"
+ ],
+ "seo_intro": "Why do you feel like you're falling when you fall asleep? That sudden jolt is called a hypnic jerk (a \"sleep start\").\nAbout 7 in 10 people get it. It's harmless, but caffeine, stress and too little sleep can make it happen more: skip the late coffee and keep a regular bedtime.",
+ "related": [
+  "69ZCE96ljgI",
+  "AeaXRk3NGX8",
+  "ymTHFVe6oNg"
+ ],
+ "sources_text": "Cleveland Clinic, \"Why Do I Feel Like I'm Falling When I'm Falling Asleep?\" (hypnic jerks; about 70% of people experience them; harmless; linked to caffeine, stress and lack of sleep). Sleep Foundation, \"Hypnic Jerks\" (also called sleep starts; exact cause not fully understood; possible triggers: caffeine and other stimulants, stress and anxiety, sleep deprivation). Live Science, \"Why do people twitch as they fall asleep?\" (one theory: the brain misreads the muscle relaxation of falling asleep as a fall). Diagrams are simplified.",
+ "disclaimer": "Original illustrations. Synthetic voice. General information, not medical advice: if sleep jolts are frequent, painful or keep you from sleeping, talk to a doctor.",
+ "lesson": "Skip caffeine late in the day and keep a regular bedtime.",
+ "comment": "Does this happen to you? 😳👇",
+ "tags": [
+  "hypnic jerk",
+  "why do i feel like im falling when i fall asleep",
+  "falling feeling when falling asleep",
+  "jerking awake",
+  "why do i jolt awake",
+  "sleep start",
+  "hypnic jerk explained",
+  "body twitch falling asleep",
+  "sleep facts",
+  "body facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #sleeptok #learnontiktok #bodyfacts",
+ "instagram_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #learnoninstagram #bodyfacts",
+ "facebook_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Tell us in the comments 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #bodyfacts",
+ "x_text": "That falling jolt as you drift off has a name: a hypnic jerk 😳\n\nAbout 7 in 10 people get it. One idea: your brain mistakes your relaxing muscles for falling.\n\nDoes this happen to you? #sleep #hypnicjerk",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "words_whisper": [
+  [
+   "you're",
+   0.15,
+   0.4
+  ],
+  [
+   "drifting",
+   0.4,
+   0.92
+  ],
+  [
+   "off",
+   0.92,
+   1.13
+  ],
+  [
+   "to",
+   1.13,
+   1.26
+  ],
+  [
+   "sleep",
+   1.26,
+   1.64
+  ],
+  [
+   "then",
+   1.64,
+   1.91
+  ],
+  [
+   "suddenly",
+   1.91,
+   2.6
+  ],
+  [
+   "you're",
+   2.6,
+   3.02
+  ],
+  [
+   "falling",
+   3.02,
+   3.76
+  ],
+  [
+   "that",
+   3.76,
+   4.12
+  ],
+  [
+   "jolt",
+   4.12,
+   4.48
+  ],
+  [
+   "is",
+   4.48,
+   4.66
+  ],
+  [
+   "called",
+   4.66,
+   5.21
+  ],
+  [
+   "a",
+   5.21,
+   5.5
+  ],
+  [
+   "hypnic",
+   5.5,
+   5.84
+  ],
+  [
+   "jerk",
+   5.84,
+   6.24
+  ],
+  [
+   "and",
+   6.24,
+   6.45
+  ],
+  [
+   "about",
+   6.45,
+   6.82
+  ],
+  [
+   "seven",
+   6.82,
+   7.16
+  ],
+  [
+   "and",
+   7.16,
+   7.38
+  ],
+  [
+   "ten",
+   7.38,
+   7.59
+  ],
+  [
+   "people",
+   7.59,
+   8.02
+  ],
+  [
+   "get",
+   8.02,
+   8.23
+  ],
+  [
+   "it",
+   8.23,
+   8.64
+  ],
+  [
+   "as",
+   8.64,
+   8.79
+  ],
+  [
+   "you",
+   8.79,
+   9.01
+  ],
+  [
+   "fall",
+   9.01,
+   9.31
+  ],
+  [
+   "asleep",
+   9.31,
+   9.91
+  ],
+  [
+   "your",
+   9.91,
+   10.39
+  ],
+  [
+   "muscles",
+   10.39,
+   10.85
+  ],
+  [
+   "relax",
+   10.85,
+   11.31
+  ],
+  [
+   "fast",
+   11.31,
+   11.88
+  ],
+  [
+   "scientists",
+   11.88,
+   12.56
+  ],
+  [
+   "aren't",
+   12.56,
+   12.96
+  ],
+  [
+   "sure",
+   12.96,
+   13.23
+  ],
+  [
+   "why",
+   13.23,
+   13.56
+  ],
+  [
+   "it",
+   13.56,
+   13.63
+  ],
+  [
+   "happens",
+   13.63,
+   14.08
+  ],
+  [
+   "but",
+   14.08,
+   14.31
+  ],
+  [
+   "one",
+   14.31,
+   14.54
+  ],
+  [
+   "idea",
+   14.54,
+   14.84
+  ],
+  [
+   "is",
+   14.84,
+   15.0
+  ],
+  [
+   "that",
+   15.0,
+   15.29
+  ],
+  [
+   "your",
+   15.29,
+   15.59
+  ],
+  [
+   "brain",
+   15.59,
+   16.07
+  ],
+  [
+   "mistakes",
+   16.07,
+   16.55
+  ],
+  [
+   "it",
+   16.55,
+   16.75
+  ],
+  [
+   "for",
+   16.75,
+   16.89
+  ],
+  [
+   "falling",
+   16.89,
+   17.52
+  ],
+  [
+   "and",
+   17.52,
+   17.74
+  ],
+  [
+   "jerks",
+   17.74,
+   18.11
+  ],
+  [
+   "you",
+   18.11,
+   18.33
+  ],
+  [
+   "awake",
+   18.33,
+   18.96
+  ],
+  [
+   "it's",
+   18.96,
+   19.3
+  ],
+  [
+   "harmless",
+   19.3,
+   20.16
+  ],
+  [
+   "but",
+   20.16,
+   20.43
+  ],
+  [
+   "caffeine",
+   20.43,
+   21.36
+  ],
+  [
+   "stress",
+   21.36,
+   22.0
+  ],
+  [
+   "and",
+   22.0,
+   22.2
+  ],
+  [
+   "too",
+   22.2,
+   22.39
+  ],
+  [
+   "little",
+   22.39,
+   22.89
+  ],
+  [
+   "sleep",
+   22.89,
+   23.28
+  ],
+  [
+   "can",
+   23.28,
+   23.47
+  ],
+  [
+   "make",
+   23.47,
+   23.73
+  ],
+  [
+   "it",
+   23.73,
+   23.86
+  ],
+  [
+   "happen",
+   23.86,
+   24.25
+  ],
+  [
+   "more",
+   24.25,
+   24.72
+  ],
+  [
+   "so",
+   24.72,
+   24.88
+  ],
+  [
+   "skip",
+   24.88,
+   25.21
+  ],
+  [
+   "the",
+   25.21,
+   25.46
+  ],
+  [
+   "late",
+   25.46,
+   25.79
+  ],
+  [
+   "coffee",
+   25.79,
+   26.46
+  ],
+  [
+   "and",
+   26.46,
+   26.53
+  ],
+  [
+   "keep",
+   26.53,
+   26.81
+  ],
+  [
+   "a",
+   26.81,
+   26.88
+  ],
+  [
+   "regular",
+   26.88,
+   27.45
+  ],
+  [
+   "bedtime",
+   27.45,
+   28.23
+  ],
+  [
+   "does",
+   28.23,
+   28.44
+  ],
+  [
+   "this",
+   28.44,
+   28.8
+  ],
+  [
+   "happen",
+   28.8,
+   29.34
+  ],
+  [
+   "to",
+   29.34,
+   29.52
+  ],
+  [
+   "you",
+   29.52,
+   29.87
+  ]
+ ]
+}
