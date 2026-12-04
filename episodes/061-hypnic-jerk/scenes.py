@@ -402,7 +402,7 @@ def motion_lines(ctx, x, y, r, T, a=1.0, col=WHITE):
         ctx.new_path(); ctx.move_to(x + r0 * math.cos(an), y + r0 * math.sin(an)); ctx.line_to(x + r1 * math.cos(an), y + r1 * math.sin(an))
         ctx.set_line_width(12 * U); rgba(ctx, col, a * (1 - ph)); ctx.stroke()
 
-def flying_blanket(ctx, x, y, w, h, rot, T):
+def flying_blanket(ctx, x, y, w, h, rot, T, lines=True):
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot)
     wv = 0.08 * h * math.sin(T * 9)
     def path():
@@ -412,7 +412,7 @@ def flying_blanket(ctx, x, y, w, h, rot, T):
         ctx.curve_to(w / 6, h / 2 + h * 0.25 + wv, -w / 6, h / 2 - h * 0.25 - wv, -w / 2 - h * 0.1, h / 2); ctx.close_path()
     quilt(ctx, path, -w / 2, -h / 2, w / 2, h / 2, T=T)
     ctx.restore()
-    for i in range(3):   # traits de vitesse
+    for i in range(3 if lines else 0):   # traits de vitesse
         yy = y + (i - 1) * h * 0.35
         ctx.new_path(); ctx.move_to(x - w * 0.62, yy + h * 0.5); ctx.line_to(x - w * 0.85, yy + h * 0.9); ctx.set_line_width(10 * U); rgba(ctx, WHITE, 0.7); ctx.stroke()
 
@@ -873,8 +873,45 @@ SCENES = {sc: _mk(sc) for sc in ("hook", "name", "why", "harmless", "lesson")}
 SHORT_SCENES = ["hook", "name", "why", "harmless", "lesson"]
 
 def cover(ctx):
-    """Affiche : « THAT JOLT / HAS A NAME 😳 », le personnage qui se redresse d'un coup, bandeau « 7 IN 10 PEOPLE GET IT ».
-    Tout l'essentiel entre 14 % et 86 % de H."""
+    """Affiche B (demande de Nazik, 2026-12-04 : « change la miniature… parle de sensation de tomber ») : le personnage qui tombe
+    dans le ciel du rêve, oreiller et couverture qui s'envolent, « THAT FALLING / FEELING 😱 », bandeau « IT HAS A NAME ».
+    COVER_VARIANT=A redonne la 1re affiche (« THAT JOLT / HAS A NAME »). Tout l'essentiel entre 14 % et 86 % de H."""
+    if os.environ.get("COVER_VARIANT") == "A": return cover_a(ctx)
+    T = 0.42
+    g = cairo.RadialGradient(W * 0.48, H * 0.48, 10, W * 0.48, H * 0.48, H * 0.62)
+    g.add_color_stop_rgb(0, 0.62, 0.36, 1.0); g.add_color_stop_rgb(0.55, 0.30, 0.12, 0.70); g.add_color_stop_rgb(1, 0.06, 0.08, 0.38)
+    ctx.set_source(g); ctx.paint()
+    for (fx, fy, s_, ph) in SKY:   # étoiles qui filent vers le haut (on tombe)
+        y = fy
+        if s_ < 0.8: circle(ctx, W * fx, H * y, 5 * U * s_, WHITE, 0.85); continue
+        gg = cairo.LinearGradient(0, H * y, 0, H * y + 190 * U * s_); gg.add_color_stop_rgba(0, 0.9, 0.97, 1.0, 0.95); gg.add_color_stop_rgba(1, 1, 1, 1, 0.0)
+        ctx.new_path(); ctx.move_to(W * fx, H * y); ctx.line_to(W * fx, H * y + 190 * U * s_); ctx.set_line_width(7 * U * s_); ctx.set_source(gg); ctx.stroke()
+        circle(ctx, W * fx, H * y, 7 * U * s_, WHITE, 0.95)
+    for (fx, fy, w_) in ((0.10, 0.62, 0.34), (0.90, 0.40, 0.36), (0.86, 0.80, 0.30), (0.14, 0.36, 0.24)):
+        cloud(ctx, W * fx, H * fy, W * w_, (0.88, 0.82, 1.0), 1.0)
+    pillow(ctx, W * 0.16, H * 0.505, W * 0.11, H * 0.038, -0.55)
+    flying_blanket(ctx, W * 0.82, H * 0.625, W * 0.36, H * 0.10, 0.45, T, lines=False)
+    glow(ctx, W * 0.48, H * 0.50, W * 0.55, (1.0, 0.92, 0.65), 0.45)
+    faller(ctx, W * 0.48, H * 0.425, W * 0.185, T, 0.22)
+    scrim(ctx, 0.36, 0.60)
+    def fit(txt, size, emoji=None, maxw=W * 0.90):
+        font(ctx, size * U); tw = ctx.text_extents(txt).width; ew = 0
+        if emoji: ew = emo(emoji).get_width() * size * U * 0.92 / emo(emoji).get_height() + 75 * U
+        f = min(1.0, maxw / (tw + ew)); return size * f, tw * f, ew * f
+    sz, tw, _ = fit("THAT FALLING", 215)
+    poster_text(ctx, "THAT FALLING", W * 0.5, H * 0.180, sz * U, YEL)
+    sz, tw, ew = fit("FEELING", 215, "scream")
+    x0 = W * 0.5 - (tw + ew) / 2
+    poster_text(ctx, "FEELING", x0 + tw / 2, H * 0.275, sz * U, WHITE)
+    draw_emoji(ctx, "scream", x0 + tw + ew - (ew - 75 * U * sz / 215) / 2, H * 0.272, sz * U * 0.92)
+    txt = "IT HAS A NAME"; fs = 86 * U; font(ctx, fs)
+    w_ = ctx.text_extents(txt).width + 90 * U; h_ = fs * 1.9; y_ = H * 0.815
+    glow(ctx, W * 0.5, y_, w_ * 0.6, GOLD, 0.40)
+    rrect(ctx, W * 0.5 - w_ / 2, y_ - h_ / 2, w_, h_, h_ / 2); rgba(ctx, GOLD, 0.97); ctx.fill()
+    text(ctx, txt, W * 0.5, y_, fs, DARK)
+
+def cover_a(ctx):
+    """1re affiche : « THAT JOLT / HAS A NAME 😳 », le personnage qui se redresse d'un coup, bandeau « 7 IN 10 PEOPLE GET IT »."""
     T = 0.37
     ctx.save(); ctx.translate(W * 0.46, H * 0.50); ctx.scale(1.15, 1.15); ctx.translate(-W * 0.46, -H * 0.435)
     sh_jolt(ctx, T, 0.0, 0.0)

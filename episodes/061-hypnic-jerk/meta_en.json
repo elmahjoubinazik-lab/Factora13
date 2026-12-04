@@ -35,12 +35,12 @@
    "lesson": "d19ca7a0-6e26-4cc6-8a40-a4ff96479e18"
   }
  },
- "title": "That Falling Jolt in Bed Has a Name 😳",
- "short_title": "That Falling Jolt in Bed Has a Name 😳",
+ "title": "That Falling Feeling in Bed Has a Name 😱",
+ "short_title": "That Falling Feeling in Bed Has a Name 😱",
  "title_options": [
-  "That Falling Jolt in Bed Has a Name 😳",
-  "7 in 10 People Jerk Awake Like This 😳",
-  "Your Brain Thinks You're Falling 😳"
+  "That Falling Feeling in Bed Has a Name 😱",
+  "Your Brain Thinks You're Falling in Bed 😱",
+  "You Feel Like You're Falling. You're Not 😱"
  ],
  "hashtags": [
   "#hypnicjerk",
@@ -75,10 +75,10 @@
   "factora shorts",
   "factora science"
  ],
- "tiktok_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #sleeptok #learnontiktok #bodyfacts",
- "instagram_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #learnoninstagram #bodyfacts",
- "facebook_text": "That falling jolt right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Tell us in the comments 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #bodyfacts",
- "x_text": "That falling jolt as you drift off has a name: a hypnic jerk 😳\n\nAbout 7 in 10 people get it. One idea: your brain mistakes your relaxing muscles for falling.\n\nDoes this happen to you? #sleep #hypnicjerk",
+ "tiktok_text": "That falling feeling right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #sleeptok #learnontiktok #bodyfacts",
+ "instagram_text": "That falling feeling right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Comment below 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #learnoninstagram #bodyfacts",
+ "facebook_text": "That falling feeling right as you drift off to sleep has a name: a hypnic jerk 😳 About 7 in 10 people get it. As you fall asleep, your muscles relax fast. Scientists aren't sure why it happens, but one idea is that your brain mistakes it for falling and jerks you awake. It's harmless, but caffeine, stress and too little sleep can make it happen more.\n\nSkip the late coffee ☕ and keep a regular bedtime 🛏️\n\nDoes this happen to you? Tell us in the comments 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hypnicjerk #sleep #bodyfacts",
+ "x_text": "That falling feeling as you drift off has a name: a hypnic jerk 😳\n\nAbout 7 in 10 people get it. One idea: your brain mistakes your relaxing muscles for falling.\n\nDoes this happen to you? #sleep #hypnicjerk",
  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
  "words_whisper": [
   [
@@ -491,5 +491,10 @@
    29.52,
    29.87
   ]
- ]
+ ],
+ "title_v1": "That Falling Jolt in Bed Has a Name 😳",
+ "cover_variants": {
+  "B": "short_cover.jpg / short_cover_yt.jpg — THAT FALLING / FEELING 😱 + IT HAS A NAME, personnage qui tombe (demande de Nazik, 2026-12-04)",
+  "A": "1re affiche — THAT JOLT / HAS A NAME 😳 + 7 IN 10 PEOPLE GET IT (COVER_VARIANT=A python3 engine/cover.py …)"
+ }
 }
