@@ -891,19 +891,22 @@ def cover(ctx):
         cloud(ctx, W * fx, H * fy, W * w_, (0.88, 0.82, 1.0), 1.0)
     pillow(ctx, W * 0.16, H * 0.505, W * 0.11, H * 0.038, -0.55)
     flying_blanket(ctx, W * 0.82, H * 0.625, W * 0.36, H * 0.10, 0.45, T, lines=False)
-    glow(ctx, W * 0.48, H * 0.50, W * 0.55, (1.0, 0.92, 0.65), 0.45)
-    faller(ctx, W * 0.48, H * 0.425, W * 0.185, T, 0.22)
-    scrim(ctx, 0.36, 0.60)
+    glow(ctx, W * 0.48, H * 0.54, W * 0.55, (1.0, 0.92, 0.65), 0.45)
+    faller(ctx, W * 0.48, H * 0.468, W * 0.158, T, 0.10)
+    scrim(ctx, 0.42, 0.62)
     def fit(txt, size, emoji=None, maxw=W * 0.90):
         font(ctx, size * U); tw = ctx.text_extents(txt).width; ew = 0
         if emoji: ew = emo(emoji).get_width() * size * U * 0.92 / emo(emoji).get_height() + 75 * U
         f = min(1.0, maxw / (tw + ew)); return size * f, tw * f, ew * f
-    sz, tw, _ = fit("THAT FALLING", 215)
-    poster_text(ctx, "THAT FALLING", W * 0.5, H * 0.180, sz * U, YEL)
-    sz, tw, ew = fit("FEELING", 215, "scream")
+    # 3 lignes (demande de Nazik, 2026-12-04 : « rajoute in bed dans la miniature »)
+    sz, tw, _ = fit("THAT FALLING", 190)
+    poster_text(ctx, "THAT FALLING", W * 0.5, H * 0.166, sz * U, YEL)
+    sz, tw, _ = fit("FEELING", 180)
+    poster_text(ctx, "FEELING", W * 0.5, H * 0.253, sz * U, WHITE)
+    sz, tw, ew = fit("IN BED", 180, "scream")
     x0 = W * 0.5 - (tw + ew) / 2
-    poster_text(ctx, "FEELING", x0 + tw / 2, H * 0.275, sz * U, WHITE)
-    draw_emoji(ctx, "scream", x0 + tw + ew - (ew - 75 * U * sz / 215) / 2, H * 0.272, sz * U * 0.92)
+    poster_text(ctx, "IN BED", x0 + tw / 2, H * 0.340, sz * U, CYAN)
+    draw_emoji(ctx, "scream", x0 + tw + ew - (ew - 75 * U * sz / 180) / 2, H * 0.337, sz * U * 0.92)
     txt = "IT HAS A NAME"; fs = 86 * U; font(ctx, fs)
     w_ = ctx.text_extents(txt).width + 90 * U; h_ = fs * 1.9; y_ = H * 0.815
     glow(ctx, W * 0.5, y_, w_ * 0.6, GOLD, 0.40)
