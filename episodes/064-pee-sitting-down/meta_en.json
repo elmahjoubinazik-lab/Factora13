@@ -13,7 +13,7 @@
   "cap_hold_last": true,
   "music": "none",
   "music_file": "rw/music.mp3",
-  "music_gain_db": -15,
+  "music_gain_db": -12,
   "finish": "photo",
   "voix": {
     "provider": "files",
@@ -25,7 +25,7 @@
   "ai_generated": false,
   "test": "S2-duree-30s",
   "runway_tasks": {
-    "music": "52de135f-55a1-486e-ba9e-abf35e25623d",
+    "music": "4fa2500c-4f16-4882-b500-6beef74943c6",
     "voice": {
       "hook": "26b7a1fe-ae3a-43e6-887a-47160a461677",
       "splash": "6e79458b-4652-4045-9cb7-c38717d51dde",
@@ -33,7 +33,8 @@
       "lab": "d7b289b2-fe6f-4fa4-9e2b-b7e4024e590b",
       "bonus": "fa552475-55d6-41c7-a0cd-a1094cf39327",
       "lesson": "2fc192ce-6af3-40f2-90d6-b05da2dbf11f"
-    }
+    },
+    "music_v1_remplacee": "52de135f-55a1-486e-ba9e-abf35e25623d"
   },
   "title": "Peeing Standing Up Sprays Everywhere 😳",
   "short_title": "Peeing Standing Up Sprays Everywhere 😳",
@@ -82,5 +83,6 @@
   "x_text": "Peeing standing up sprays your bathroom, even with perfect aim 😳\n\nAbout 6 inches out, the stream breaks into drops that bounce out of the bowl. Scientists' best fix: sit down 🚽\n\nTeam sit or team stand? #science #bathroom",
   "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
   "visuels": "dessins maison (personnages mignons aux grands yeux de l'ép. 063, toilettes expressives, schéma simplifié de la vessie) ; un plan nouveau toutes les ~1,2 s, fond de couleur différent à chaque plan",
-  "inspire_de": "thème d'une vidéo TikTok en français fournie par Nazik (2026-12-05) ; texte, gags et dessins originaux, sans vulgarité ; affirmations non vérifiées de la vidéo de référence non reprises"
+  "inspire_de": "thème d'une vidéo TikTok en français fournie par Nazik (2026-12-05) ; texte, gags et dessins originaux, sans vulgarité ; affirmations non vérifiées de la vidéo de référence non reprises",
+  "musique": "pop comique rebondissante 134 bpm, originale (Runway), demandée « plus dynamique » par Nazik le 2026-12-05 ; −12 dB sous la voix"
 }
