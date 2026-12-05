@@ -355,7 +355,9 @@ exec(open(EP + '/scenes.py', encoding='utf-8').read())
 if MODE == "thumb":   # miniature 1280x720 dessinée par thumbnail(ctx) de l'épisode
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     thumbnail(cairo.Context(surf))
-    surf.write_to_png(WD + "/miniature.png"); print("OK", WD + "/miniature.png"); sys.exit(0)
+    surf.write_to_png(WD + "/miniature.png")
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "clean_meta.py"), WD + "/miniature.png"], check=True)
+    print("OK", WD + "/miniature.png"); sys.exit(0)
 
 # ---------- sous-titres (style « Shorts » : gros texte contouré, mot prononcé surligné en or) ----------
 # Réglages des sous-titres par épisode (meta, ép. 043 : laisser libres le bas et le bord droit de l'interface Shorts) :
@@ -853,7 +855,8 @@ class _P:
     def wait(self): pass
 ff = _P() if STILLS else subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                        "-i", WD + f"/audio_{MODE}.wav", "-vf", FINISH, "-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-crf", ("19" if MODE == "long" else "18"), *(["-maxrate", f"{int(_mm.get('maxrate_k', 1500))}k", "-bufsize", f"{2 * int(_mm.get('maxrate_k', 1500))}k"] if MODE == "long" else []), "-pix_fmt", "yuv420p", "-r", str(FPS),
-                       "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+                       "-c:a", "aac", "-b:a", "192k", "-flags:a", "+bitexact", "-fflags", "+bitexact", "-map_metadata", "-1",   # métadonnées neutres (Nazik, 2026-12-05)
+                       "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
 surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
 nf = int(TOTAL * FPS)
 for f in (STILLS or range(nf)):
@@ -886,4 +889,6 @@ for f in (STILLS or range(nf)):
     if STILLS: surf.write_to_png(WD + f"/still_{MODE}_{TNOW:05.1f}.png")
     if not STILLS and f % 300 == 0: print(MODE, f, "/", nf, flush=True)
 ff.stdin.close(); ff.wait()
+# métadonnées neutres sur le fichier livré (demande de Nazik, 2026-12-05) : ni balises d'encodeur ni chaîne « x264 - core … »
+if not STILLS: subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "clean_meta.py"), out], check=True)
 print("OK", out, TOTAL)
