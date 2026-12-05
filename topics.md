@@ -75,7 +75,7 @@ Les vidéos sont en anglais : traduire le sujet en titre anglais accrocheur au m
 - [ ] What if gravity doubled for 10 seconds? (priorité tendance)
 - [ ] What if you fell to the deepest point of the ocean? (priorité tendance)
 - [ ] What if a teaspoon of a neutron star landed on Earth? (priorité tendance)
-- [ ] Why can't you tickle yourself? (priorité tendance)
+- [x] Why can't you tickle yourself? (priorité tendance) — 2026-12-05, ép. 062 (UGC IA)
 - [ ] What if the Internet shut down for a whole day? (priorité tendance)
 - [ ] The ocean's biggest unsolved mysteries (priorité tendance)
 - [ ] Pourquoi avons-nous le hoquet ?
@@ -125,7 +125,7 @@ Les vidéos sont en anglais : traduire le sujet en titre anglais accrocheur au m
 - [ ] [SHORT] Why do your ears pop on a plane? (corps — trompe d'Eustache, différence de pression ; bâiller ou avaler)
 - [ ] [SHORT] Why is a bubble always round? (quotidien — tension de surface : la sphère enferme le plus de volume pour la plus petite surface)
 - [ ] [SHORT] Why do microwaves heat food unevenly? (quotidien — ondes stationnaires = points chauds et froids ; le plateau tournant sert à ça)
-- [ ] [SHORT] Why can't you tickle yourself? (corps — le cerveau (cervelet) prédit le mouvement et atténue la sensation ; études de Blakemore et al., 1998–2000)
+- [x] [SHORT] Why can't you tickle yourself? — 2026-12-05, ép. 062 (UGC IA) — (corps — le cerveau (cervelet) prédit le mouvement et atténue la sensation ; études de Blakemore et al., 1998–2000)
 - [ ] [SHORT] What happens to your taste buds when you cut sugar? (idée « Studio » relayée par Nazik le 2026-11-10 — « Stop sugar for 30 days » RECADRÉ : pas de calendrier jour par jour (souvent inventé) ; seulement des faits établis, ex. : étude randomisée (Wise et al., American Journal of Clinical Nutrition, 2016) : après des semaines avec moins de sucre, les aliments sucrés paraissent plus sucrés — VÉRIFIER les chiffres exacts avant d'écrire ; sucre AJOUTÉ seulement (pas les fruits) ; aucun conseil médical, aucune promesse santé.)
 - [ ] [SHORT] Why does a straw look broken in a glass of water? (illusion — réfraction : la lumière change de vitesse et de direction)
 
