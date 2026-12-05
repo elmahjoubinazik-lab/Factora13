@@ -1,0 +1,7 @@
+[
+ {"scene": "hook", "text": ["Try to tickle yourself. Right now. Go ahead!"]},
+ {"scene": "nothing", "text": ["Nothing, right?"]},
+ {"scene": "why", "text": ["That's because your brain is a total spoiler. Every time you move, it predicts what you're about to feel, and turns the feeling down."]},
+ {"scene": "robot", "text": ["Scientists even tested it with a tickle robot. Add a delay of just a fraction of a second, and it starts to tickle!"]},
+ {"scene": "lesson", "text": ["A tickle only works when your brain can't see it coming. Send this to the most ticklish person you know!"], "pause": 0.4}
+]

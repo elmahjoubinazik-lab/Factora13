@@ -1,0 +1,85 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -15,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.08)",
+  "max_pause": 0.22
+ },
+ "theme": "why",
+ "title": "You Can't Tickle Yourself. Here's Why 🤭",
+ "short_title": "You Can't Tickle Yourself. Here's Why 🤭",
+ "title_options": [
+  "You Can't Tickle Yourself. Here's Why 🤭",
+  "Your Brain Blocks Your Own Tickles 🤭",
+  "Tickling Yourself Is Impossible 🤭"
+ ],
+ "seo_intro": "Why can't you tickle yourself? Because your brain predicts the touch: every time you move, it knows what you're about to feel and turns the sensation down.\nIn a famous experiment, a tickle robot with a split-second delay made self-tickling feel more ticklish. No surprise, no tickle.",
+ "related": [
+  "69ZCE96ljgI",
+  "Z81hQPpo0zw",
+  "AeaXRk3NGX8"
+ ],
+ "sources_text": "Blakemore, Wolpert & Frith, \"Central cancellation of self-produced tickle sensation\", Nature Neuroscience (1998) (the cerebellum predicts the sensory consequences of our own movements and dampens them). Blakemore, Frith & Wolpert, \"Spatio-temporal prediction modulates the perception of self-produced stimuli\", Journal of Cognitive Neuroscience (1999) (robot interface: delays of 100 to 300 milliseconds made self-produced touch feel more ticklish). Blakemore, Wolpert & Frith, \"Why can't you tickle yourself?\", NeuroReport (2000).",
+ "lesson": "No surprise, no tickle: your brain turns down what it can predict.",
+ "comment": "Who's the most ticklish person you know? Tag them 🤭👇",
+ "tags": [
+  "why can't you tickle yourself",
+  "can you tickle yourself",
+  "why can't i tickle myself",
+  "tickle yourself",
+  "tickling science",
+  "why are people ticklish",
+  "ticklish",
+  "brain predicts touch",
+  "cerebellum tickle",
+  "tickle robot experiment",
+  "brain facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "x_text": "You can't tickle yourself 🤭\n\nYour brain predicts every move you make and turns the feeling down. Scientists tested it with a robot: add a split-second delay, and it starts to tickle.\n\nWho's the most ticklish person you know? #brain #science",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "ai_generated": false,
+ "visuels": "dessins maison (personnage mignon aux grands yeux, cerveau, robot à chatouilles) ; même voix et même musique que l'ép. 062 (UGC IA abandonné)",
+ "test": "S2-duree-30s",
+ "hashtags": [
+  "#tickle",
+  "#ticklish",
+  "#brainfacts",
+  "#sciencefacts"
+ ],
+ "disclaimer": "Original illustrations. Synthetic voice. Robot: simplified illustration of the experiment.",
+ "runway_tasks": {
+  "music": "fa466d3c-bf90-4969-aa33-fa7dd6d58750",
+  "voice": {
+   "hook": "9cfe7ffc-b3e8-45e7-b55c-7d92baa84372",
+   "nothing": "e8ba69e4-3d2b-4a80-b0c2-a7a3aaa09bb5",
+   "why": "50e8ede0-3910-42fd-8edf-d3eb3dc5fb0b",
+   "robot": "a7101606-d131-4966-b804-c91ce501ccd6",
+   "lesson": "00be4971-5f68-4529-b380-208a1db2a547"
+  }
+ },
+ "repris_de": "062-tickle-ugc (Nazik, 2026-12-05 : « on ne va pas mettre en place d'UGC IA, gardons le format dessins »)",
+ "tiktok_text": "You can't tickle yourself, and it's your brain's fault 🤭 Every time you move, your brain predicts what you're about to feel and turns the feeling down. Scientists even tested it with a tickle robot: add a split-second delay and it starts to tickle!\n\nNo surprise = no tickle 🧠\n\nSend this to the most ticklish person you know 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#tickle #brainfacts #sciencetok #learnontiktok #ticklish",
+ "instagram_text": "You can't tickle yourself, and it's your brain's fault 🤭 Every time you move, your brain predicts what you're about to feel and turns the feeling down. Scientists even tested it with a tickle robot: add a split-second delay and it starts to tickle!\n\nNo surprise = no tickle 🧠\n\nSend this to the most ticklish person you know 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#tickle #brainfacts #learnoninstagram #science #ticklish",
+ "facebook_text": "You can't tickle yourself, and it's your brain's fault 🤭 Every time you move, your brain predicts what you're about to feel and turns the feeling down. Scientists even tested it with a tickle robot: add a split-second delay and it starts to tickle!\n\nNo surprise = no tickle 🧠\n\nSend this to the most ticklish person you know 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#tickle #brainfacts #science"
+}
