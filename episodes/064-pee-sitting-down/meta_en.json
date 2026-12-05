@@ -1,0 +1,86 @@
+{
+  "format": "short_seul",
+  "hook_text": " ",
+  "fade": 0,
+  "cam": 0,
+  "out_size": "1080x1920",
+  "cap_y": 0.705,
+  "cap_cx": 0.46,
+  "cap_maxw": 0.74,
+  "cap_size": 74,
+  "cap_words": 3,
+  "cap_chars": 18,
+  "cap_hold_last": true,
+  "music": "none",
+  "music_file": "rw/music.mp3",
+  "music_gain_db": -15,
+  "finish": "photo",
+  "voix": {
+    "provider": "files",
+    "files_dir": "rw/voice",
+    "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.08)",
+    "max_pause": 0.2
+  },
+  "theme": "hygiene",
+  "ai_generated": false,
+  "test": "S2-duree-30s",
+  "runway_tasks": {
+    "music": "52de135f-55a1-486e-ba9e-abf35e25623d",
+    "voice": {
+      "hook": "26b7a1fe-ae3a-43e6-887a-47160a461677",
+      "splash": "6e79458b-4652-4045-9cb7-c38717d51dde",
+      "where": "5ccc7dfb-4115-41a4-875c-ac2aa7b687eb",
+      "lab": "d7b289b2-fe6f-4fa4-9e2b-b7e4024e590b",
+      "bonus": "fa552475-55d6-41c7-a0cd-a1094cf39327",
+      "lesson": "2fc192ce-6af3-40f2-90d6-b05da2dbf11f"
+    }
+  },
+  "title": "Peeing Standing Up Sprays Everywhere 😳",
+  "short_title": "Peeing Standing Up Sprays Everywhere 😳",
+  "title_options": [
+    "Peeing Standing Up Sprays Everywhere 😳",
+    "Guys Should Pee Sitting Down 🚽",
+    "Your Pee Bounces Out of the Toilet 💦"
+  ],
+  "seo_intro": "Should men pee sitting down? Peeing standing up sprays your bathroom, even with perfect aim.\nAbout six inches out, the stream breaks into drops that hit the water and bounce back onto the seat, the floor and your socks. Scientists filmed it in slow motion, and their best fix was simple: sit down.",
+  "related": [
+    "D2dTGiROFtg",
+    "4tlibpU_sgs"
+  ],
+  "sources_text": "Hurd, Truscott et al., BYU Splash Lab, \"Urinal dynamics\", American Physical Society, Division of Fluid Dynamics meeting (2013) (high-speed cameras and a simulated urethra: the stream breaks into drops about 6 inches from the body, the drops splash back, and sitting down is the most effective way to limit splash-back). de Jong et al., \"Urinating Standing versus Sitting: Position Is of Influence in Men with Prostate Enlargement\", PLOS ONE 9(7): e101320 (2014) (systematic review and meta-analysis of 11 studies: in men with lower urinary tract symptoms, sitting down lowered the volume left in the bladder; no difference in healthy men).",
+  "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations and diagram. General information, not medical advice.",
+  "lesson": "Sit down: less splash.",
+  "comment": "Send this to a guy who needs it 😳 Team sit or team stand? 🚽👇",
+  "hashtags": [
+    "#pee",
+    "#bathroom",
+    "#toilet",
+    "#sciencefacts"
+  ],
+  "tags": [
+    "should men pee sitting down",
+    "peeing standing up",
+    "pee sitting down",
+    "sitting vs standing to pee",
+    "why men should sit to pee",
+    "pee splash back",
+    "urine splash",
+    "toilet splash science",
+    "urinal dynamics",
+    "BYU splash lab",
+    "bathroom hygiene",
+    "enlarged prostate sitting down",
+    "factora",
+    "factora official",
+    "factoraofficiel",
+    "factora shorts",
+    "factora science"
+  ],
+  "tiktok_text": "Peeing standing up sprays your bathroom, even with perfect aim 😳 About 6 inches out, the stream breaks into drops that hit the water and bounce right back out: onto the seat, the floor, even your socks. Scientists filmed it in slow motion, and their best fix was simple: sit down 🚽\n\nSit down = less splash 💦\n\nSend this to a guy who needs it 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#pee #bathroom #sciencetok #didyouknow #learnontiktok",
+  "instagram_text": "Peeing standing up sprays your bathroom, even with perfect aim 😳 About 6 inches out, the stream breaks into drops that hit the water and bounce right back out: onto the seat, the floor, even your socks. Scientists filmed it in slow motion, and their best fix was simple: sit down 🚽\n\nSit down = less splash 💦\n\nSend this to a guy who needs it 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#pee #bathroom #science #didyouknow #learnoninstagram",
+  "facebook_text": "Peeing standing up sprays your bathroom, even with perfect aim 😳 About 6 inches out, the stream breaks into drops that hit the water and bounce right back out: onto the seat, the floor, even your socks. Scientists filmed it in slow motion, and their best fix was simple: sit down 🚽\n\nSit down = less splash 💦\n\nSend this to a guy who needs it 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#pee #bathroom #science",
+  "x_text": "Peeing standing up sprays your bathroom, even with perfect aim 😳\n\nAbout 6 inches out, the stream breaks into drops that bounce out of the bowl. Scientists' best fix: sit down 🚽\n\nTeam sit or team stand? #science #bathroom",
+  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+  "visuels": "dessins maison (personnages mignons aux grands yeux de l'ép. 063, toilettes expressives, schéma simplifié de la vessie) ; un plan nouveau toutes les ~1,2 s, fond de couleur différent à chaque plan",
+  "inspire_de": "thème d'une vidéo TikTok en français fournie par Nazik (2026-12-05) ; texte, gags et dessins originaux, sans vulgarité ; affirmations non vérifiées de la vidéo de référence non reprises"
+}
