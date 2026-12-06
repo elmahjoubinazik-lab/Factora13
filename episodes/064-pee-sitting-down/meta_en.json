@@ -12,7 +12,7 @@
   "cap_chars": 18,
   "cap_hold_last": true,
   "music": "none",
-  "music_file": "rw/music.mp3",
+  "music_file": "rw/music_A.mp3",
   "music_gain_db": -12,
   "finish": "photo",
   "voix": {
@@ -34,7 +34,12 @@
       "bonus": "fa552475-55d6-41c7-a0cd-a1094cf39327",
       "lesson": "2fc192ce-6af3-40f2-90d6-b05da2dbf11f"
     },
-    "music_v1_remplacee": "52de135f-55a1-486e-ba9e-abf35e25623d"
+    "music_v1_remplacee": "52de135f-55a1-486e-ba9e-abf35e25623d",
+    "music_options": {
+      "A_hiphop_westcoast": "d801abb2-c3bf-494d-b07a-0c92bbe8309d",
+      "B_trap": "fe1aa2f6-1dec-45c6-a0d4-3c892f512e09",
+      "C_dancepop": "f125e582-1556-4fda-b548-e918879fcbcd"
+    }
   },
   "title": "Peeing Standing Up Sprays Everywhere 😳",
   "short_title": "Peeing Standing Up Sprays Everywhere 😳",
@@ -84,5 +89,5 @@
   "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
   "visuels": "dessins maison (personnages mignons aux grands yeux de l'ép. 063, toilettes expressives, schéma simplifié de la vessie) ; un plan nouveau toutes les ~1,2 s, fond de couleur différent à chaque plan",
   "inspire_de": "thème d'une vidéo TikTok en français fournie par Nazik (2026-12-05) ; texte, gags et dessins originaux, sans vulgarité ; affirmations non vérifiées de la vidéo de référence non reprises",
-  "musique": "pop comique rebondissante 134 bpm, originale (Runway), demandée « plus dynamique » par Nazik le 2026-12-05 ; −12 dB sous la voix"
+  "musique": "en cours de choix par Nazik (2026-12-06) : A hip-hop West Coast, B trap, C dance-pop ; la pop comique 134 bpm (tâche 4fa2500c) n'a pas plu"
 }
