@@ -12,7 +12,7 @@
   "cap_chars": 18,
   "cap_hold_last": true,
   "music": "none",
-  "music_file": "rw/music_A.mp3",
+  "music_file": "rw/music.mp3",
   "music_gain_db": -12,
   "finish": "photo",
   "voix": {
@@ -25,7 +25,7 @@
   "ai_generated": false,
   "test": "S2-duree-30s",
   "runway_tasks": {
-    "music": "4fa2500c-4f16-4882-b500-6beef74943c6",
+    "music": "3a41361c-d530-4994-9a29-5fb92d0f9310",
     "voice": {
       "hook": "26b7a1fe-ae3a-43e6-887a-47160a461677",
       "splash": "6e79458b-4652-4045-9cb7-c38717d51dde",
@@ -91,5 +91,5 @@
   "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
   "visuels": "dessins maison (personnages mignons aux grands yeux de l'ép. 063, toilettes expressives, schéma simplifié de la vessie) ; un plan nouveau toutes les ~1,2 s, fond de couleur différent à chaque plan",
   "inspire_de": "thème d'une vidéo TikTok en français fournie par Nazik (2026-12-05) ; texte, gags et dessins originaux, sans vulgarité ; affirmations non vérifiées de la vidéo de référence non reprises",
-  "musique": "en cours de choix par Nazik (2026-12-06) : A hip-hop West Coast, B trap, C dance-pop, puis D tech house caribéenne et E house tropicale dancehall (style demandé : proche d'un titre tech house jamaïcain qu'elle aime ; composition originale, mélodie non reprise) ; la pop comique 134 bpm (tâche 4fa2500c) n'a pas plu"
+  "musique": "option E choisie par Nazik (2026-12-06) : house tropicale dancehall 124 bpm, composition originale (style proche d'un titre tech house jamaïcain qu'elle aime, mélodie non reprise), −12 dB sous la voix ; options écartées : pop comique 134 bpm, A hip-hop, B trap, C dance-pop, D tech house caribéenne"
 }
