@@ -1586,7 +1586,39 @@
       "visionnage_moyen_s": 15.6,
       "vu_en_entier_pct": 6.35,
       "nouveaux_abonnes": 1,
-      "note": "≈ 2× le plafond habituel TikTok (~230 vues) ; dernière heure = la meilleure (174 vues, courbe encore montante) ; Nazik a répondu aux commentaires dans la 1re heure"
+      "note": "≈ 2× le plafond habituel TikTok (~230 vues) ; dernière heure = la meilleure (174 vues, courbe encore montante) ; Nazik a répondu aux commentaires dans la 1re heure",
+      "public": {
+       "releve": "2026-12-06 23:20",
+       "non_followers_pct": 100,
+       "femmes_pct": 68,
+       "hommes_pct": 32,
+       "age": {
+        "18-24": 32,
+        "25-34": 38,
+        "35-44": 18,
+        "45-54": 6,
+        "55+": 6
+       },
+       "pays": {
+        "Royaume-Uni": 20.1,
+        "France": 8.6,
+        "Allemagne": 6.4,
+        "Suisse": 5.4,
+        "Pays-Bas": 4.8,
+        "Norvège": 4.1,
+        "Suède": 4.1,
+        "Belgique": 3.5,
+        "Pologne": 3.5,
+        "Lettonie": 3.2,
+        "Autre": 36.3
+       },
+       "jaime_pic_s": 1,
+       "mots_commentaires": [
+        "us men",
+        "thank god",
+        "real ones"
+       ]
+      }
      }
     ]
    }
