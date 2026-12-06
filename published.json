@@ -1565,12 +1565,31 @@
    "short_id": null,
    "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
    "thumbnail_set": null,
-   "tiktok": "manuel (Nazik)",
+   "tiktok": "publié par Nazik le 2026-12-06 à 19:48",
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-30s",
    "duree_s": 33.3,
    "theme": "hygiene",
-   "musique": "house tropicale dancehall originale (option E, choisie par Nazik)"
+   "musique": "house tropicale dancehall originale (option E, choisie par Nazik)",
+   "stats": {
+    "tiktok": [
+     {
+      "releve": "2026-12-06 23:18 (capture de Nazik)",
+      "publie": "2026-12-06 19:48",
+      "age_h": 3.5,
+      "vues": 479,
+      "likes": 10,
+      "commentaires": 14,
+      "partages": 4,
+      "enregistrements": 1,
+      "temps_total": "1:21:51",
+      "visionnage_moyen_s": 15.6,
+      "vu_en_entier_pct": 6.35,
+      "nouveaux_abonnes": 1,
+      "note": "≈ 2× le plafond habituel TikTok (~230 vues) ; dernière heure = la meilleure (174 vues, courbe encore montante) ; Nazik a répondu aux commentaires dans la 1re heure"
+     }
+    ]
+   }
   }
  ]
 }
