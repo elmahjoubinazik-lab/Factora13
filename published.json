@@ -1748,14 +1748,27 @@
    "short_id": null,
    "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
    "thumbnail_set": null,
-   "tiktok": "manuel (Nazik)",
+   "tiktok": "publié par Nazik le 2026-12-09 vers 16:00 (heure suisse ; version 55,6 s sans écran de fin ; étiquette de lieu « New York »)",
    "instagram": "manuel (Nazik)",
    "test": "S3-duree-55s-scientifique",
    "duree_s": 58.0,
    "theme": "why",
    "musique": "house tropicale originale 122 bpm (même famille que l'option E de l'ép. 064)",
    "titre": "Time Speeds Up As You Age. Here's Why ⏳ (titre suggéré, validé par Nazik le 2026-12-09)",
-   "versions": "YouTube 58,0 s avec écran de fin ; TikTok/Instagram 55,6 s sans écran de fin (test du taux de visionnage complet)"
+   "versions": "YouTube 58,0 s avec écran de fin ; TikTok/Instagram 55,6 s sans écran de fin (test du taux de visionnage complet)",
+   "stats": {
+    "tiktok": [
+     {
+      "releve": "2026-12-09 17:08 (capture de Nazik)",
+      "age_h": 1,
+      "vues": 207,
+      "likes": 19,
+      "commentaires": 0,
+      "enregistrements": 2,
+      "note": "1er relevé : 9 % de j'aime par vue (064 : 2 % à 3,5 h, 10 j'aime pour 479 vues) ; échantillon encore petit. Heure de publication différente du 064 (19:48)."
+     }
+    ]
+   }
   }
  ]
 }
