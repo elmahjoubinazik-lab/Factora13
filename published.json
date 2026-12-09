@@ -1659,6 +1659,81 @@
       "vues_encouragement_tiktok": 1053,
       "vues_organiques_estimees": 1956,
       "note": "bilan ≈ 24 h : plateau depuis ~6 h après la publication (+214 vues en 20 h 30 depuis 01:33) ; ≈ 8× l'ancien plafond organique TikTok (~230)"
+     },
+     {
+      "releve": "2026-12-09 15:40 (captures de Nazik)",
+      "age_h": 68,
+      "vues": 3244,
+      "spectateurs": 3000,
+      "spectateurs_24h": 248,
+      "likes": 41,
+      "commentaires": 22,
+      "partages": 17,
+      "enregistrements": 11,
+      "temps_total": "14:26:13",
+      "visionnage_moyen_s": 14.3,
+      "pct_moyen_regarde": 43,
+      "vu_en_entier_pct": 5.85,
+      "nouveaux_abonnes": 11,
+      "sources": {
+       "pour_toi": 90.0,
+       "recherche": 7.8,
+       "autre": 1.0,
+       "messages": 0.8,
+       "profil": 0.4,
+       "abonnements": 0.0,
+       "son": 0.0
+      },
+      "recherches": {
+       "pee": 26.8,
+       "stand to pee": 8.2
+      },
+      "public": {
+       "nouveaux_spectateurs_pct": 98,
+       "non_followers_pct": 100,
+       "femmes_pct": 67,
+       "hommes_pct": 32,
+       "age": {
+        "18-24": 33,
+        "25-34": 33,
+        "35-44": 14,
+        "45-54": 10,
+        "55+": 10
+       },
+       "pays": {
+        "Royaume-Uni": 35.9,
+        "Allemagne": 7.6,
+        "Italie": 7.1,
+        "Pays-Bas": 5.1,
+        "Pologne": 3.5,
+        "Suède": 3.4,
+        "Roumanie": 3.0,
+        "Irlande": 2.3
+       }
+      },
+      "jaime_pic_s": 1,
+      "mots_commentaires": [
+       "us men",
+       "two ways",
+       "thank god",
+       "smart move",
+       "real ones"
+      ],
+      "retention_pct": {
+       "1s": 83,
+       "2s": 74,
+       "3s": 69,
+       "5s": 62,
+       "8s": 51,
+       "12s": 40,
+       "20s": 29,
+       "26s": 24,
+       "28s": 21,
+       "30.4s_fin_voix": 12.5,
+       "33s": 5
+      },
+      "retention_source": "courbe mesurée au pixel sur la capture (± 2 points)",
+      "note": "plateau (+235 vues en ~42 h). Fin : la conclusion « So sit down… Send this to a guy who needs it! » (25,9–30,4 s) fait passer de 24 % à 12,5 %, puis l'écran de fin (30,4–33,3 s) de 12,5 % à ~5 % : sans écran de fin, « a regardé toute la vidéo » aurait été ≈ 12 % au lieu de 5,85 % (hypothèse testée avec la version TikTok de l'ép. 065). 67 % de femmes + 17 partages avec l'appel « Send this to a guy who needs it » : partage probable vers un homme de l'entourage (hypothèse). 7,8 % de trafic par la recherche (« pee », « stand to pee »)."
      }
     ]
    }
