@@ -1,0 +1,92 @@
+{
+  "format": "short_seul",
+  "hook_text": " ",
+  "fade": 0,
+  "cam": 0,
+  "out_size": "1080x1920",
+  "cap_y": 0.705,
+  "cap_cx": 0.46,
+  "cap_maxw": 0.74,
+  "cap_size": 74,
+  "cap_words": 3,
+  "cap_chars": 18,
+  "cap_hold_last": true,
+  "music": "none",
+  "music_file": "rw/music.mp3",
+  "music_gain_db": -12,
+  "finish": "photo",
+  "voix": {
+    "provider": "files",
+    "files_dir": "rw/voice",
+    "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.08)",
+    "max_pause": 0.2
+  },
+  "theme": "why",
+  "ai_generated": false,
+  "test": "S3-duree-55s-scientifique",
+  "runway_tasks": {
+    "music": "c550198a-ee8f-4802-a9c6-ed860a50308d",
+    "voice": {
+      "hook": "11556030-1b01-4b88-9b75-0630556f7314",
+      "brain": "7009fda1-d4c4-4806-b235-461e77828b39",
+      "kid": "f5c33899-06b1-4116-ad3e-4d971896e897",
+      "adult": "9df4dea3-3726-4b21-85f9-0a90440c4541",
+      "study": "32f28cfd-ce3c-4a6c-8412-bd9de4a19f1f",
+      "math": "a66a0d6a-e9bc-4d16-9605-88e6b1f39d76",
+      "trip": "5f70197c-f068-427e-b385-cb416c1c2cee",
+      "lesson": "984322a9-92af-4afb-9188-6ceeef13353f"
+    }
+  },
+  "title": "Time Speeds Up As You Age. Here's Why ⏳",
+  "short_title": "Time Speeds Up As You Age. Here's Why ⏳",
+  "title_options": [
+    "Time Speeds Up As You Age. Here's Why ⏳",
+    "Your Brain Makes Years Fly By Faster 🧠",
+    "Adult Years Really Do Feel Shorter ⏳"
+  ],
+  "seo_intro": "Why does time go faster as you get older? Your brain has no clock for years: looking back, it measures them in memories.\nKids live lots of firsts that become rich memories, adults repeat the same routine that leaves fewer memories, so the year feels shorter. Psychologists also point to proportion (one year is a fifth of a 5-year-old's life, two percent at fifty) and the holiday paradox.",
+  "related": [
+    "69ZCE96ljgI",
+    "AeaXRk3NGX8"
+  ],
+  "sources_text": "Wittmann, M. & Lehnhoff, S., \"Age effects in perception of time\", Psychological Reports 97(3): 921–935 (2005) (questionnaire, 499 people aged 14 to 94: the older the participants, the faster the last decade seemed to have passed).\nAvni-Babad, D. & Ritov, I., \"Routine and the perception of time\", Journal of Experimental Psychology: General 132(4): 543–550 (2003) (routine makes a period seem shorter in retrospect).\nBlock, R. A. & Zakay, D., \"Prospective and retrospective duration judgments: A meta-analytic review\", Psychonomic Bulletin & Review 4(2): 184–197 (1997) (looking back, duration is judged from what memory stored).\nJanet, P., \"Une illusion d'optique interne\", Revue philosophique (1877) (proportional idea: one year as a fraction of the life already lived).\nHammond, C., \"Time Warped: Unlocking the Mysteries of Time Perception\" (2012) (the holiday paradox).",
+  "disclaimer": "Original illustrations. Synthetic voice. Simplified chart and diagrams.",
+  "lesson": "New things = longer years.",
+  "comment": "Did this year fly by for you? ⏳ What was the newest thing you did this year? 👇",
+  "hashtags": [
+    "#time",
+    "#psychology",
+    "#brain",
+    "#memory"
+  ],
+  "tags": [
+    "why does time go faster as you get older",
+    "time speeds up as you age",
+    "why time flies as you get older",
+    "why do years go by faster",
+    "time perception",
+    "psychology of time",
+    "why does time fly",
+    "time flies",
+    "holiday paradox",
+    "proportional theory of time",
+    "memory and time perception",
+    "routine and time",
+    "why a year feels shorter",
+    "brain and time",
+    "factora",
+    "factora official",
+    "factoraofficiel",
+    "factora shorts",
+    "factora quiz",
+    "factora science"
+  ],
+  "tiktok_text": "Why does time go faster as you get older? ⏳ Your brain has no clock for years: looking back, it measures them in memories. Kids live tons of firsts (rich memories), adults repeat the same routine (fewer memories), so the year feels shorter 🧠\n\nNew things = longer years. Send this to someone who says this year flew by!\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#sciencetok #didyouknow #learnontiktok #factora #psychology #timeflies",
+  "instagram_text": "Why does time go faster as you get older? ⏳ Your brain has no clock for years: looking back, it measures them in memories. Kids live tons of firsts (rich memories), adults repeat the same routine (fewer memories), so the year feels shorter 🧠\n\nNew things = longer years. Send this to someone who says this year flew by!\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#science #didyouknow #learnoninstagram #psychology #timeflies",
+  "facebook_text": "Why does time go faster as you get older? ⏳ Your brain has no clock for years: looking back, it measures them in memories. Kids live tons of firsts, adults repeat the same routine, so the year feels shorter 🧠\n\nNew things = longer years. Send this to someone who says this year flew by!\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#psychology #brain #timeflies",
+  "x_text": "Why does a year feel shorter as you get older? ⏳\n\nYour brain judges past time by memories. Kids: tons of firsts. Adults: same routine, fewer memories, so the year shrinks.\n\nWhat was new for you this year? #psychology #science",
+  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+  "visuels": "dessins maison (héroïne enfant puis adulte, cerveau mignon aux grands yeux, albums de souvenirs épais / minces, graphiques et disques simplifiés) ; un plan nouveau toutes les ~1,2 s, fond de couleur différent à chaque plan",
+  "inspire_de": "idée de sujet d'une liste fournie par Nazik (2026-12-08) ; texte, gags et dessins originaux",
+  "musique": "house tropicale 122 bpm, composition originale (même famille que l'option E de l'ép. 064), −12 dB sous la voix"
+}

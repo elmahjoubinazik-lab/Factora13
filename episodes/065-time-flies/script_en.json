@@ -1,0 +1,10 @@
+[
+  {"scene": "hook", "text": ["Remember when summer break felt endless? Now a whole year flies by."]},
+  {"scene": "brain", "text": ["Your brain has no clock for years. It measures them in memories."]},
+  {"scene": "kid", "text": ["As a kid, everything is new: first snow, first bike, first day of school. New things become rich memories."]},
+  {"scene": "adult", "text": ["As adults, days repeat. Same commute, same desk, same routine. Routine leaves fewer memories."]},
+  {"scene": "study", "text": ["Fewer memories, so the year feels shorter. In a survey of nearly five hundred people, older adults felt the last decade went faster."]},
+  {"scene": "math", "text": ["Another idea: at five, one year is a fifth of your life. At fifty? Just two percent."]},
+  {"scene": "trip", "text": ["It's called the holiday paradox: a weekend trip full of new things often feels longer, looking back, than weeks of routine."]},
+  {"scene": "lesson", "text": ["Want longer years? Fill them with new things. Send this to someone who says this year flew by!"], "pause": 0.3}
+]

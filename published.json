@@ -1662,6 +1662,23 @@
      }
     ]
    }
+  },
+  {
+   "episode": "065",
+   "topic": "Time Speeds Up As You Age. Here's Why (le cerveau juge les années passées d'après les souvenirs : nouveautés = souvenirs riches, routine = peu de souvenirs ; enquête Wittmann & Lehnhoff 2005, 499 personnes ; théorie proportionnelle ; holiday paradox) — Short seul ≤ 60 s, plus scientifique (demande de Nazik), dessins maison",
+   "dir": "episodes/065-time-flies",
+   "date": "2026-12-09",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "S3-duree-55s-scientifique",
+   "duree_s": 58.0,
+   "theme": "why",
+   "musique": "house tropicale originale 122 bpm (même famille que l'option E de l'ép. 064)"
   }
  ]
 }
