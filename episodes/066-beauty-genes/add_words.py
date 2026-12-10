@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Ép. 066 — ajoute l'horodatage de chaque mot (build/words.json, transcription faster-whisper de build/voice.wav) aux phrases
+de build/timeline.json, pour des sous-titres calés mot à mot (la voix « files » n'en fournit pas). À relancer après tts.py."""
+import json, os, re
+B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build")
+tl = json.load(open(f"{B}/timeline.json")); ws = json.load(open(f"{B}/words.json")); i = 0
+norm = lambda s: re.sub(r"[^a-z']", "", s.lower().replace("’", "'"))
+for sg in tl:
+    for se in sg["sents"]:
+        toks = se["text"].split(); out = []
+        for tk in toks:
+            assert norm(tk) == ws[i][0], (tk, ws[i]); out.append([tk, ws[i][1], ws[i][2]]); i += 1
+        se["words"] = out
+assert i == len(ws), (i, len(ws))
+json.dump(tl, open(f"{B}/timeline.json", "w"), ensure_ascii=False)
+print("OK", i, "mots")

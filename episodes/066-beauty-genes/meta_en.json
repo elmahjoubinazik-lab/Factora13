@@ -1,0 +1,91 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -12,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.08)",
+  "max_pause": 0.2
+ },
+ "theme": "why",
+ "ai_generated": false,
+ "test": "accroche-hyper-promesse-30s",
+ "runway_tasks": {
+  "music": "16b93241-3ec6-4f68-ae10-36dc85a632c6",
+  "voice": {
+   "hook": "40d6f071-7c25-40e0-b95e-caca1f59647f",
+   "study": "fc1351e7-8ab6-40b2-b5f4-424a548109d9",
+   "jaw": "72718176-5d0b-466f-8e14-5efb123dcad7",
+   "twist": "4320abfa-25a5-4257-84ab-55bc9a8d5053",
+   "lesson": "2e69c792-5ef7-40fd-a867-e094c94761ee"
+  }
+ },
+ "title": "Sorry Guys, Beauty Goes to Your Sister 😏",
+ "short_title": "Sorry Guys, Beauty Goes to Your Sister 😏",
+ "title_options": [
+  "Sorry Guys, Beauty Goes to Your Sister 😏",
+  "Sorry Guys, Beauty Skips Sons 😏",
+  "Beauty Goes to Daughters, Not Sons 😏"
+ ],
+ "seo_intro": "Do beautiful parents have beautiful daughters? A University of St Andrews study of family photos found that parents' attractiveness predicted their daughters' attractiveness, but showed no clear link with their sons'.\nWhat fathers and sons shared was masculinity (a square jaw, a strong brow), which is not the same as beauty, and a large twin study found that men with very masculine faces tended to have less attractive sisters. Every child gets a new shuffle of genes.",
+ "related": [
+  "69ZCE96ljgI",
+  "AeaXRk3NGX8",
+  "Z81hQPpo0zw"
+ ],
+ "sources_text": "Cornwell, R. E. & Perrett, D. I., \"Sexy sons and sexy daughters: the influence of parents' facial characteristics on offspring\", Animal Behaviour 76(6): 1843–1853 (2008) (University of St Andrews; family photographs: parents' attractiveness predicted daughters' attractiveness; fathers and sons resembled each other in facial masculinity).\nLee, A. J., Mitchem, D. G., Wright, M. J., Martin, N. G., Keller, M. C. & Zietsch, B. P., \"Genetic factors that increase male facial masculinity decrease facial attractiveness of female relatives\", Psychological Science 25(2): 476–484 (2014) (1,299 twins and siblings: male facial masculinity was unrelated to attractiveness; masculine men tended to have less attractive sisters).\nMitchem, D. G. et al., \"Estimating the sex-specific effects of genes on facial attractiveness and sexual dimorphism\", Behavior Genetics 44(3): 270–281 (2014) (facial attractiveness is partly heritable in both sexes).",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified diagram. Attractiveness in these studies = ratings of facial photos by volunteers; it is partly heritable in both sons and daughters, and every child gets a new mix of genes.",
+ "lesson": "Every child = a new gene shuffle.",
+ "comment": "Team sister or team brother: who got the beauty genes in your family? 👇",
+ "hashtags": [
+  "#beauty",
+  "#genetics",
+  "#siblings",
+  "#psychology"
+ ],
+ "tags": [
+  "sorry guys beauty goes to your sister",
+  "do daughters inherit beauty",
+  "beautiful parents beautiful daughters",
+  "do beautiful parents have beautiful children",
+  "is beauty genetic",
+  "beauty genes",
+  "attractiveness genetics",
+  "do sons inherit looks from parents",
+  "who gets the beauty genes",
+  "sister got the looks",
+  "siblings beauty",
+  "masculine face attractiveness",
+  "twin study attractiveness",
+  "St Andrews study beauty",
+  "genetics of attractiveness",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "tiktok_text": "Beautiful parents pass their beauty to their daughters... not their sons 😏 Sorry guys! A study of family photos found that beautiful moms and dads predicted beautiful daughters, but showed no clear link with sons. Dads and sons shared masculinity instead: a square jaw, a strong brow 💪\n\nEvery child gets a new shuffle of genes. Tag your sibling who got the beauty genes!\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#sciencetok #didyouknow #learnontiktok #factora #genetics #siblings",
+ "instagram_text": "Beautiful parents pass their beauty to their daughters... not their sons 😏 Sorry guys! A study of family photos found that beautiful moms and dads predicted beautiful daughters, but showed no clear link with sons. Dads and sons shared masculinity instead: a square jaw, a strong brow 💪\n\nEvery child gets a new shuffle of genes. Tag your sibling who got the beauty genes!\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#science #didyouknow #learnoninstagram #genetics #siblings",
+ "facebook_text": "Beautiful parents pass their beauty to their daughters... not their sons 😏 Sorry guys! A study of family photos found that beautiful moms and dads predicted beautiful daughters, but showed no clear link with sons. Dads and sons shared masculinity instead: a square jaw, a strong brow 💪\n\nEvery child gets a new shuffle of genes. Tag your sibling who got the beauty genes!\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#beauty #genetics #siblings",
+ "x_text": "Sorry guys 😏 Beautiful parents pass their beauty to their daughters, not their sons.\n\nA study of family photos: beautiful moms and dads predicted beautiful daughters. Sons? No clear link.\n\nTeam sister or team brother? #genetics #science",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "visuels": "dessins maison (famille cartoon fictive : papa, maman, fille, fils ; personnages mignons aux grands yeux, modèle 063/065), un plan toutes les ~1,2 s ; aucune personne réelle",
+ "inspire_de": "idée de Nazik d'après une vidéo TikTok en français (fils d'un acteur célèbre qui ne lui ressemble pas ; étude Cornwell & Perrett 2008) ; script, dessins et musique 100 % originaux, sans personne réelle",
+ "musique": "Runway eleven-music-v2.5 instrumentale originale (pop légère, régulière), -12 dB sous la voix"
+}
