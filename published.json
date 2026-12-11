@@ -1800,6 +1800,26 @@
    "musique": "pop légère instrumentale originale (Runway eleven-music-v2.5), -12 dB sous la voix",
    "titre": "Sorry Guys, Beauty Goes to Your Sister 😏 (titre n° 1, validé par Nazik le 2026-12-10)",
    "versions": "YouTube 37,3 s avec écran de fin ; TikTok/Instagram 34,9 s sans écran de fin"
+  },
+  {
+   "episode": "067",
+   "topic": "You've Been Brushing Wrong (après le brossage : cracher sans rincer, car l'eau dilue le fluor du dentifrice ; bain de bouche à un autre moment, ex. après le déjeuner ; pour rincer, attendre 15–20 min ; NHS, ADA) — Short seul ~34 s, accroche provocatrice « wrong your entire life », dessins maison",
+   "dir": "episodes/067-spit-dont-rinse",
+   "date": "2026-12-11",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "accroche-provocatrice-wrong-30s",
+   "duree_s": 36.9,
+   "theme": "hygiene",
+   "voix": "Kokoro af_heart (secours : quota ElevenLabs épuisé, Runway déconnecté)",
+   "musique": "dance-pop instrumentale originale (Runway eleven-music-v2.5, option C générée pour l'ép. 064, non publiée), -12 dB sous la voix",
+   "titre": "You've Been Brushing Wrong 🪥 (titre et accroche n° 1 validés par Nazik le 2026-12-11)",
+   "versions": "YouTube 36,9 s avec écran de fin ; TikTok/Instagram 34,5 s sans écran de fin"
   }
  ]
 }

@@ -1,0 +1,8 @@
+[
+ {"scene": "hook", "text": ["You've been brushing your teeth wrong your entire life.", "It's the last two seconds."]},
+ {"scene": "fluor", "text": ["Fluoride is the cavity fighter in your toothpaste.", "Left on your teeth, it helps your enamel resist the acids that cause cavities."]},
+ {"scene": "rinse", "text": ["But one big rinse of water dilutes it, and sends it down the drain."]},
+ {"scene": "fix", "text": ["That's why dentists say: spit, don't rinse.", "Spit out the foam, and leave the rest."]},
+ {"scene": "bonus", "text": ["Same for mouthwash: use it at another time, like after lunch.", "Want to rinse? Wait fifteen to twenty minutes."]},
+ {"scene": "lesson", "text": ["Spit. Don't rinse.", "Send this to someone who rinses!"], "pause": 0.3}
+]
