@@ -2,7 +2,8 @@
 
 La version dessinée (commit 5cf1b07) n'est **pas** publiée et ne doit pas l'être : une seule version de ce Short sera mise en ligne.
 Même texte (`script_en.json`), même titre « You've Been Brushing Wrong 🪥 », même affiche-promesse, mêmes sources.
-Bloqué le 2026-12-11 : connecteur Runway déconnecté (Nazik doit le reconnecter sur claude.ai, puis nouvelle session).
+**Produit le 2026-12-11** (connecteur Runway reconnecté par Nazik) : 10 images clés `nano-banana-3` 9:16 2K, 8 clips `gen-4.5` 9:16 5 s (dent et crachat refaits une fois : film de fluor qui devenait gélatine, lavabo noyé de mousse), voix Jessica via Runway (eleven_v4, 1.1 + atempo 1.045), ≈ 490 crédits. Identifiants des tâches : `meta_en.json → runway_tasks`.
+Seuls les passages propres des clips sont gardés : hook 0–3,4 s, dentifrice 0–2,4 s, dent 0–1,3 s, évier 0–3,8 s, crachat 0–1,6 s, verre qui éclabousse 0–0,8 s (au-delà : formes parasites) ; le reste en images clés avec zoom lent.
 
 ## Règles
 - Images clés `nano-banana-pro` 9:16 2K (20 crédits), clips `gen-4.5` image → vidéo 9:16 5 s (60 crédits) ; regarder chaque image, planche contact de chaque clip (§ 3 bis de CLAUDE.md, modèle `episodes/035-cookiecutter-shark`).

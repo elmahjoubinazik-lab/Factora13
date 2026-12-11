@@ -16,15 +16,13 @@
  "music_gain_db": -12,
  "finish": "photo",
  "voix": {
-  "provider": "kokoro",
-  "melange": {
-   "af_heart": 1.0
-  },
-  "vitesse": 1.12,
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.1)",
   "max_pause": 0.2
  },
  "theme": "hygiene",
- "ai_generated": false,
+ "ai_generated": true,
  "test": "accroche-provocatrice-wrong-30s",
  "title": "You've Been Brushing Wrong 🪥",
  "short_title": "You've Been Brushing Wrong 🪥",
@@ -40,7 +38,7 @@
   "poT_oiM8RAY"
  ],
  "sources_text": "NHS, How to keep your teeth clean: https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/ (spit out toothpaste after brushing, don't rinse, as rinsing washes away the concentrated fluoride; use mouthwash at a different time, such as after lunch).\nNHS, Fluoride: https://www.nhs.uk/conditions/Fluoride\nADA News (American Dental Association), Should you rinse after brushing?: https://adanews.ada.org/huddles/should-you-rinse-after-brushing/\nADA News, Rinsing immediately after brushing, effects and recommendations: https://adanews.ada.org/huddles/rinsing-immediately-after-brushing-effects-and-recommendations/ (leaving fluoride on teeth helps enamel resist acids; if you rinse, wait 15 to 20 minutes).\nChestnutt, I. G. et al., Community Dentistry and Oral Epidemiology 26: 406–411 (1998), and Machiulskiene, V. et al., Caries Research (2002): the studies on post-brushing rinsing are mixed, so the advice is framed as dentists' recommendation.",
- "disclaimer": "Original illustrations. Synthetic voice. Simplified illustration. General information, not medical advice: the benefit matters most for people prone to cavities, so ask your dentist what's right for you.",
+ "disclaimer": "The tooth scenes are a simplified illustration. General information, not medical advice: the benefit matters most for people prone to cavities, so ask your dentist what's right for you.",
  "lesson": "Spit. Don't rinse.",
  "comment": "Be honest: did you rinse this morning? 👇",
  "hashtags": [
@@ -72,13 +70,84 @@
   "factora quiz",
   "factora science"
  ],
- "tiktok_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#sciencetok #didyouknow #learnontiktok #factora #teeth #dentist",
- "instagram_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#science #didyouknow #learnoninstagram #teeth #dentist",
- "facebook_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n#teeth #dentist #oralhealth",
+ "tiktok_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n#sciencetok #didyouknow #learnontiktok #factora #teeth #dentist",
+ "instagram_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n#science #didyouknow #learnoninstagram #teeth #dentist",
+ "facebook_text": "You've been brushing your teeth wrong 🪥 It's the last 2 seconds: one big rinse of water after brushing dilutes the fluoride from your toothpaste and sends it down the drain. Dentists say: spit out the foam, don't rinse. Fluoride left on your teeth helps your enamel resist the acids that cause cavities. Mouthwash? Use it at another time, like after lunch. Want to rinse? Wait 15 to 20 minutes.\n\nSend this to someone who rinses!\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n#teeth #dentist #oralhealth",
  "x_text": "You've been brushing your teeth wrong 🪥\n\nOne big rinse of water after brushing washes away the fluoride. Dentists say: spit, don't rinse.\n\nBe honest: did you rinse this morning? #teeth #dentist",
  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
- "visuels": "dessins maison (personnage mignon aux grands yeux des ép. 063–066, dent mignonne, fluor en super-héros, gouttes d'acide, lavabo, dentiste, minuteur), un plan toutes les ~1,2 s ; aucune personne réelle",
+ "visuels": "version réaliste Runway (demande de Nazik, 2026-12-11) : 10 images clés nano-banana-3 9:16 2K (salle de bains, verre d'eau, dentifrice, dent avec film de fluor, lavabo, dentiste ganté, bain de bouche, déjeuner, minuteur, verre qui éclabousse) et 6 clips gen-4.5 9:16 5 s, dont seuls les passages propres sont gardés (contrôle par planches contact ; dent et crachat refaits une fois) ; mains, objets et gros plans seulement, aucun visage ; textes, cercles rouges, ❌ et minuteur dessinés par-dessus ; un plan toutes les ≤ 2 s. La version dessinée (commit 5cf1b07) n'est PAS à publier.",
  "inspire_de": "sujet proposé par Factora et choisi par Nazik (recherche YouTube : Shorts « toothpaste / brushing wrong » à 60 M, 39,6 M et 28 M de vues) ; script, dessins et musique 100 % originaux",
  "musique": "Runway eleven-music-v2.5 instrumentale originale (dance-pop, option C générée pour l'ép. 064 et non publiée), -12 dB sous la voix",
- "voix_note": "Kokoro af_heart, voix de secours : quota ElevenLabs épuisé (23 crédits) et connecteur Runway déconnecté le 2026-12-11"
+ "voix_note": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9) via Runway generate_speech eleven_v4, vitesse 1.1, puis atempo 1.045 (≈ débit 1.15 habituel) ; sous-titres mot à mot par faster-whisper, recalés à la main",
+ "clips": [
+  {
+   "name": "c_hook",
+   "file": "hook.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_paste",
+   "file": "paste.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_tooth",
+   "file": "tooth.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_drain",
+   "file": "drain.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_spit",
+   "file": "spit.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_gulp",
+   "file": "gulp.mp4",
+   "from": 0.0,
+   "to": 1.5,
+   "dur": 1.5
+  }
+ ],
+ "runway_tasks": {
+  "images": {
+   "hook": "10ddd73f-3d36-4176-9b97-bcdcef544698",
+   "paste": "cad03b70-8c74-435a-b9b6-c2bc430831f7",
+   "tooth": "dffee53f-0b4a-48c5-be70-11d914933663",
+   "drain": "ee146d24-3ee5-46d6-9e6c-be0166395ef6",
+   "dentist": "dbdae6ca-d591-4083-b7ce-3a816b0d9253",
+   "spit": "3ea8fe9a-4a22-422e-bb26-eb07ff68eb36",
+   "mouthwash": "ebf59807-012f-4882-86d8-90c91387bf3c",
+   "lunch": "f32ade9c-0f4e-42c9-a0d3-1b573ceac835",
+   "timer": "f4be325a-3192-498c-ac69-64936d055025",
+   "gulp": "4015bad3-55f3-4e67-8943-047b422dfd6a"
+  },
+  "clips": {
+   "hook": "4d5ff75c-0f6e-44a1-8fe3-a39a57f676cf",
+   "paste": "e3eecba6-4801-42b3-af60-b4acaa937de9",
+   "tooth": "131eeaae-f6c9-4099-8f4d-20beb7d5b3f7",
+   "drain": "d9d9f32c-c351-4056-a39f-af3678380720",
+   "spit": "7c211563-a791-4b0a-a310-2c12a0470d05",
+   "gulp": "c47d25ba-72fd-4128-9d23-25fed7059bf4",
+   "rejetes": [
+    "858b3b28-6cb7-45ad-8a00-17fa8f850ba6",
+    "943f0973-c070-42fa-ba3e-6db8820a15d4"
+   ]
+  },
+  "credits": "≈ 490 crédits (10 images × 6, 8 clips × 60, 11 phrases de voix)"
+ }
 }
