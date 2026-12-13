@@ -1882,6 +1882,29 @@
      "note": "Instagram : plus de repartages en 3 h que les Reels récents (capture envoyée par Nazik)"
     }
    }
+  },
+  {
+   "episode": "070",
+   "topic": "Your Shower Can't Stop Armpit Smell (la sueur fraîche des aisselles ne sent rien : Staphylococcus hominis la transforme en thioalcools soufrés ; des bactéries survivent à la douche au fond des follicules pileux ; déodorant ≠ anti-transpirant, souvent conseillé le soir sur peau sèche ; gène ABCC11 : cérumen sec et peu d'odeur) — Short vertical de 2 min 24, en 4 chapitres",
+   "dir": "episodes/070-armpit-smell",
+   "date": "2026-12-13",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "format-2min30-chapitres",
+   "duree_s": 144.0,
+   "theme": "hygiene",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "pop enjouée et décalée originale (Runway eleven-music-v2.5, 118 bpm), -10 dB sous la voix",
+   "titre": "Your Shower Can't Stop Armpit Smell 😳 (demande de Nazik : « une longue de 2 minutes 30 » ; plan, accroche « Showered this morning? Your armpits already smell again. » et titre n° 1 validés : « Ok avec tes recommandations »)",
+   "versions": "YouTube 144,0 s avec écran de fin ; TikTok/Instagram 141,6 s sans écran de fin",
+   "visuels": "dessins maison, aucune image d'IA : la fille au drap de bain qui sent son aisselle, le nuage d'odeur, S. hominis « WANTED », coupe de peau simplifiée, sticks déodorant / anti-transpirant, lit et lune, oreille au cérumen sec ou collant, ADN « ABCC11 » ; promesse « 4 things » avec pastilles de progression 1-2-3-4 ; un plan nouveau toutes les ~1,4 s",
+   "ai_generated": false,
+   "son": "bruitages originaux (Runway) : douche, reniflement, « beurk », bulles, réveil, déglutition ; whoosh, tic-tac, ding, montées et impacts du moteur"
   }
  ]
 }
