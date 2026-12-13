@@ -88,6 +88,7 @@ def tag(ctx, s, a=1.0):
     text(ctx, s, x0 + 20 * U, y0, 30 * U, (0.94, 0.95, 1.0), 0.95 * a, align="l")
 
 def ell(ctx, x, y, rx, ry, rot=0.0):
+    if abs(rx) < 1e-3 or abs(ry) < 1e-3: return   # taille nulle (apparition animée) : rien à dessiner
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(rx, ry); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
 
 def star_path(ctx, x, y, r, n=5, inner=0.45, rot=-math.pi / 2):
@@ -1929,6 +1930,7 @@ def cover(ctx):
     ctx.save(); ctx.translate(W * 0.50, H * 0.47); ctx.scale(1.14, 1.14); ctx.translate(-W * 0.50, -H * 0.44)
     bathroom(ctx, T, "cyan"); open_girl(ctx, T, "gross", 0.6)
     ctx.restore()
+    stink_cloud(ctx, W * 0.875, H * 0.575, W * 0.085, T, "grump", 1.0)   # le nuage d'odeur, à côté de l'aisselle
     scrim(ctx, 0.33, 0.55)
     poster_text(ctx, "YOUR SHOWER", W * 0.5, H * 0.185, 175 * U, YEL, W * 0.90)
     poster_text(ctx, "CAN'T STOP", W * 0.5, H * 0.262, 190 * U, WHITE, W * 0.90)
