@@ -1823,6 +1823,28 @@
    "visuels": "Runway : 10 images clés nano-banana-3 + 8 clips gen-4.5 (mains, objets, aucun visage), ≈ 490 crédits",
    "ai_generated": true,
    "a_faire_a_la_publication": "cocher « contenu modifié ou synthétique » dans Studio et le label IA sur TikTok / Instagram"
+  },
+  {
+   "episode": "068",
+   "topic": "Cracking Knuckles Won't Cause Arthritis (craquer ses doigts ne donne pas d'arthrose : un médecin a craqué seulement sa main gauche pendant 60 ans, aucune arthrose dans les deux mains ; études plus larges : pas de lien ; le pop = bulle de gaz dans le liquide articulaire ; ~20 min avant de pouvoir recraquer) — Short seul ~33 s, dessins maison",
+   "dir": "episodes/068-knuckle-cracking",
+   "date": "2026-12-13",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "accroche-hyper-promesse-mythe",
+   "duree_s": 35.8,
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "instrumentale originale (Runway eleven-music-v2.5), -12 dB sous la voix",
+   "titre": "Cracking Knuckles Won't Cause Arthritis 😳 (titre et accroche n° 1 validés par Nazik le 2026-12-13)",
+   "versions": "YouTube 35,8 s avec écran de fin ; TikTok/Instagram 33,4 s sans écran de fin",
+   "visuels": "dessins maison (personnages mignons aux grands yeux, modèle 064) ; aucune image Runway, à la demande de Nazik (7 images clés générées avant sa demande, non utilisées)",
+   "ai_generated": false
   }
  ]
 }
