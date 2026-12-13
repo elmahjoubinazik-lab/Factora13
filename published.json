@@ -1846,6 +1846,29 @@
    "visuels": "dessins maison ; v2 : nouvelle illustration des mains qui craquent (doigts entrecroisés vus de dos, image 1 = tes mains en gros plan), demandée par Nazik ; aucune image Runway (7 images clés générées avant sa demande, non utilisées)",
    "ai_generated": false,
    "son": "craquements de doigts originaux (bruitages Runway) calés sur chaque POP!, demandés par Nazik ; voix Jessica, musique originale -12 dB"
+  },
+  {
+   "episode": "069",
+   "topic": "Toilet Scrolling: 46% More Hemorrhoids (le téléphone aux toilettes : 46 % de risque d'hémorroïdes en plus dans une étude de 2025, 5× plus souvent assis plus de 5 min ; tout le monde a des hémorroïdes, elles gênent quand elles gonflent) — Short seul ~35 s, dessins maison",
+   "dir": "episodes/069-toilet-scrolling",
+   "date": "2026-12-13",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "accroche-hyper-promesse-quotidien",
+   "duree_s": 35.5,
+   "theme": "hygiene",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "funk-pop entraînante originale (Runway eleven-music-v2.5, 124 bpm), -10 dB sous la voix (demande de Nazik : « musique entraînante »)",
+   "titre": "Toilet Scrolling: 46% More Hemorrhoids 😳 (titre n° 1 et accroche n° 1 « Watching this on the toilet? Your butt is paying for it. » validés par Nazik le 2026-12-13)",
+   "versions": "YouTube 35,5 s avec écran de fin ; TikTok/Instagram 33,1 s sans écran de fin",
+   "visuels": "dessins maison (aucune image Runway, demande de Nazik) : l'homme qui scrolle aux toilettes, plan « vu par toi » où ton écran montre cette vidéo, la pêche mignonne (= ton derrière) qui paie / s'enfonce / rougit, caisse enregistreuse, chrono qui passe 5:00, manomètre, coussinets aux grands yeux qui gonflent, porte « NO PHONES » ; un plan nouveau toutes les ~1,1 s",
+   "ai_generated": false,
+   "son": "bruitages originaux (Runway) : notifications, défilement, caisse « ka-ching », horloge, enfoncement, pression, disque rayé (« plot twist »), ballon, chasse d'eau finale"
   }
  ]
 }
