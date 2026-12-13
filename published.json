@@ -1837,14 +1837,15 @@
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "accroche-hyper-promesse-mythe",
-   "duree_s": 35.8,
+   "duree_s": 34.5,
    "theme": "why",
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "instrumentale originale (Runway eleven-music-v2.5), -12 dB sous la voix",
-   "titre": "Cracking Knuckles Won't Cause Arthritis 😳 (titre et accroche n° 1 validés par Nazik le 2026-12-13)",
-   "versions": "YouTube 35,8 s avec écran de fin ; TikTok/Instagram 33,4 s sans écran de fin",
-   "visuels": "dessins maison (personnages mignons aux grands yeux, modèle 064) ; aucune image Runway, à la demande de Nazik (7 images clés générées avant sa demande, non utilisées)",
-   "ai_generated": false
+   "titre": "Cracking Knuckles Won't Cause Arthritis 😳 (titre validé par Nazik le 2026-12-13 ; accroche n° 1 « Cracking your knuckles won't give you arthritis. One doctor spent sixty years proving it. » choisie par Nazik)",
+   "versions": "YouTube 34,5 s avec écran de fin ; TikTok/Instagram 32,1 s sans écran de fin (v2 du 2026-12-13 : remplace la v1 de 35,8 s, qui ne doit pas être mise en ligne)",
+   "visuels": "dessins maison ; v2 : nouvelle illustration des mains qui craquent (doigts entrecroisés vus de dos, image 1 = tes mains en gros plan), demandée par Nazik ; aucune image Runway (7 images clés générées avant sa demande, non utilisées)",
+   "ai_generated": false,
+   "son": "craquements de doigts originaux (bruitages Runway) calés sur chaque POP!, demandés par Nazik ; voix Jessica, musique originale -12 dB"
   }
  ]
 }

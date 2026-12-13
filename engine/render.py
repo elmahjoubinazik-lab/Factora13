@@ -683,8 +683,17 @@ def music_hype(total, sr=SR, bpm=140):
     fade = np.clip(tt / 0.05, 0, 1) * np.clip((total - tt) / 1.2, 0, 1)
     return out * fade * 0.30   # ~12 dB sous la voix
 
+_SFXF = {}
+def _sfx_file(path, sr):
+    """Bruitage enregistré (fichier de build/, ex. craquement de doigts généré pour l'ép. 068), décodé une seule fois."""
+    if path not in _SFXF:
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(WD, path), "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"], capture_output=True, check=True).stdout
+        _SFXF[path] = np.frombuffer(pcm, dtype=np.float32).copy()
+    return _SFXF[path]
+
 def sfx_track(total, events, sr=SR):
-    """Bruitages : thunder (coup de tonnerre), heartbeat (battements qui accélèrent, dur), riser, whoosh, ping (sonar), shimmer (scintillement), tick (chrono), ding (bonne réponse), hit (impact grave)."""
+    """Bruitages : thunder (coup de tonnerre), heartbeat (battements qui accélèrent, dur), riser, whoosh, ping (sonar), shimmer (scintillement), tick (chrono), ding (bonne réponse), hit (impact grave),
+    file (fichier audio de build/ : {"type": "file", "file": "rw/sfx/x.wav", "vol": 0.6})."""
     n = int(total * sr); out = np.zeros(n, np.float32); rng = np.random.default_rng(11)
     for ev in events:
         i0 = int(ev["t"] * sr); kind = ev["type"]
@@ -729,6 +738,8 @@ def sfx_track(total, events, sr=SR):
             L = int(0.09 * sr); tl = np.arange(L) / sr
             seg = ((np.sin(2 * np.pi * 1900 * tl) + 0.5 * np.sin(2 * np.pi * 3100 * tl)) * np.exp(-tl / 0.012) * np.minimum(1, tl / 0.001)).astype(np.float32)
             seg *= 0.30 * float(ev.get("vol", 1.0))
+        elif kind == "file":
+            seg = _sfx_file(ev["file"], sr) * float(ev.get("vol", 1.0))
         elif kind == "ding":   # bonne réponse (ép. 049, quiz) : deux notes claires montantes
             L = int(0.9 * sr); tl = np.arange(L) / sr; seg = np.zeros(L, np.float32)
             for dl, f in ((0.0, 1318.5), (0.09, 1760.0)):
@@ -804,6 +815,7 @@ try:
         if seg0: _SFX.append({**ev, "t": seg0["start"] + ev.get("at", 0.0)})
 except Exception:
     pass
+_SFX += [dict(e) for e in globals().get("SFX_EXTRA", [])]   # bruitages calés par le scenes.py lui-même (temps absolus « t », ex. un craquement à chaque « POP! »)
 SFX_TIMES = [(e["t"], e["type"]) for e in _SFX]
 _NOFADE = float(_mm.get("fade", 0.3)) == 0
 _CAM = float(_mm.get("cam", 1.0))   # meta « cam » = 0 : pas de zoom/panoramique automatique (les scènes gèrent leur caméra)

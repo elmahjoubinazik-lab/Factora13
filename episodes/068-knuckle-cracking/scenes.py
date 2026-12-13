@@ -466,24 +466,79 @@ def fist_ball(ctx, x, y, r, skin=SKIN):
         ctx.new_path(); ctx.arc(x - r * 0.62 + j * r * 0.42, y - r * 0.45, r * 0.21, math.pi, 2 * math.pi); ctx.set_line_width(4 * U); rgba(ctx, LINE, 0.55); ctx.stroke()
     return [(x - r * 0.62 + j * r * 0.42, y - r * 0.80) for j in range(4)]
 
-def clasp(ctx, cx, cy, r, T, skin=SKIN, skin_d=SKIN_D, squeeze=0.0):
-    """Mains jointes, doigts entrecroisés, qui poussent vers l'avant pour faire craquer ; renvoie les points des jointures."""
-    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-    w_ = 2.0 * r * (1 + 0.05 * squeeze); h_ = 1.05 * r; fw = w_ / 8
-    for sgn in (-1, 1):   # pouces sur les côtés, vers le haut
-        ctx.save(); ctx.translate(cx + sgn * (w_ / 2 - fw * 0.2), cy - h_ * 0.15); ctx.rotate(sgn * 0.42)
-        rrect(ctx, -fw * 0.55, -h_ * 0.95, fw * 1.1, h_ * 0.95, fw * 0.55); outline_fill(ctx, skin, 7); ctx.restore()
-    for i in range(8):    # 8 doigts entrecroisés, une main sur deux
-        fx = cx - w_ / 2 + fw * (i + 0.5)
-        rrect(ctx, fx - fw * 0.47, cy - h_ * 0.95, fw * 0.94, h_ * 0.95, fw * 0.46); outline_fill(ctx, skin if i % 2 == 0 else skin_d, 7)
-        rrect(ctx, fx - fw * 0.28, cy - h_ * 0.90, fw * 0.56, h_ * 0.22, fw * 0.25); rgba(ctx, WHITE, 0.40); ctx.fill()   # ongles
-    rrect(ctx, cx - w_ / 2, cy - h_ * 0.42, w_, h_, h_ * 0.45)
-    g = cairo.LinearGradient(0, cy - h_ * 0.4, 0, cy + h_ * 0.6); g.add_color_stop_rgb(0, *mix(skin, WHITE, 0.25)); g.add_color_stop_rgb(1, *skin_d)
-    ctx.set_source(g); ctx.fill_preserve(); rgba(ctx, LINE, 1); ctx.set_line_width(9 * U); ctx.stroke()
-    for i in range(8):    # plis des jointures
-        fx = cx - w_ / 2 + fw * (i + 0.5)
-        ctx.new_path(); ctx.arc(fx, cy - h_ * 0.36, fw * 0.24, 0.15 * math.pi, 0.85 * math.pi); ctx.set_line_width(4 * U); rgba(ctx, LINE, 0.45); ctx.stroke()
-    return [(cx - w_ / 2 + fw * (i + 0.5), cy - h_ * 0.95) for i in (0, 3, 4, 7)]
+def _finger(ctx, rx, ry, tx, ty, w, col, col_d, lw, detail=True):
+    """Doigt vu de dos, de la racine (rx, ry) au bout arrondi (tx, ty) ; contour ouvert côté racine."""
+    ang = math.atan2(ty - ry, tx - rx); L_ = math.hypot(tx - rx, ty - ry)
+    ctx.save(); ctx.translate(rx, ry); ctx.rotate(ang)
+    w0, w1 = w * 0.52, w * 0.47
+    ctx.new_path(); ctx.move_to(0, -w0); ctx.line_to(L_ - w1, -w1)
+    ctx.arc(L_ - w1, 0, w1, -math.pi / 2, math.pi / 2); ctx.line_to(0, w0)
+    g = cairo.LinearGradient(0, -w0, 0, w0); g.add_color_stop_rgb(0, *mix(col, WHITE, 0.30)); g.add_color_stop_rgb(0.5, *col); g.add_color_stop_rgb(1, *col_d)
+    ctx.set_source(g); ctx.fill_preserve(); rgba(ctx, LINE, 1); ctx.set_line_width(lw); ctx.stroke()
+    rrect(ctx, w * 0.20, -w0 * 0.72, L_ * 0.42, w * 0.14, w * 0.07); rgba(ctx, WHITE, 0.40); ctx.fill()   # reflet
+    if detail:
+        for (px, rr, aa) in ((0.46, 0.34, 0.55), (0.73, 0.26, 0.38)):     # plis des articulations
+            ctx.new_path(); ctx.arc(L_ * px - w * 0.10, 0, w * rr, -0.85, 0.85); ctx.set_line_width(lw * 0.45); rgba(ctx, LINE, aa); ctx.stroke()
+            ctx.new_path(); ctx.arc(L_ * px + w * 0.02, 0, w * rr, -0.85, 0.85); ctx.set_line_width(lw * 0.45); rgba(ctx, LINE, aa); ctx.stroke()
+    nx = L_ - w1 * 1.05                                                    # ongle
+    rrect(ctx, nx - w * 0.42, -w * 0.29, w * 0.66, w * 0.58, w * 0.24); rgba(ctx, mix(col, (1.0, 0.78, 0.82), 0.6), 1); ctx.fill_preserve()
+    rgba(ctx, LINE, 0.50); ctx.set_line_width(lw * 0.40); ctx.stroke()
+    rrect(ctx, nx - w * 0.32, -w * 0.21, w * 0.28, w * 0.13, w * 0.065); rgba(ctx, WHITE, 0.8); ctx.fill()
+    ctx.restore()
+
+def woven(ctx, x, y, s, T, skin=SKIN, skin_d=SKIN_D, squeeze=0.0, thumbs_up=False, detail=True):
+    """Deux mains aux doigts entrecroisés, vues de dos (on pousse les paumes vers l'avant pour faire craquer).
+    Renvoie les 8 jointures (racines des doigts), en coordonnées écran."""
+    sy = -1 if thumbs_up else 1
+    p = 1 + 0.04 * squeeze
+    def P(u, v): return (x + u * s * p, y + v * s * sy)
+    lw = clamp(s * 0.022, 5 * U, 10 * U)
+    colR, colR_d = mix(skin, skin_d, 0.20), mix(skin_d, LINE, 0.05)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    BACK = [((-0.04, -0.62),), ((0.02, -0.22), (0.02, 0.24), (-0.05, 0.60)), ((-0.10, 0.72), (-0.22, 0.78), (-0.34, 0.80)),
+            ((-0.46, 0.84), (-0.54, 0.92), (-0.62, 1.06)), ((-0.92, 0.80),), ((-0.92, 0.36), (-0.84, -0.34), (-0.62, -0.62)),
+            ((-0.46, -0.80), (-0.18, -0.80), (-0.04, -0.62))]
+    for side, (c, cd) in ((1, (colR, colR_d)), (-1, (skin, skin_d))):      # dos des mains (droite puis gauche)
+        ctx.new_path()
+        for seg in BACK:
+            pts = [P(-u if side == 1 else u, v) for (u, v) in seg]
+            if len(pts) == 1 and seg is BACK[0]: ctx.move_to(*pts[0])
+            elif len(pts) == 1: ctx.line_to(*pts[0])
+            else: ctx.curve_to(*pts[0], *pts[1], *pts[2])
+        ctx.close_path()
+        x0, y0 = P(0.9 * side, -0.8); x1, y1 = P(0.2 * side, 1.0)
+        g = cairo.LinearGradient(x0, y0, x1, y1); g.add_color_stop_rgb(0, *mix(c, WHITE, 0.30)); g.add_color_stop_rgb(0.65, *c); g.add_color_stop_rgb(1, *cd)
+        ctx.set_source(g); ctx.fill_preserve(); rgba(ctx, LINE, 1); ctx.set_line_width(lw); ctx.stroke()
+        hx, hy = P(0.62 * side, -0.30)
+        ctx.new_path(); ell(ctx, hx, hy, 0.16 * s, 0.08 * s, -0.9 * side * sy); rgba(ctx, WHITE, 0.32); ctx.fill()
+    # pouces croisés
+    _finger(ctx, *P(-0.26, 0.70), *P(0.30, 0.98), 0.23 * s, skin, skin_d, lw, detail)
+    _finger(ctx, *P(0.26, 0.70), *P(-0.30, 0.98), 0.23 * s, colR, colR_d, lw, detail)
+    # doigts : ceux de gauche se posent sur le dos de la main droite, et inversement (de haut en bas : auriculaire → index)
+    F = [(-1, -0.595, 0.19, 0.56), (1, -0.425, 0.20, 0.58), (-1, -0.255, 0.215, 0.70), (1, -0.085, 0.215, 0.70),
+         (-1, 0.085, 0.22, 0.76), (1, 0.255, 0.22, 0.76), (-1, 0.425, 0.215, 0.70), (1, 0.595, 0.215, 0.70)]
+    kn = []
+    for (side, yy, w, L_) in F:
+        ry = yy * 0.90; rx = side * 0.05
+        tx = rx - side * L_
+        c, cd = (skin, skin_d) if side < 0 else (colR, colR_d)
+        _finger(ctx, *P(rx, ry), *P(tx, yy), w * s, c, cd, lw, detail)
+        kn.append((P(rx - side * 0.02, ry), w))
+    for ((kx, ky), w) in kn:   # jointures : petite bosse brillante à la racine de chaque doigt
+        ctx.new_path(); ell(ctx, kx, ky - w * s * 0.10, w * s * 0.22, w * s * 0.14); rgba(ctx, WHITE, 0.45); ctx.fill()
+    return [k_[0] for k_ in kn]
+
+def pov(ctx, T, x, y, s, skin=SKIN, skin_d=SKIN_D, sleeve=SHIRT, sleeve_d=SHIRT_D, rate=3.0, pop=True):
+    """Gros plan à la place du spectateur : SES mains entrecroisées qui poussent vers l'avant et craquent (POP! sur les jointures).
+    Les craquements tombent aux instants m / rate (un son est calé sur chacun : SFX_EXTRA)."""
+    u = (T * rate) % 1.0; push = math.exp(-u * 7) if pop else 0.0       # petit à-coup à chaque craquement
+    for sg in (-1, 1):   # avant-bras puis manches, depuis les coins bas de l'image
+        wx, wy = x + sg * 0.77 * s, y + 0.93 * s
+        limb(ctx, [(wx, wy), (x + sg * 1.00 * s, y + 1.55 * s), (x + sg * 1.16 * s, H * 1.10)], 0.40 * s, skin)
+        limb(ctx, [(x + sg * 1.02 * s, y + 1.62 * s), (x + sg * 1.18 * s, H * 1.10)], 0.60 * s, sleeve)
+    kn = woven(ctx, x, y - 0.03 * s * push, s, T, skin, skin_d, push)
+    if pop: pops(ctx, [kn[0], kn[5], kn[2], kn[7]], T, 0.17 * s, rate)
+    return kn
 
 def table(ctx, ytop, T=0.0, col=(0.96, 0.66, 0.36), col_d=(0.70, 0.38, 0.16)):
     """Table en bois au premier plan (coupe le bas du corps des personnages)."""
@@ -504,7 +559,7 @@ def person(ctx, x, y, s, T, expr="smile", arms="down", who=1, bottom=None, shake
     for sgn in (-1, 1):
         sh_ = (x + sgn * 1.00 * s, y + 1.25 * s)
         if arms == "crack":
-            hd = (x + sgn * 0.78 * s, y + 2.00 * s); el = (x + sgn * 1.72 * s, y + 2.22 * s)
+            hd = (x + sgn * 0.60 * s, y + 2.28 * s); el = (x + sgn * 1.62 * s, y + 2.12 * s)
             limb(ctx, [sh_, el, hd], 0.32 * s, sh)
         elif arms == "wag" and sgn > 0:
             el = (x + 1.75 * s, y + 1.05 * s); hd = (x + 1.70 * s, y + 0.05 * s)
@@ -526,7 +581,7 @@ def person(ctx, x, y, s, T, expr="smile", arms="down", who=1, bottom=None, shake
             limb(ctx, [sh_, el, hd], 0.32 * s, sh); hand(ctx, hd[0], hd[1], 0.19 * s, sk)
     if tbl: table(ctx, y + 2.32 * s, T)
     if arms == "crack":
-        clasp(ctx, x, y + 1.98 * s, 0.66 * s, T, sk, skd, squeeze)
+        woven(ctx, x, y + 1.58 * s, 0.78 * s, T, sk, skd, squeeze, detail=0.78 * s > 200 * U)
         pts = [(x - 1.30 * s, y + 1.62 * s), (x - 0.85 * s, y + 1.28 * s), (x + 0.85 * s, y + 1.28 * s), (x + 1.30 * s, y + 1.62 * s)]
     head(ctx, x, y, s, T, expr, look, 0.0, hr, sk, skd, st)
     if who == 6: specs_mustache(ctx, x, y, s)
@@ -548,47 +603,6 @@ def mom_arm(ctx, x, y, r, T, a=1.0):
     limb(ctx, [(W * 1.10, y + r * 3.2), (x + r * 1.6, y + r * 2.4), (x + r * 0.1, y + r * 0.2)], 1.05 * r, SHIRT5)
     finger_hand(ctx, x, y, r, 0.30 * math.sin(T * 12), SKIN5)
     wiggles(ctx, x + 0.05 * r, y - 2.25 * r, 0.80 * r, T, -math.pi / 2, 0.95)
-
-def big_fist(ctx, x, y, s, T, skin=SKIN, skin_d=SKIN_D, sleeve=SHIRT, sleeve_d=SHIRT_D, press=True, rate=2.4):
-    """Gros plan : un poing vu de face (4 jointures en haut) ; le pouce de l'autre main appuie sur une jointure après l'autre → POP."""
-    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-    # avant-bras + manche
-    rrect(ctx, x - 0.78 * s, y + 0.70 * s, 1.56 * s, H, 0.3 * s); outline_fill(ctx, skin_d, 12)
-    rrect(ctx, x - 0.98 * s, y + 1.55 * s, 1.96 * s, H, 0.25 * s)
-    g = cairo.LinearGradient(x - s, 0, x + s, 0); g.add_color_stop_rgb(0, *sleeve_d); g.add_color_stop_rgb(0.5, *sleeve); g.add_color_stop_rgb(1, *sleeve_d)
-    ctx.set_source(g); ctx.fill_preserve(); rgba(ctx, LINE, 1); ctx.set_line_width(12 * U); ctx.stroke()
-    # dos de la main (sous les doigts)
-    rrect(ctx, x - 1.00 * s, y - 0.10 * s, 2.0 * s, 1.15 * s, 0.42 * s); outline_fill(ctx, skin_d, 12)
-    tops = (0.04, 0.0, 0.05, 0.16); cw = 0.49 * s; kn = []
-    for i in range(4):   # doigts repliés (phalanges vues de face)
-        fx = x - 0.98 * s + cw * (i + 0.5); yt = y - 0.88 * s + tops[i] * s
-        rrect(ctx, fx - cw * 0.49, yt, cw * 0.98, y + 0.62 * s - yt, cw * 0.48)
-        gg = cairo.LinearGradient(0, yt, 0, y + 0.62 * s); gg.add_color_stop_rgb(0, *mix(skin, WHITE, 0.30)); gg.add_color_stop_rgb(0.6, *skin); gg.add_color_stop_rgb(1, *skin_d)
-        ctx.set_source(gg); ctx.fill_preserve(); rgba(ctx, LINE, 1); ctx.set_line_width(11 * U); ctx.stroke()
-        ctx.new_path(); ell(ctx, fx - cw * 0.08, yt + 0.14 * s, cw * 0.22, 0.06 * s, -0.2); rgba(ctx, WHITE, 0.55); ctx.fill()   # reflet de la jointure
-        ctx.new_path(); ctx.arc(fx, y - 0.10 * s, cw * 0.26, 0.15 * math.pi, 0.85 * math.pi); ctx.set_line_width(5 * U); rgba(ctx, LINE, 0.5); ctx.stroke()
-        kn.append((fx, yt + 0.02 * s))
-    # pouce replié devant
-    rrect(ctx, x - 1.10 * s, y + 0.22 * s, 1.30 * s, 0.42 * s, 0.21 * s); outline_fill(ctx, skin, 11)
-    rrect(ctx, x - 0.12 * s, y + 0.29 * s, 0.24 * s, 0.28 * s, 0.10 * s); rgba(ctx, WHITE, 0.55); ctx.fill()
-    if press:   # le pouce de l'autre main, qui vient d'en haut à droite et appuie jointure après jointure
-        u = T * rate; c = int(u) % 4; f = u - int(u)
-        nx = kn[(c + 1) % 4][0] if c < 3 else kn[c][0]
-        tx = lerp(kn[c][0], nx, ease(clamp((f - 0.55) / 0.45))) if c < 3 else lerp(kn[c][0], kn[0][0], ease(clamp((f - 0.55) / 0.45)))
-        depth = 0.07 * s * clamp(1 - f / 0.25)
-        ty = kn[c][1] - 0.16 * s + depth
-        bx, by = tx + 0.78 * s, ty - 0.50 * s
-        ctx.new_path(); ctx.move_to(bx, by); ctx.line_to(tx, ty); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-        ctx.set_line_width(0.40 * s + 22 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); ctx.set_line_width(0.40 * s); rgba(ctx, skin, 1); ctx.stroke()
-        rrect(ctx, bx - 0.10 * s, by - 0.55 * s, 1.6 * s, 0.62 * s, 0.30 * s); outline_fill(ctx, skin_d, 11)          # avant-bras
-        ctx.new_path(); ell(ctx, bx + 0.05 * s, by - 0.08 * s, 0.50 * s, 0.40 * s, -0.35); outline_fill(ctx, skin, 11)  # paume
-        for j in range(3):
-            ctx.new_path(); ctx.arc(bx - 0.18 * s + j * 0.20 * s, by - 0.32 * s + j * 0.07 * s, 0.10 * s, 0.9 * math.pi, 1.9 * math.pi); ctx.set_line_width(5 * U); rgba(ctx, LINE, 0.5); ctx.stroke()
-        ang = math.atan2(ty - by, tx - bx)
-        ctx.save(); ctx.translate(tx - 0.06 * s * math.cos(ang), ty - 0.06 * s * math.sin(ang)); ctx.rotate(ang)
-        ctx.new_path(); ell(ctx, -0.05 * s, 0, 0.11 * s, 0.13 * s); rgba(ctx, WHITE, 0.6); ctx.fill(); ctx.restore()
-        pops(ctx, [(k_[0], k_[1] - 0.30 * s) for k_ in kn], T, 0.40 * s, rate, 0.40)
-    return kn
 
 def top_hand(ctx, x, y, s, T, side, curl=0.0, skin=OLD, skin_d=OLD_D, cuff=COAT):
     """Main vue de dessus (doigts vers le haut, avant-bras qui vient du bas). side = -1 main gauche (pouce à droite), +1 main droite."""
@@ -779,9 +793,9 @@ def sh_open(ctx, T, lt, k):        # image 1 : elle fait craquer ses doigts (POP
     pbg(ctx, T, "sky", 0.45, 0.45, rays=True)
     crack_kid(ctx, T, 0.42, 0.355, 0.19, "joy")
     mom_arm(ctx, W * 0.87, H * 0.37, W * 0.072, T)
-def sh_fist(ctx, T, lt, k):        # « cracking your knuckles » : gros plan, le pouce appuie jointure après jointure
+def sh_pov(ctx, T, lt, k):         # image 1 : « cracking your knuckles » : TES mains entrecroisées qui craquent (POP! + son)
     pbg(ctx, T, "sun", 0.46, 0.45, rays=True)
-    big_fist(ctx, W * 0.43, H * 0.53, W * 0.28, T)
+    pov(ctx, T, W * 0.5, H * 0.468, W * 0.39)
 def sh_wrong(ctx, T, lt, k):       # « won't give you arthritis » : maman sous le choc, la petite craque tranquillement
     pbg(ctx, T, "rose", 0.5, 0.45, rays=True)
     person(ctx, W * 0.64, H * 0.34, W * 0.125, T, "shock", "wag", 5, bottom=H * 1.02, tbl=False)
@@ -856,9 +870,9 @@ def sh_bars(ctx, T, lt, k):        # « no link » : arthrose : même niveau che
     _TAG[0] = "Simplified chart"
 def sh_pop(ctx, T, lt, k):         # « that pop? » : gros plan, énorme POP
     pbg(ctx, T, "pink", 0.46, 0.45, rays=True)
-    kn = big_fist(ctx, W * 0.43, H * 0.53, W * 0.27, T, press=False)
-    pop_burst(ctx, kn[1][0] + W * 0.05, kn[1][1] - W * 0.14, W * 0.20, clamp(lt / 0.75) * 0.85, YEL, "POP!")
-    motion_lines(ctx, kn[1][0], kn[1][1], W * 0.14, T, 0.9)
+    kn = pov(ctx, T, W * 0.5, H * 0.45, W * 0.38, pop=False)
+    pop_burst(ctx, kn[4][0], kn[4][1], W * 0.22, clamp(lt / 0.75) * 0.85, YEL, "POP!")
+    motion_lines(ctx, kn[4][0], kn[4][1], W * 0.20, T, 0.9)
 def sh_joint(ctx, T, lt, k):       # « it's a gas bubble forming… » : schéma de l'articulation, la bulle apparaît
     pbg(ctx, T, "night", 0.5, 0.45, rays=True)
     b = clamp((T - WT("bubble") + 0.15) / 0.6)
@@ -909,10 +923,9 @@ def sh_comment(ctx, T, lt, k):     # « comment if you just cracked yours! »
     phone_comments(ctx, W * 0.27, H * 0.55, W * 0.17, T, clamp(lt / 0.8))
     pts = person(ctx, W * 0.70, H * 0.50, W * 0.12, T, "joy", "crack", 1, squeeze=0.5 + 0.5 * math.sin(T * 16))
     pops(ctx, pts, T, W * 0.045, 2.6)
-def sh_final(ctx, T, lt, k):       # retour à l'image 1 (boucle), un peu plus bas pour laisser la place aux bandeaux
-    pbg(ctx, T, "sky", 0.45, 0.50, rays=True)
-    crack_kid(ctx, T, 0.42, 0.50, 0.140, "joy")
-    mom_arm(ctx, W * 0.87, H * 0.52, W * 0.056, T)
+def sh_final(ctx, T, lt, k):       # retour à l'image 1 (boucle) : les mains qui craquent, sous les bandeaux
+    pbg(ctx, T, "sun", 0.46, 0.50, rays=True)
+    pov(ctx, T, W * 0.5, H * 0.505, W * 0.32)
 
 A1 = WT("cracking", 0) - 0.05
 A2 = WT("won't", 0) - 0.05
@@ -939,9 +952,8 @@ F2 = WT("comment") - 0.05
 F3 = WT("cracked", 1) - 0.05
 
 SHOTS = [
-    (0.0, _zoomed(sh_open, (1.02, 1.08), 0.42, 0.45)),               # image 1 : elle craque ses doigts, maman fait « non non »
-    (A1,  sh_fist),                                                  # « cracking your knuckles »
-    (WT("knuckles") - 0.05, _zoomed(sh_fist, (1.22, 1.30), 0.43, 0.42, off=0.6)),
+    (0.0, sh_pov),                                                   # image 1 : « cracking your knuckles » : tes mains qui craquent
+    (WT("knuckles") - 0.05, _zoomed(sh_pov, (1.14, 1.20), 0.50, 0.29, off=0.3)),
     (A2,  sh_wrong),                                                 # « won't give you arthritis »
     (WT("arthritis", 0) - 0.05, _zoomed(sh_wrong, (1.15, 1.22), 0.62, 0.36, off=0.7)),
     (A4,  sh_doctor),                                                # « one doctor »
@@ -985,14 +997,12 @@ def titles(ctx, T):
     if e <= 0: return
     Y1, Y2 = H * 0.115, H * 0.195
     def show(a, b): return (1.0 if a <= 0 and T < b - 0.12 else pk(T, a)) * (1 - pk(T, b - 0.12, 0.12)) * e
-    title(ctx, "MOM WAS WRONG", Y1, 200, YEL, show(-1, A1), "mom")
-    title(ctx, "CRACKING KNUCKLES", Y1, 190, CYAN, show(A1, A2))
-    title(ctx, "WON'T CAUSE", Y1, 200, WHITE, show(A2, A4))
-    title(ctx, "ARTHRITIS", Y2, 170, CORAL, show(WT("arthritis", 0) - 0.05, A4), "cross")
+    title(ctx, "CRACKING KNUCKLES", Y1, 185, CYAN, show(-1, A4))         # image 1 : le fait, lisible sans le son (≤ 3 mots)
+    title(ctx, "≠ ARTHRITIS", Y2, 205, CORAL, show(-1, A4))
     title(ctx, "ONE DOCTOR", Y1, 220, WHITE, show(A4, A5), "doctor")
     title(ctx, "60 YEARS", Y1, 250, YEL, show(A5, B0), "calendar")
     title(ctx, "PROVING IT", Y2, 150, WHITE, show(WT("proving") - 0.05, B0), "lab")
-    title(ctx, "HIS MOM TOO!", Y1, 210, PINK, show(B0, B1), "mom")
+    title(ctx, "MOM WARNED HIM", Y1, 190, PINK, show(B0, B1), "mom")
     title(ctx, "EVERY DAY", Y1, 230, YEL, show(B1, B2), "calendar")
     title(ctx, "ONLY HIS LEFT", Y1, 190, GREEN, show(B2, B3), "fist")
     title(ctx, "NEVER THE RIGHT", Y1, 175, CORAL, show(B3, C0), "stop")
@@ -1046,3 +1056,26 @@ def cover(ctx):
     poster_text(ctx, "ARTHRITIS", W * 0.5 - 95 * U, H * 0.742, size, CORAL, W * 0.70)
     draw_emoji(ctx, "cross", W * 0.5 - 95 * U + tw / 2 + 105 * U, H * 0.742, 170 * U)
     pill(ctx, "MOM WAS WRONG", W * 0.5, H * 0.828, YEL, 58, 1.0, emoji="flushed")
+
+# ---------------------------------------------------------------- craquements sonores (demande de Nazik, 2026-12-13 : « un crack sonore pour les doigts »)
+# Un vrai son de craquement (bruitage original généré, découpé en 6 craquements : build/rw/sfx/k1–k6.wav) sur les « POP! » :
+# pops() fait craquer une jointure à chaque instant m / rate ; on cale un son sur ces instants dans les plans clés.
+# Silence voulu quand la jointure « ne craque plus » (« won't crack again ») et sur « never the right ».
+def _cracks(t0, t1, rate, every=1):
+    out, m = [], math.ceil(t0 * rate - 1e-6)
+    while m / rate < t1:
+        if m % every == 0: out.append(m / rate)
+        m += 1
+    return out
+SFX_EXTRA = []
+def _add(ts, vol):
+    for t_ in ts: SFX_EXTRA.append({"type": "file", "file": "rw/sfx/k%d.wav" % (len(SFX_EXTRA) % 6 + 1), "t": max(0.0, t_), "vol": vol})
+_add([0.0], 0.95)                                         # image 1 : CRACK ! avant même la 1re syllabe
+_add(_cracks(0.05, A2, 3.0), 0.60)                       # tes mains qui craquent (POP! sur les jointures)
+_add(_cracks(A2, A4, 2.6, every=2), 0.35)                 # la petite craque tranquillement devant maman
+_add(_cracks(B1, B2, 3.0), 0.50)                          # le docteur, main gauche, chaque jour
+_add(_cracks(B2, B3, 2.8, every=2), 0.45)                 # seulement la gauche
+_add([D0 + 0.03], 0.95)                                   # « That pop? » : le gros POP
+_add(_cracks(E3, F0, 3.2), 0.60)                          # « Try it! »
+_add(_cracks(F2, F3, 2.6, every=2), 0.35)                 # « Comment if you… »
+_add(_cracks(F3, S1("lesson") + 0.1, 3.0), 0.60)          # « …just cracked yours » : retour à l'image 1

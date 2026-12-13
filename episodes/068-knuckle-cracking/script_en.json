@@ -1,6 +1,6 @@
 [
- {"scene": "hook", "text": ["Your mom was wrong: cracking your knuckles won't give you arthritis.", "One doctor spent sixty years proving it."]},
- {"scene": "story", "text": ["His mom warned him too.", "So every day, he cracked only his left hand. Never the right."]},
+ {"scene": "hook", "text": ["Cracking your knuckles won't give you arthritis.", "One doctor spent sixty years proving it."]},
+ {"scene": "story", "text": ["His mom had warned him.", "So every day, he cracked only his left hand. Never the right."]},
  {"scene": "result", "text": ["Sixty years later: no arthritis in either hand.", "Bigger studies agree: no link."]},
  {"scene": "pop", "text": ["That pop? It's a gas bubble forming in the fluid inside your joint."]},
  {"scene": "bonus", "text": ["That's why the same knuckle won't crack again for about twenty minutes.", "Try it!"]},
