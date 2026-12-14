@@ -1845,7 +1845,15 @@
    "versions": "YouTube 34,5 s avec écran de fin ; TikTok/Instagram 32,1 s sans écran de fin (v2 du 2026-12-13 : remplace la v1 de 35,8 s, qui ne doit pas être mise en ligne)",
    "visuels": "dessins maison ; v2 : nouvelle illustration des mains qui craquent (doigts entrecroisés vus de dos, image 1 = tes mains en gros plan), demandée par Nazik ; aucune image Runway (7 images clés générées avant sa demande, non utilisées)",
    "ai_generated": false,
-   "son": "craquements de doigts originaux (bruitages Runway) calés sur chaque POP!, demandés par Nazik ; voix Jessica, musique originale -12 dB"
+   "son": "craquements de doigts originaux (bruitages Runway) calés sur chaque POP!, demandés par Nazik ; voix Jessica, musique originale -12 dB",
+   "stats": {
+    "youtube_1j13h": {
+     "releve": "2026-12-14 15h26 (capture Studio envoyée par Nazik)",
+     "vues": 1200,
+     "likes": 13,
+     "commentaires": 1
+    }
+   }
   },
   {
    "episode": "069",
@@ -1880,8 +1888,17 @@
      "enregistrements": 4,
      "abonnes": 0,
      "note": "Instagram : plus de repartages en 3 h que les Reels récents (capture envoyée par Nazik)"
+    },
+    "youtube_15h25": {
+     "releve": "2026-12-14 15h26 (capture Studio envoyée par Nazik)",
+     "vues": 1200,
+     "likes": 12,
+     "commentaires": 0,
+     "pct_moyen_regarde": 66.8,
+     "classement_vues": "5 sur 10"
     }
-   }
+   },
+   "titre_youtube_publie": "Your Butt Hates Your Toilet Scrolling 🍑 (titre choisi par Nazik à la mise en ligne)"
   },
   {
    "episode": "070",
