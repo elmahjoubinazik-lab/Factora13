@@ -18,34 +18,36 @@
  "voix": {
   "provider": "files",
   "files_dir": "rw/voice",
-  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08 ; 1.10 pour les sensations ; la narratrice bâille elle-même, balise [yawns])",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08 ; 1.10 sensations ; 1.13–1.18 règles du défi)",
   "max_pause": 0.2
  },
  "theme": "why",
  "ai_generated": false,
- "test": "defi-interactif-baillement-v2",
- "title": "Try Not to Yawn, Bet You Can't 🥱",
- "short_title": "Try Not to Yawn, Bet You Can't 🥱",
+ "test": "yawn-challenge-v3",
+ "title": "The Yawn Challenge 🥱",
+ "short_title": "The Yawn Challenge 🥱",
  "title_options": [
-  "Try Not to Yawn, Bet You Can't 🥱",
-  "Bet You Yawn Before This Ends 🥱",
-  "Reading 'Yawn' Can Make You Yawn 🥱"
+  "The Yawn Challenge 🥱",
+  "The Yawn Challenge: Bet You Can't 🥱",
+  "The Yawn Challenge 🥱 Don't Yawn!"
  ],
- "seo_intro": "Try not to yawn: why are yawns so contagious?\nIn a Duke University study, about 2 in 3 people yawned just from watching others yawn; even reading the word yawn can trigger one, and we catch yawns most from family and friends.",
+ "seo_intro": "The Yawn Challenge: watch to the end without yawning. Why are yawns so contagious?\nIn a Duke University study, about 2 in 3 people yawned just from watching others yawn; even reading the word yawn can trigger one, and we catch yawns most from family and friends.",
  "sources_text": "Bartholomew AJ, Cirulli ET, \"Individual variation in contagious yawning susceptibility is highly stable and largely unexplained by empathy or other known factors\", PLOS ONE 9(3): e91773 (2014), Duke University (222 of 328 participants, about two in three, yawned at least once while watching a three-minute video of people yawning). Provine RR, \"Yawning as a stereotyped action pattern and releasing stimulus\", Ethology 72: 109–122 (1986), and \"Yawning\", American Scientist 93: 532–539 (2005) (seeing a yawn, and even reading or thinking about yawning, can trigger yawns). Norscia I, Palagi E, \"Yawn contagion and empathy in Homo sapiens\", PLOS ONE 6(12): e28472 (2011) (yawn contagion strongest between kin, then friends, then acquaintances, weakest between strangers).",
  "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations.",
- "lesson": "We catch yawns most from family and friends (affiché en grand à 23–26 s ; fin resserrée : « DID YOU YAWN? BE HONEST » + bouton d'abonnement)",
+ "lesson": "We catch yawns most from family and friends (affiché en grand à 23–26 s)",
  "comment": "Be honest: did you yawn? 🥱👇",
  "hashtags": [
+  "#yawnchallenge",
   "#trynottoyawn",
   "#yawning",
-  "#contagiousyawn",
-  "#sciencefacts"
+  "#contagiousyawn"
  ],
  "tags": [
+  "the yawn challenge",
+  "yawn challenge",
   "try not to yawn",
   "try not to yawn challenge",
-  "yawn challenge",
+  "don't yawn challenge",
   "contagious yawning",
   "why are yawns contagious",
   "why is yawning contagious",
@@ -53,7 +55,6 @@
   "why do we yawn",
   "yawning science",
   "reading the word yawn",
-  "does reading about yawning make you yawn",
   "yawning family and friends",
   "factora",
   "factora official",
@@ -66,14 +67,14 @@
   "sFpsWJsxgXA",
   "ymTHFVe6oNg"
  ],
- "tiktok_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #sciencetok #didyouknow #learnontiktok #factora",
- "instagram_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #trynottoyawn #contagiousyawn",
- "facebook_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nTag your best friend and see if they yawn. Be honest: did you? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #yawning",
- "x_text": "Try not to yawn 🥱\n\nIn a Duke study, about 2 in 3 people yawned just from watching others yawn. Even reading the word can trigger one.\n\nBe honest: did you yawn? #science #yawning",
+ "tiktok_text": "The Yawn Challenge 🥱 Watch to the end without yawning. In a Duke study, about 2 in 3 people yawned just from watching other people yawn, and even reading the word \"yawn\" can set one off.\n\nYou catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they pass. Be honest: did you yawn? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#yawnchallenge #trynottoyawn #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "The Yawn Challenge 🥱 Watch to the end without yawning. In a Duke study, about 2 in 3 people yawned just from watching other people yawn, and even reading the word \"yawn\" can set one off.\n\nYou catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they pass. Be honest: did you yawn? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #yawnchallenge #trynottoyawn",
+ "facebook_text": "The Yawn Challenge 🥱 Watch to the end without yawning. In a Duke study, about 2 in 3 people yawned just from watching other people yawn, and even reading the word \"yawn\" can set one off.\n\nYou catch yawns most from family and friends, much less from strangers ❤️\n\nTag your best friend and see if they pass. Be honest: did you yawn? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#yawnchallenge #trynottoyawn #yawning",
+ "x_text": "The Yawn Challenge 🥱 Watch to the end without yawning.\n\nIn a Duke study, about 2 in 3 people yawned just from watching others yawn. Even reading the word can trigger one.\n\nBe honest: did you yawn? #yawnchallenge #science",
  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
- "visuels": "v2, dessins maison, aucune image d'IA, aucun visage réaliste : un VISAGE HUMAIN (fille au chignon) en plein bâillement, yeux bien fermés et plissés, larmes, bras en V, à l'image 1 et à la fin (boucle) ; volontaires devant une vidéo de bâillements (2 sur 3 craquent) ; grand bâillement en clair vers 5,7 s ; bâillement au ralenti piloté par la voix pendant « Feel that? » (mâchoire lourde, yeux qui se ferment et pleurent, grande inspiration avec l'air aspiré, puis le bâillement lâché) ; enfant qui lit « yawn » sur son téléphone, trois gros mots YAWN ; la narratrice bâille (émoji 🥱 puis « OOPS! I YAWNED TOO ») ; famille sur le canapé et amis qui bâillent en chaîne ; trio « 1 IN 3 » ; visage qui se retient (yeux plissés, joues gonflées, lèvres qui tremblent) puis le bâillement éclate ; un plan nouveau toutes les ~1 s",
+ "visuels": "v3 « The Yawn Challenge » : image 1 = visage humain en plein bâillement (yeux fermés, larmes, bras en V) + « THE YAWN CHALLENGE » en très grand ; règle du défi (« DON'T YAWN TILL THE END ») ; volontaires devant une vidéo de bâillements (2 sur 3 bâillent) ; « READY? GO! » puis grand bâillement en clair ; bâillement au ralenti suggéré (mâchoire, yeux qui se ferment et pleurent, inspiration, bâillement lâché) ; enfant qui lit « yawn » sur son téléphone, trois gros mots YAWN muets et il bâille ; famille et amis qui bâillent en chaîne ; visage qui se retient puis éclate (retour à l'image 1) ; fin « DID YOU YAWN? BE HONEST » + bouton d'abonnement",
  "musique": "musique originale Runway (eleven-music-v2.5) : pop enjouée, 120 bpm, ukulélé, marimba, glockenspiel, pizzicato, claps, −10 dB sous la voix",
- "son": "vrais bâillements originaux (Runway, effets sonores) bien audibles, la musique s'efface dessous (MUSIC_DUCK) : bâillement à 0 s (image 1), grand bâillement en clair vers 5,7 s, long bâillement lâché vers 14,4 s, la narratrice qui bâille vers 21,4 s, bâillement retenu qui éclate à la fin ; impacts sur les mots YAWN, tic-tac, ding",
+ "son": "vrais bâillements originaux bien en clair, la musique s'efface dessous : bâillement SEUL pendant les 0,7 premières secondes (image 1), bâillement grave après « Go! » (8,8 s), long bâillement lâché (18 s), l'enfant qui bâille après les mots YAWN (22,4 s), bâillement retenu qui éclate à la fin ; plus de « yawn » dit par la voix ni de bâillement de la narratrice ; tic-tac, ding, impacts",
  "runway_tasks": {
   "voice": {
    "hook_0": "daf17d59-3dca-4345-9501-e4559d849ed9",
@@ -96,7 +97,8 @@
    "human": "d985d14e-757d-4f0f-9d75-0d9bbe35de40",
    "breeze": "345187ba-5d51-4765-bbfa-039ba7f95950",
    "send": "65f9cef9-e81a-4714-a4ba-36e88bd9f848",
-   "slowyawn": "d4cb25b3-ac38-490d-a90f-d68a13eaa736"
+   "slowyawn": "d4cb25b3-ac38-490d-a90f-d68a13eaa736",
+   "deepyawn": "e193efb5-fa49-4d78-be2f-6c54c8a5040b"
   },
   "images_non_utilisees": {
    "puppy": "240f266f-6e84-48a6-85ad-62bbb370ae32",
@@ -121,8 +123,17 @@
    "twist_3": "e6050958-6350-4f54-9613-18af5ed9e6cb",
    "inutilise_dogs_0": "20e793a3-60ce-4474-8e31-2dfa3bec5ea0",
    "repris_v1": "hook_0, hook_1, hook_2, close_0"
+  },
+  "voice_v3": {
+   "hook_0": "4fd524c0-2f4f-448b-85d6-c9902d21e0bc",
+   "hook_1": "708736df-7e5c-4733-93db-61699b6e8742",
+   "hook_2": "05073fdd-b878-4bbc-9577-f2a1e85ac8de",
+   "hook_3": "0731d823-9bee-436a-a703-cb9179a29787",
+   "twist_1": "1d1cedc9-7a5f-4140-aac8-142555ea7ac7",
+   "retires": "word_1 (« Yawn. Yawn. Yawn. ») et word_2 (bâillement de la narratrice), à la demande de Nazik"
   }
  },
- "version": 2,
- "retouches_v2b": "retouches demandées le 2026-12-15, sans refaire le montage : « IN ONE STUDY / 2 IN 3 PEOPLE YAWNED » (au lieu de « 2 OUT OF 3 / COULDN'T RESIST ») ; « YOU'RE LUCKY / 1 IN 3 » retiré ; une seule mention des proches ; fin = « DID YOU YAWN? / BE HONEST » + bouton SUBSCRIBE (FOLLOW FOR MORE sur la version TikTok) sur le même écran, écran de fin inchangé ; contour blanc sur « JUST READING / THE WORD » vers 17 s ; affiche « BET YOU CAN'T » au lieu de « 2 IN 3 PEOPLE CAN'T »"
+ "version": 3,
+ "retouches_v2b": "retouches demandées le 2026-12-15, sans refaire le montage : « IN ONE STUDY / 2 IN 3 PEOPLE YAWNED » (au lieu de « 2 OUT OF 3 / COULDN'T RESIST ») ; « YOU'RE LUCKY / 1 IN 3 » retiré ; une seule mention des proches ; fin = « DID YOU YAWN? / BE HONEST » + bouton SUBSCRIBE (FOLLOW FOR MORE sur la version TikTok) sur le même écran, écran de fin inchangé ; contour blanc sur « JUST READING / THE WORD » vers 17 s ; affiche « BET YOU CAN'T » au lieu de « 2 IN 3 PEOPLE CAN'T »",
+ "retouches_v3": "2026-12-15, Nazik : « Supprime la voix de Jessica qui dit yawn, yawn, yawn… transforme cette vidéo en The Yawn Challenge… tu le mets en titre… tu lances le challenge et tu l'expliques… insiste plus sur le son du bâillement, mais enlève le bâillement de Jessica »"
 }

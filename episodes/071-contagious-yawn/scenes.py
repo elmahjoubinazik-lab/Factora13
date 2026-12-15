@@ -745,11 +745,11 @@ R0 = _FE - 0.10                     # le grand bâillement lâché (après « �
 R1 = R0 + 1.15
 def slow_yv(T):
     """Bâillement au RALENTI piloté par la voix : mâchoire lourde → yeux qui se ferment et pleurent → grande inspiration → sommet."""
-    m = _kf(T, [(A(18), 0.0), (A(21), 0.02), (A(24) - 0.1, 0.30), (A(30), 0.42), (A(35) + 0.2, 0.86), (R0, 1.0), (R1, 1.0), (R1 + 0.45, 0.0)])
+    m = _kf(T, [(A(19), 0.0), (A(22), 0.02), (A(25) - 0.1, 0.30), (A(31), 0.42), (A(36) + 0.2, 0.86), (R0, 1.0), (R1, 1.0), (R1 + 0.45, 0.0)])
     if m > 0.95: m *= 1 + 0.025 * math.sin(T * 31)
-    e = _kf(T, [(A(18), 0.0), (A(19) + 0.2, 0.16), (A(21), 0.20), (A(24), 0.36), (A(25) + 0.55, 1.0), (R1 + 0.45, 1.0), (R1 + 0.75, 0.0)])
-    tear = _kf(T, [(A(25) + 0.3, 0.0), (A(29) + 0.4, 1.0), (R1 + 0.6, 1.0), (R1 + 1.0, 0.0)])
-    arm = _kf(T, [(A(30), 0.0), (A(35), 0.5), (R0, 1.0), (R1, 1.0), (R1 + 0.7, 0.0)])
+    e = _kf(T, [(A(19), 0.0), (A(20) + 0.2, 0.16), (A(22), 0.20), (A(25), 0.36), (A(26) + 0.55, 1.0), (R1 + 0.45, 1.0), (R1 + 0.75, 0.0)])
+    tear = _kf(T, [(A(26) + 0.3, 0.0), (A(30) + 0.4, 1.0), (R1 + 0.6, 1.0), (R1 + 1.0, 0.0)])
+    arm = _kf(T, [(A(31), 0.0), (A(36), 0.5), (R0, 1.0), (R1, 1.0), (R1 + 0.7, 0.0)])
     return {"m": m, "e": e, "tear": tear, "arm": arm}
 
 def inhale(ctx, mx, my, r, T, a=1.0):
@@ -776,36 +776,41 @@ VIEW = [(0.20, 3), (0.46, 2), (0.72, 4)]
 def viewers(ctx, T, yawns):
     pbg(ctx, T, "lav", 0.46, 0.30)
     glow(ctx, W * 0.46, H * 0.36, W * 0.45, (1.0, 0.92, 0.55), 0.30)
-    tv(ctx, W * 0.46, H * 0.355, W * 0.54, T, A(4))
+    tv(ctx, W * 0.46, H * 0.355, W * 0.54, T, A(9))
     for i, (fx, who) in enumerate(VIEW):
-        if i == 2 and T > A(9): person(ctx, W * fx, H * 0.60, W * 0.088, T, who, "focus", look=(0, -0.8), bottom=H)   # il résiste
+        if i == 2 and T > A(14): person(ctx, W * fx, H * 0.60, W * 0.088, T, who, "focus", look=(0, -0.8), bottom=H)   # il résiste
         else: person(ctx, W * fx, H * 0.60, W * 0.088, T, who, yawn=yawns.get(i), look=(0, -0.8), bottom=H)
 
 def sh_study(ctx, T, lt, k):         # « in one study » : des volontaires regardent une vidéo de bâillements
     viewers(ctx, T, {})
 
-def sh_23(ctx, T, lt, k):            # « two out of three people couldn't »
+def sh_23(ctx, T, lt, k):            # « two in three people yawned »
     ctx.save(); zoom(ctx, W * 0.46, H * 0.58, lerp(1.04, 1.10, ease(k)))
-    viewers(ctx, T, {0: (A(7) + 0.05, 2.4), 1: (A(7) + 0.40, 2.6)})
+    viewers(ctx, T, {0: (A(12) + 0.05, 2.4), 1: (A(12) + 0.40, 2.6)})
     ctx.restore()
-    emo_pop(ctx, "yawn", W * 0.18, H * 0.47, 120 * U, T, A(7) + 0.55)
-    emo_pop(ctx, "yawn", W * 0.46, H * 0.47, 120 * U, T, A(7) + 0.90)
-    emo_pop(ctx, "smirk", W * 0.76, H * 0.47, 120 * U, T, A(9))
+    emo_pop(ctx, "yawn", W * 0.18, H * 0.47, 120 * U, T, A(12) + 0.55)
+    emo_pop(ctx, "yawn", W * 0.46, H * 0.47, 120 * U, T, A(12) + 0.90)
+    emo_pop(ctx, "smirk", W * 0.76, H * 0.47, 120 * U, T, A(14))
 
-def sh_couldnt(ctx, T, lt, k):       # « couldn't » : gros plan, elle n'a pas pu résister
+def sh_couldnt(ctx, T, lt, k):       # « yawned » : gros plan, elle n'a pas pu résister
     pbg(ctx, T, "lav", 0.46, 0.40, rays=True)
     ctx.save(); zoom(ctx, W * 0.46, H * 0.42, lerp(1.0, 1.06, ease(k)))
-    person(ctx, W * 0.46, H * 0.42, W * 0.24, T, 2, yawn=(A(7) + 0.40, 2.6), bottom=H)
+    person(ctx, W * 0.46, H * 0.42, W * 0.24, T, 2, yawn=(A(12) + 0.40, 2.6), bottom=H)
     ctx.restore()
 
-def sh_see(ctx, T, lt, k):           # « let's see if you can » : elle vous défie du doigt
+def sh_see(ctx, T, lt, k):           # « watch to the end without yawning » : elle vous défie du doigt
     pbg(ctx, T, "sun", 0.46, 0.42, rays=True)
     ctx.save(); zoom(ctx, W * 0.46, H * 0.44, lerp(1.0, 1.05, ease(k)))
     person(ctx, W * 0.42, H * 0.44, W * 0.21, T, 1, "happy", arms="point", bottom=H)
     ctx.restore()
-    emo_pop(ctx, "stopwatch", W * 0.82, H * 0.33, 150 * U, T, A(13) + 0.15)
 
-BIG_T0 = A(17) + 0.30                 # le grand bâillement, en clair (pause de la voix, vrai son)
+def sh_ready(ctx, T, lt, k):         # « Ready? » : elle se concentre, prête à résister
+    pbg(ctx, T, "lime", 0.46, 0.42, rays=True)
+    ctx.save(); zoom(ctx, W * 0.46, H * 0.44, lerp(1.0, 1.10, ease(k)))
+    person(ctx, W * 0.46, H * 0.44, W * 0.26, T, 1, "focus", bottom=H)
+    ctx.restore()
+
+BIG_T0 = A(18) + 0.45                 # « Go! » → le grand bâillement, en clair (pause de la voix, vrai son grave)
 def sh_big(ctx, T, lt, k):
     pbg(ctx, T, "peach", 0.46, 0.40, rays=True)
     ctx.save(); zoom(ctx, W * 0.46, H * 0.40, lerp(1.0, 1.05, ease(k)))
@@ -825,7 +830,7 @@ BX, BY, BS = W * 0.46, H * 0.52, W * 0.19
 def sh_breath(ctx, T, lt, k):
     feel_base(ctx, T, "sky", BX, BY, BS)
     yv_ = slow_yv(T)
-    inhale(ctx, BX, BY + 0.62 * BS + 0.17 * yv_["m"] * BS, W * 0.55, T, pk(T, A(31), 0.4) * (1 - pk(T, R0 + 0.1, 0.3)))
+    inhale(ctx, BX, BY + 0.62 * BS + 0.17 * yv_["m"] * BS, W * 0.55, T, pk(T, A(32), 0.4) * (1 - pk(T, R0 + 0.1, 0.3)))
 def sh_release(ctx, T, lt, k):
     pbg(ctx, T, "sun", 0.46, 0.42, rays=True)
     ctx.save(); zoom(ctx, W * 0.46, H * 0.42, lerp(1.0, 1.06, ease(k)))
@@ -836,19 +841,20 @@ def sh_release2(ctx, T, lt, k):
     person(ctx, W * 0.46, H * 0.50, W * 0.21, T, 2, yawn=slow_yv(T), bottom=H)
     sparkles(ctx, W * 0.46, H * 0.36, W * 0.40, H * 0.10, T, 6, 0.8)
 
-# ---- « even reading the word can do it. Yawn. Yawn. Yawn. » … et la narratrice bâille
+# ---- « even reading the word can do it. » → trois gros YAWN muets + un vrai bâillement (Nazik : plus de « yawn » dit par la voix)
 RX, RY, RS = W * 0.46, H * 0.40, W * 0.20
 def sh_read(ctx, T, lt, k):
     pbg(ctx, T, "mint", 0.46, 0.42, rays=True)
     person(ctx, RX, RY, RS, T, 4, "flat", arms="phone", look=(0, 0.9), bottom=H)
     phone_prop(ctx, (HANDS[-1][0] + HANDS[1][0]) / 2, HANDS[1][1], W * 0.11, T, show="word", sk=SKIN2)
 PHONE_P = (RX, RY + 1.82 * RS - 0.17 * W * 0.11)
-WORDS = [(A(43), W * 0.40, H * 0.20, -0.14, YEL), (A(44), W * 0.52, H * 0.305, 0.10, CYAN), (A(45), W * 0.44, H * 0.41, -0.07, PINK)]
+WE = _TL["word"]["sents"][0]["end"]
+WORDS = [(WE + 0.05, W * 0.40, H * 0.20, -0.14, YEL), (WE + 0.40, W * 0.52, H * 0.305, 0.10, CYAN), (WE + 0.75, W * 0.44, H * 0.41, -0.07, PINK)]
 def sh_words(pal, z):
     def d(ctx, T, lt, k):
         pbg(ctx, T, pal, 0.46, 0.46, rays=True)
         ctx.save(); zoom(ctx, W * 0.46, H * 0.62, z + 0.04 * ease(k))
-        person(ctx, W * 0.46, H * 0.62, W * 0.22, T, 4, yawn=(A(45) - 0.25, 2.8), bottom=H)
+        person(ctx, W * 0.46, H * 0.62, W * 0.22, T, 4, yawn=(WE + 0.55, 2.8), bottom=H)
         ctx.restore()
         for (t0, x, y, rot, col) in WORDS:
             kk = pk(T, t0, 0.22)
@@ -857,30 +863,20 @@ def sh_words(pal, z):
             ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc_, sc_)
             poster_text(ctx, "YAWN", 0, 0, 230 * U, col, W * 0.60); ctx.restore()
     return d
-NY0 = _TL["word"]["sents"][2]["start"]   # la narratrice bâille (« [yawns] Oops. »)
-def sh_narr(ctx, T, lt, k):
-    pbg(ctx, T, "peach", 0.46, 0.46, rays=True)
-    oops = pk(T, A(46) - 0.05, 0.25)
-    wob = 1 + 0.06 * math.sin(T * 7) * (1 - oops)
-    draw_emoji(ctx, "yawn", W * 0.46, H * 0.47, W * 0.66 * wob * (1 - 0.5 * oops), 1 - oops)
-    if oops > 0:
-        draw_emoji(ctx, "flushed", W * 0.46, H * 0.47, W * 0.58 * (0.6 + 0.4 * oops + 0.1 * math.sin(math.pi * oops)), oops)
-        sparkles(ctx, W * 0.46, H * 0.47, W * 0.38, H * 0.16, T, 6, oops)
-
 # ---- « and you catch yawns most from family and friends » (l'enseignement)
 def sh_family(ctx, T, lt, k):
     pbg(ctx, T, "pink", 0.46, 0.40)
     couch(ctx, H * 0.42)
-    person(ctx, W * 0.20, H * 0.44, W * 0.12, T, 6, yawn=(A(47) - 0.15, 2.3), bottom=H)
-    person(ctx, W * 0.47, H * 0.52, W * 0.10, T, 1, yawn=(A(47) + 0.45, 2.2), bottom=H)
-    person(ctx, W * 0.75, H * 0.43, W * 0.125, T, 7, yawn=(A(47) + 1.00, 2.3), bottom=H)
+    person(ctx, W * 0.20, H * 0.44, W * 0.12, T, 6, yawn=(A(44) - 0.15, 2.3), bottom=H)
+    person(ctx, W * 0.47, H * 0.52, W * 0.10, T, 1, yawn=(A(44) + 0.45, 2.2), bottom=H)
+    person(ctx, W * 0.75, H * 0.43, W * 0.125, T, 7, yawn=(A(44) + 1.00, 2.3), bottom=H)
     for i, (fx, fy) in enumerate(((0.33, 0.33), (0.60, 0.30), (0.88, 0.36))):
-        emo_pop(ctx, "heart", W * fx, H * fy, 90 * U, T, A(53) - 0.1 + 0.15 * i)
+        emo_pop(ctx, "heart", W * fx, H * fy, 90 * U, T, A(50) - 0.1 + 0.15 * i)
 def sh_friends(ctx, T, lt, k):
     pbg(ctx, T, "cyan", 0.46, 0.42)
     ctx.save(); zoom(ctx, W * 0.47, H * 0.48, lerp(1.0, 1.05, ease(k)))
-    person(ctx, W * 0.30, H * 0.45, W * 0.15, T, 2, yawn=(A(55) - 0.65, 2.2), bottom=H)
-    person(ctx, W * 0.64, H * 0.46, W * 0.15, T, 4, yawn=(A(55) + 0.05, 2.2), bottom=H)
+    person(ctx, W * 0.30, H * 0.45, W * 0.15, T, 2, yawn=(A(52) - 0.65, 2.2), bottom=H)
+    person(ctx, W * 0.64, H * 0.46, W * 0.15, T, 4, yawn=(A(52) + 0.05, 2.2), bottom=H)
     ctx.restore()
 
 # ---- la chute : « Still haven't yawned? … or you're holding one in right now. Be honest! » → le bâillement retenu éclate
@@ -899,7 +895,7 @@ def sh_three(ctx, T, lt, k):
             person(ctx, W * fx, H * 0.50, W * 0.12, T, who, "happy", bottom=H)
             halo(ctx, W * fx, H * 0.50 - W * 0.12 * 1.45, W * 0.08, T)
             sparkles(ctx, W * fx, H * 0.48, W * 0.17, H * 0.08, T, 6, pk(T, A(63), 0.3))
-        else: person(ctx, W * fx, H * 0.52, W * 0.10, T, who, yawn=(A(59) - 0.15 + dt, 2.4), bottom=H)
+        else: person(ctx, W * fx, H * 0.52, W * 0.10, T, who, yawn=(A(56) - 0.15 + dt, 2.4), bottom=H)
 TRIO_P = (W * 0.50, H * 0.50)
 HX, HY, HS = W * 0.46, H * 0.45, W * 0.30
 def sh_hold(pal, z0):
@@ -919,36 +915,37 @@ def sh_burst(ctx, T, lt, k):
 
 SHOTS = [
     (0.0, sh_open),
-    (A(4), sh_study),
-    (A(7), sh_23),
-    (A(12), sh_couldnt),
-    (A(13), sh_see),
+    (A(3), sh_see),
+    (A(9), sh_study),
+    (A(12), sh_23),
+    (A(16), sh_couldnt),
+    (A(17), sh_ready),
+    (A(18), _focus(sh_ready, (1.55, 1.65), (W * 0.46, H * 0.44 + 0.2 * W * 0.26), (0.46, 0.48))),
     (BIG_T0 - 0.08, sh_big),
-    (A(18), sh_feel0),
-    (A(20), _focus(sh_feelface, (2.0, 2.12), (FX, FY + 0.64 * FS), (0.46, 0.50))),      # la mâchoire
-    (A(23), _focus(sh_feelface, (1.50, 1.58), (FX, FY + 0.20 * FS), (0.46, 0.48))),
-    (A(24), _focus(sh_feeleyes, (2.25, 2.40), (FX, FY + 0.12 * FS), (0.46, 0.47))),     # les yeux se ferment
-    (A(29) - 0.05, _focus(sh_feeleyes, (3.0, 3.2), (FX + 0.50 * FS, FY + 0.20 * FS), (0.50, 0.47))),   # la larme
-    (A(30), sh_breath),
-    (A(34), _focus(sh_breath, (1.45, 1.55), (BX, BY + 0.30 * BS), (0.46, 0.48))),
+    (A(19), sh_feel0),
+    (A(21), _focus(sh_feelface, (2.0, 2.12), (FX, FY + 0.64 * FS), (0.46, 0.50))),      # la mâchoire
+    (A(24), _focus(sh_feelface, (1.50, 1.58), (FX, FY + 0.20 * FS), (0.46, 0.48))),
+    (A(25), _focus(sh_feeleyes, (2.25, 2.40), (FX, FY + 0.12 * FS), (0.46, 0.47))),     # les yeux se ferment
+    (A(30) - 0.05, _focus(sh_feeleyes, (3.0, 3.2), (FX + 0.50 * FS, FY + 0.20 * FS), (0.50, 0.47))),   # la larme
+    (A(31), sh_breath),
+    (A(35), _focus(sh_breath, (1.45, 1.55), (BX, BY + 0.30 * BS), (0.46, 0.48))),
     (R0 - 0.05, sh_release),
     (R0 + 0.75, sh_release2),
-    (A(36), sh_read),
-    (A(39), _focus(sh_read, (2.3, 2.45), PHONE_P, (0.46, 0.50))),
-    (A(43), sh_words("sun", 1.0)),
-    (A(44), sh_words("pink", 1.10)),
-    (A(45), sh_words("cyan", 1.22)),
-    (NY0 - 0.05, sh_narr),
-    (A(47), sh_family),
-    (A(51), _zoomed(sh_family, (1.14, 1.18), 0.62, 0.48)),
-    (A(55) - 0.12, sh_friends),
-    (A(56), sh_still),
-    (A(58), _focus(sh_still, (1.55, 1.65), (SX, SY + 0.15 * SS), (0.46, 0.48))),
-    (A(59), sh_three),
+    (A(37), sh_read),
+    (A(40), _focus(sh_read, (2.3, 2.45), PHONE_P, (0.46, 0.50))),
+    (WE - 0.02, sh_words("sun", 1.0)),
+    (WE + 0.40, sh_words("pink", 1.10)),
+    (WE + 0.75, sh_words("cyan", 1.22)),
+    (A(44), sh_family),
+    (A(48), _zoomed(sh_family, (1.14, 1.18), 0.62, 0.48)),
+    (A(52) - 0.12, sh_friends),
+    (A(53), sh_still),
+    (A(55), _focus(sh_still, (1.55, 1.65), (SX, SY + 0.15 * SS), (0.46, 0.48))),
+    (A(56), sh_three),
     (A(64) - 0.05, _focus(sh_three, (1.55, 1.65), TRIO_P, (0.46, 0.52))),
-    (A(67), sh_hold("lav", 1.0)),
-    (A(72), sh_hold("coral", 1.30)),
-    (A(74), sh_hold("pink", 1.12)),
+    (A(65), sh_hold("lav", 1.0)),
+    (A(70), sh_hold("coral", 1.30)),
+    (A(72), sh_hold("pink", 1.12)),
     (BURST - 0.05, sh_burst),
 ]
 
@@ -969,29 +966,31 @@ def titles(ctx, T):
     Y1, Y2 = H * 0.115, H * 0.195
     def show(a, b): return (1.0 if a <= 0 and T < b - 0.12 else pk(T, a)) * (1 - pk(T, b - 0.12, 0.12)) * e
     def ttl(s, y, size, col, a, b, emoji=None, halo=False): title(ctx, s, y, size, col, show(a, b), emoji, halo=halo)
-    ttl("DON'T YAWN", Y1, 235, YEL, -1, A(4), "yawn")            # image 1 : ≤ 3 mots
-    ttl("IN ONE STUDY", Y1, 215, WHITE, A(4), A(7), "lab")
-    ttl("2 IN 3 PEOPLE", Y1, 215, YEL, A(7), A(13))
-    ttl("YAWNED", Y2, 200, WHITE, A(7) + 0.35, A(13), "yawn")
-    ttl("LET'S SEE", Y1, 245, CYAN, A(13), A(18), "eyes")
-    ttl("FEEL THAT?", Y1, 235, WHITE, A(18), A(20), "sleepy")
-    ttl("HEAVY JAW", Y1, 240, YEL, A(20), A(24))
-    ttl("WATERY EYES", Y1, 220, CYAN, A(24), A(30))
-    ttl("ONE HUGE BREATH", Y1, 170, WHITE, A(30), R0, "wind")
-    ttl("AAAAH", Y1, 250, YEL, R0, A(36), "yawn")
-    ttl("JUST READING", Y1, 215, WHITE, A(36), A(43), halo=A(39) <= T)
-    ttl("THE WORD", Y2, 200, YEL, A(39), A(43), "eyes", halo=True)
-    ttl("OOPS!", Y1, 250, CORAL, A(46) - 0.1, A(47), "flushed")
-    ttl("I YAWNED TOO", Y2, 170, WHITE, A(46) + 0.1, A(47))
-    ttl("MOST FROM", Y1, 235, WHITE, A(47), A(56))
-    ttl("FAMILY", Y2, 215, PINK, A(53), A(55), "heart")
-    ttl("& FRIENDS", Y2, 205, CYAN, A(55), A(56), "handshake")
-    ttl("STILL NO YAWN?", Y1, 180, YEL, A(56), A(67), "smirk")
-    ttl("HOLDING IT IN?", Y1, 185, WHITE, A(67), A(74), "flushed")
+    ttl("THE YAWN", Y1, 255, YEL, -1, A(3))                       # image 1 : « THE YAWN CHALLENGE », 3 mots, au premier plan
+    ttl("CHALLENGE", Y2, 245, WHITE, -1, A(3), "yawn")
+    ttl("DON'T YAWN", Y1, 235, YEL, A(3), A(9))
+    ttl("TILL THE END", Y2, 200, WHITE, A(6), A(9), "stopwatch")
+    ttl("IN ONE STUDY", Y1, 215, WHITE, A(9), A(12), "lab")
+    ttl("2 IN 3 PEOPLE", Y1, 215, YEL, A(12), A(17))
+    ttl("YAWNED", Y2, 200, WHITE, A(16) - 0.1, A(17), "yawn")
+    ttl("READY?", Y1, 255, CYAN, A(17), A(18))
+    ttl("GO!", Y1, 300, GREEN, A(18), A(19))
+    ttl("FEEL THAT?", Y1, 235, WHITE, A(19), A(21), "sleepy")
+    ttl("HEAVY JAW", Y1, 240, YEL, A(21), A(25))
+    ttl("WATERY EYES", Y1, 220, CYAN, A(25), A(31))
+    ttl("ONE HUGE BREATH", Y1, 170, WHITE, A(31), R0, "wind")
+    ttl("AAAAH", Y1, 250, YEL, R0, A(37), "yawn")
+    ttl("JUST READING", Y1, 215, WHITE, A(37), WE, halo=A(40) <= T)
+    ttl("THE WORD", Y2, 200, YEL, A(40), WE, "eyes", halo=True)
+    ttl("MOST FROM", Y1, 235, WHITE, A(44), A(53))
+    ttl("FAMILY", Y2, 215, PINK, A(50), A(52), "heart")
+    ttl("& FRIENDS", Y2, 205, CYAN, A(52), A(53), "handshake")
+    ttl("STILL NO YAWN?", Y1, 180, YEL, A(53), A(65), "smirk")
+    ttl("HOLDING IT IN?", Y1, 185, WHITE, A(65), A(72), "flushed")
     # fin : la question + le bouton d'abonnement sur le même écran (les proches ne sont cités qu'une fois, à 23–26 s)
-    ttl("DID YOU YAWN?", Y1, 200, YEL, A(74), 1e9, "yawn")
-    ttl("BE HONEST", Y2, 195, WHITE, A(75) + 0.1, 1e9, "smirk")
-    sub_button(ctx, T, A(75) + 0.45, e)
+    ttl("DID YOU YAWN?", Y1, 200, YEL, A(72), 1e9, "yawn")
+    ttl("BE HONEST", Y2, 195, WHITE, A(73) + 0.1, 1e9, "smirk")
+    sub_button(ctx, T, A(73) + 0.45, e)
 
 def sub_button(ctx, T, t0, e):
     """Bouton d'abonnement (rouge, « SUBSCRIBE » pour YouTube ; « FOLLOW » pour la version TikTok/Instagram sans écran de fin)."""
@@ -1022,15 +1021,15 @@ SCENES = {sc: _mk(sc) for sc in ("hook", "feel", "word", "close", "twist")}
 SHORT_SCENES = ["hook", "feel", "word", "close", "twist"]
 
 def cover(ctx):
-    """Affiche = titre = accroche : « TRY NOT TO YAWN 🥱 » ; un visage humain au sommet du bâillement, yeux fermés. Essentiel entre 14 % et 86 % de H."""
+    """Affiche = titre = accroche : « THE YAWN CHALLENGE 🥱 » ; un visage humain au sommet du bâillement, yeux fermés. Essentiel entre 14 % et 86 % de H."""
     T = 0.4
     pbg(ctx, T, "sky", 0.46, 0.52, rays=True)
     person(ctx, W * 0.50, H * 0.53, W * 0.27, T, 1, yawn={"m": 1.0, "e": 1.0, "tear": 0.9, "arm": 1.0}, bottom=H)
     scrim(ctx, 0.33, 0.55)
-    poster_text(ctx, "TRY NOT", W * 0.5, H * 0.185, 190 * U, WHITE, W * 0.90)
-    size = 215 * U; font(ctx, size); tw = min(ctx.text_extents("TO YAWN").width, W * 0.70)
-    poster_text(ctx, "TO YAWN", W * 0.5 - 85 * U, H * 0.268, size, YEL, W * 0.70)
-    draw_emoji(ctx, "yawn", W * 0.5 - 85 * U + tw / 2 + 110 * U, H * 0.268, 175 * U)
+    poster_text(ctx, "THE YAWN", W * 0.5, H * 0.185, 215 * U, YEL, W * 0.90)
+    size = 200 * U; font(ctx, size); tw = min(ctx.text_extents("CHALLENGE").width, W * 0.72)
+    poster_text(ctx, "CHALLENGE", W * 0.5 - 85 * U, H * 0.268, size, WHITE, W * 0.72)
+    draw_emoji(ctx, "yawn", W * 0.5 - 85 * U + tw / 2 + 110 * U, H * 0.268, 170 * U)
     pill(ctx, "BET YOU CAN'T", W * 0.5, H * 0.805, WHITE, 64, 1.0, emoji="smirk")
 
 # ---------------------------------------------------------------- bruitages (originaux, générés : build/rw/sfx/*.wav)
@@ -1039,22 +1038,23 @@ SFX_EXTRA = []
 MUSIC_DUCK = []
 def _f(name, t_, vol): SFX_EXTRA.append({"type": "file", "file": f"rw/sfx/{name}.wav", "t": max(0.0, t_), "vol": vol})
 def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t_), "vol": vol, **kw})
-_f("human", 0.0, 1.0); MUSIC_DUCK.append((0.0, 1.3, 10))            # image 1 : le bâillement s'entend tout de suite
-_s("whoosh", A(4) - 0.08, 0.4)
-_s("ping", A(7) + 0.55, 0.5); _s("ping", A(7) + 0.90, 0.5)
-_f("human", A(7) + 0.55, 0.30)
-for i in range(4): _s("tick", A(13) + 0.10 + 0.22 * i, 0.8)
-_f("human", BIG_T0, 1.15); MUSIC_DUCK.append((BIG_T0, 1.35, 12))     # LE bâillement, en clair (pause de la voix)
-_s("whoosh", A(18) - 0.08, 0.3)
-_s("whoosh", A(30) - 0.08, 0.3)
+_f("human_open", 0.0, 1.30); MUSIC_DUCK.append((0.0, 0.9, 14))     # image 1 : un vrai bâillement SEUL avant la voix (0,7 s)
+_s("whoosh", A(3) - 0.08, 0.4)
+_s("whoosh", A(9) - 0.08, 0.4)
+_s("ping", A(12) + 0.55, 0.5); _s("ping", A(12) + 0.90, 0.5)
+_f("human", A(12) + 0.55, 0.35)
+for i in range(3): _s("tick", A(17) + 0.05 + 0.20 * i, 0.9)
+_s("ding", A(18), 0.8)
+_f("deep_go", BIG_T0, 0.40); MUSIC_DUCK.append((BIG_T0, 1.45, 14))    # « Go! » → LE bâillement, en clair (pause de la voix)
+_s("whoosh", A(19) - 0.08, 0.3)
+_s("whoosh", A(31) - 0.08, 0.3)
 _f("slowyawn", R0 - 0.10, 1.80); MUSIC_DUCK.append((R0 - 0.10, 1.75, 12))   # le bâillement au ralenti, lâché
-_s("whoosh", A(36) - 0.08, 0.4)
+_s("whoosh", A(37) - 0.08, 0.4)
 for t0, *_ in WORDS: _s("hit", t0, 0.55)
-MUSIC_DUCK.append((NY0, 0.85, 10))                                    # la narratrice bâille
-_s("ping", A(46) + 0.05, 0.5)
-_s("whoosh", A(47) - 0.08, 0.4); _f("human", A(47) + 0.05, 0.30)
-_s("shimmer", A(53), 0.6)
-_s("whoosh", A(56) - 0.08, 0.4)
-_s("whoosh", A(59) - 0.08, 0.4); _f("human", A(59) + 0.05, 0.25); _s("ding", A(64), 0.55)
-_s("whoosh", A(67) - 0.08, 0.4); _s("riser", A(70), 0.35, dur=1.8)
+_f("human", WE + 0.95, 1.30); MUSIC_DUCK.append((WE + 0.95, 1.30, 14))   # l'enfant bâille fort, sans voix par-dessus
+_s("whoosh", A(44) - 0.08, 0.4); _f("human", A(44) + 0.05, 0.35)
+_s("shimmer", A(50), 0.6)
+_s("whoosh", A(53) - 0.08, 0.4)
+_s("whoosh", A(56) - 0.08, 0.4); _f("human", A(56) + 0.05, 0.35); _s("ding", A(64), 0.55)
+_s("whoosh", A(65) - 0.08, 0.4); _s("riser", A(68), 0.35, dur=1.8)
 _f("slowyawn", BURST, 1.75); MUSIC_DUCK.append((BURST, 1.7, 12))    # le bâillement retenu éclate

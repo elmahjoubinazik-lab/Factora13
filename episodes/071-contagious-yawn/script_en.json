@@ -2,11 +2,13 @@
  {
   "scene": "hook",
   "text": [
-   "Try not to yawn.",
-   "In one study, two out of three people couldn't.",
-   "Let's see if you can."
+   "The Yawn Challenge!",
+   "Watch to the end without yawning.",
+   "In one study, two in three people yawned.",
+   "Ready? Go!"
   ],
-  "pause": 0.45
+  "pause": 1.05,
+  "lead": 0.7
  },
  {
   "scene": "feel",
@@ -22,12 +24,9 @@
  {
   "scene": "word",
   "text": [
-   "Even reading the word can do it.",
-   "Yawn. [pause] Yawn. [pause] Yawn.",
-   "[yawns] Oops."
+   "Even reading the word can do it."
   ],
-  "max_pause": 0.5,
-  "gap": 0.22
+  "pause": 1.75
  },
  {
   "scene": "close",
@@ -39,7 +38,7 @@
   "scene": "twist",
   "text": [
    "Still haven't yawned?",
-   "Then you're in the lucky one in three...",
+   "Then you might be one of the lucky ones...",
    "...or you're holding one in right now.",
    "Be honest!"
   ],

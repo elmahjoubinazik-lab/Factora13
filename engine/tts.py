@@ -116,6 +116,8 @@ elif PROVIDER == "files":
     fd = os.path.join(WD, V.get("files_dir", "rw/voice"))
     for seg in script:
         s0, sents = t, []
+        lead = float(seg.get("lead", 0))   # « lead » (ép. 071) : silence AVANT la 1re phrase (ex. un vrai bâillement seul à l'image 1)
+        if lead: out.append(sil(lead)); t += lead
         for j, txt in enumerate(seg["text"]):
             f = f"{fd}/{seg['scene']}_{j}.mp3"
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
