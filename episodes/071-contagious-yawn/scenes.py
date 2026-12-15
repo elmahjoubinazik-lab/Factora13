@@ -53,7 +53,7 @@ def draw_emoji(ctx, n, x, y, h, a=1.0):
     ctx.set_source_surface(s_, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint_with_alpha(a)
     ctx.restore()
 
-def title(ctx, s, y, size, col, k, emoji=None, maxw=None):
+def title(ctx, s, y, size, col, k, emoji=None, maxw=None, halo=False):
     """Gros titre d'affiche qui « claque » (zoom avec rebond), émoji éventuel à droite ; centré à 0,46 W (interface Shorts à droite)."""
     if k <= 0: return
     maxw = maxw or W * 0.80
@@ -67,6 +67,10 @@ def title(ctx, s, y, size, col, k, emoji=None, maxw=None):
     sc_ = 0.55 + 0.45 * ease(k) + 0.10 * math.sin(math.pi * clamp(k))
     ctx.push_group()
     ctx.translate(W * 0.46, y); ctx.scale(sc_, sc_); ctx.translate(-W * 0.46, -y)
+    if halo:   # contour blanc extérieur, autour du contour noir
+        font(ctx, sz * U); e_ = ctx.text_extents(s)
+        ctx.new_path(); ctx.move_to(x0 + tw / 2 - e_.width / 2 - e_.x_bearing, y + sz * U * 0.35); ctx.text_path(s)
+        ctx.set_line_width(sz * U * 0.36); ctx.set_line_join(cairo.LINE_JOIN_ROUND); rgba(ctx, WHITE, 0.96); ctx.stroke(); ctx.new_path()
     poster_text(ctx, s, x0 + tw / 2, y, sz * U, col)
     if emoji: draw_emoji(ctx, emoji, x0 + tw + ew - (ew - sz * U * 0.30) / 2, y - sz * U * 0.02, eh)
     ctx.pop_group_to_source(); ctx.paint_with_alpha(clamp(k * 1.6))
@@ -964,32 +968,44 @@ def titles(ctx, T):
     if e <= 0: return
     Y1, Y2 = H * 0.115, H * 0.195
     def show(a, b): return (1.0 if a <= 0 and T < b - 0.12 else pk(T, a)) * (1 - pk(T, b - 0.12, 0.12)) * e
-    def ttl(s, y, size, col, a, b, emoji=None): title(ctx, s, y, size, col, show(a, b), emoji)
+    def ttl(s, y, size, col, a, b, emoji=None, halo=False): title(ctx, s, y, size, col, show(a, b), emoji, halo=halo)
     ttl("DON'T YAWN", Y1, 235, YEL, -1, A(4), "yawn")            # image 1 : ≤ 3 mots
-    ttl("IN A STUDY", Y1, 225, WHITE, A(4), A(7), "lab")
-    ttl("2 OUT OF 3", Y1, 245, YEL, A(7), A(13))
-    ttl("COULDN'T RESIST", Y2, 160, WHITE, A(12), A(13), "yawn")
+    ttl("IN ONE STUDY", Y1, 215, WHITE, A(4), A(7), "lab")
+    ttl("2 IN 3 PEOPLE", Y1, 215, YEL, A(7), A(13))
+    ttl("YAWNED", Y2, 200, WHITE, A(7) + 0.35, A(13), "yawn")
     ttl("LET'S SEE", Y1, 245, CYAN, A(13), A(18), "eyes")
     ttl("FEEL THAT?", Y1, 235, WHITE, A(18), A(20), "sleepy")
     ttl("HEAVY JAW", Y1, 240, YEL, A(20), A(24))
     ttl("WATERY EYES", Y1, 220, CYAN, A(24), A(30))
     ttl("ONE HUGE BREATH", Y1, 170, WHITE, A(30), R0, "wind")
     ttl("AAAAH", Y1, 250, YEL, R0, A(36), "yawn")
-    ttl("JUST READING", Y1, 215, WHITE, A(36), A(43))
-    ttl("THE WORD", Y2, 200, YEL, A(39), A(43), "eyes")
+    ttl("JUST READING", Y1, 215, WHITE, A(36), A(43), halo=A(39) <= T)
+    ttl("THE WORD", Y2, 200, YEL, A(39), A(43), "eyes", halo=True)
     ttl("OOPS!", Y1, 250, CORAL, A(46) - 0.1, A(47), "flushed")
     ttl("I YAWNED TOO", Y2, 170, WHITE, A(46) + 0.1, A(47))
     ttl("MOST FROM", Y1, 235, WHITE, A(47), A(56))
     ttl("FAMILY", Y2, 215, PINK, A(53), A(55), "heart")
     ttl("& FRIENDS", Y2, 205, CYAN, A(55), A(56), "handshake")
-    ttl("STILL NO YAWN?", Y1, 180, YEL, A(56), A(59), "smirk")
-    ttl("YOU'RE LUCKY", Y1, 205, WHITE, A(59), A(67), "sparkles")
-    ttl("1 IN 3", Y2, 230, YEL, A(64), A(67))
+    ttl("STILL NO YAWN?", Y1, 180, YEL, A(56), A(67), "smirk")
     ttl("HOLDING IT IN?", Y1, 185, WHITE, A(67), A(74), "flushed")
-    # l'enseignement, en grand jusqu'à l'écran de fin
-    ttl("YAWNS SPREAD MOST", Y1, 165, WHITE, A(74), 1e9)
-    ttl("TO LOVED ONES", Y2, 185, PINK, A(74) + 0.2, 1e9, "heart")
-    if T >= A(75): pill(ctx, "BE HONEST", W * 0.46, H * 0.285, YEL, 58, pk(T, A(75)) * e, emoji="smirk")
+    # fin : la question + le bouton d'abonnement sur le même écran (les proches ne sont cités qu'une fois, à 23–26 s)
+    ttl("DID YOU YAWN?", Y1, 200, YEL, A(74), 1e9, "yawn")
+    ttl("BE HONEST", Y2, 195, WHITE, A(75) + 0.1, 1e9, "smirk")
+    sub_button(ctx, T, A(75) + 0.45, e)
+
+def sub_button(ctx, T, t0, e):
+    """Bouton d'abonnement (rouge, « SUBSCRIBE » pour YouTube ; « FOLLOW » pour la version TikTok/Instagram sans écran de fin)."""
+    k = pk(T, t0, 0.25) * e
+    if k <= 0: return
+    lab = "SUBSCRIBE" if globals().get("_cm", {}).get("end_card", True) else "FOLLOW FOR MORE"
+    x, y, size = W * 0.46, H * 0.29, (76 if lab == "SUBSCRIBE" else 62)
+    sc_ = 0.6 + 0.4 * ease(clamp((T - t0) / 0.25)) + 0.12 * math.sin(math.pi * clamp((T - t0) / 0.35))
+    sc_ *= 1 + 0.035 * math.sin((T - t0) * 6.5) * clamp((T - t0 - 0.4) / 0.3)       # léger battement
+    ctx.save(); ctx.translate(x, y); ctx.scale(sc_, sc_); ctx.translate(-x, -y)
+    pill(ctx, lab, x, y, (0.93, 0.10, 0.14), size, k, fg=WHITE)
+    font(ctx, size * U); w_ = ctx.text_extents(lab).width + 64 * U
+    ctx.restore()
+    draw_emoji(ctx, "point", max(W * 0.075, x - w_ * sc_ / 2 - 85 * U) + 14 * U * math.sin((T - t0) * 9), y + 10 * U, 140 * U, k)   # 👉 vers le bouton
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
@@ -1015,7 +1031,7 @@ def cover(ctx):
     size = 215 * U; font(ctx, size); tw = min(ctx.text_extents("TO YAWN").width, W * 0.70)
     poster_text(ctx, "TO YAWN", W * 0.5 - 85 * U, H * 0.268, size, YEL, W * 0.70)
     draw_emoji(ctx, "yawn", W * 0.5 - 85 * U + tw / 2 + 110 * U, H * 0.268, 175 * U)
-    pill(ctx, "2 IN 3 PEOPLE CAN'T", W * 0.5, H * 0.805, WHITE, 60, 1.0, emoji="smirk")
+    pill(ctx, "BET YOU CAN'T", W * 0.5, H * 0.805, WHITE, 64, 1.0, emoji="smirk")
 
 # ---------------------------------------------------------------- bruitages (originaux, générés : build/rw/sfx/*.wav)
 # Nazik : « marque le son du bâillement » → chaque grand bâillement a son vrai son, bien fort, et la musique s'efface dessous.

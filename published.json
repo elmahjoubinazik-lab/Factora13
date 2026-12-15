@@ -1925,7 +1925,7 @@
   },
   {
    "episode": "071",
-   "topic": "Try Not to Yawn: 2 in 3 People Can't (v2 ; bâillement contagieux : défi « Try not to yawn » ; étude Duke, 222 personnes sur 328 ont bâillé ; lire le mot « yawn » peut suffire (Provine) ; on attrape surtout les bâillements de la famille et des amis) — Short vertical d'environ 38 s",
+   "topic": "Try Not to Yawn, Bet You Can't (v2 ; bâillement contagieux : défi « Try not to yawn » ; étude Duke, 222 personnes sur 328 ont bâillé ; lire le mot « yawn » peut suffire (Provine) ; on attrape surtout les bâillements de la famille et des amis) — Short vertical d'environ 38 s",
    "dir": "episodes/071-contagious-yawn",
    "date": "2026-12-15",
    "format": "short_seul",
@@ -1940,11 +1940,12 @@
    "theme": "why",
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "pop enjouée originale (Runway eleven-music-v2.5, 120 bpm), -10 dB sous la voix, effacée sous chaque bâillement",
-   "titre": "Try Not to Yawn: 2 in 3 People Can't 🥱 (v2, après la v1 « Bet You Yawn Before This Ends » : Nazik « I didn't yawn » ; techniques d'une vidéo défi analysée (suggestion des sensations, gros plans de bâillements, mot YAWN répété, retournement puis boucle) ; « Avec A » ; « Utilise un visage humain au lieu du chien et marque le son du bâillement et yeux fermés »)",
+   "titre": "Try Not to Yawn, Bet You Can't 🥱 (v2, après la v1 « Bet You Yawn Before This Ends » : Nazik « I didn't yawn » ; techniques d'une vidéo défi analysée (suggestion des sensations, gros plans de bâillements, mot YAWN répété, retournement puis boucle) ; « Avec A » ; « Utilise un visage humain au lieu du chien et marque le son du bâillement et yeux fermés »)",
    "versions": "YouTube 38,2 s avec écran de fin ; TikTok/Instagram 35,8 s sans écran de fin ; v1 (36,0 / 33,6 s) gardée dans build/v1, à ne pas publier en plus de la v2",
    "visuels": "v2, dessins maison, aucune image d'IA, aucun visage réaliste : un VISAGE HUMAIN (fille au chignon) en plein bâillement, yeux bien fermés et plissés, larmes, bras en V, à l'image 1 et à la fin (boucle) ; volontaires devant une vidéo de bâillements (2 sur 3 craquent) ; grand bâillement en clair vers 5,7 s ; bâillement au ralenti piloté par la voix pendant « Feel that? » (mâchoire lourde, yeux qui se ferment et pleurent, grande inspiration avec l'air aspiré, puis le bâillement lâché) ; enfant qui lit « yawn » sur son téléphone, trois gros mots YAWN ; la narratrice bâille (émoji 🥱 puis « OOPS! I YAWNED TOO ») ; famille sur le canapé et amis qui bâillent en chaîne ; trio « 1 IN 3 » ; visage qui se retient (yeux plissés, joues gonflées, lèvres qui tremblent) puis le bâillement éclate ; un plan nouveau toutes les ~1 s",
    "ai_generated": false,
-   "son": "vrais bâillements originaux (Runway, effets sonores) bien audibles, la musique s'efface dessous (MUSIC_DUCK) : bâillement à 0 s (image 1), grand bâillement en clair vers 5,7 s, long bâillement lâché vers 14,4 s, la narratrice qui bâille vers 21,4 s, bâillement retenu qui éclate à la fin ; impacts sur les mots YAWN, tic-tac, ding"
+   "son": "vrais bâillements originaux (Runway, effets sonores) bien audibles, la musique s'efface dessous (MUSIC_DUCK) : bâillement à 0 s (image 1), grand bâillement en clair vers 5,7 s, long bâillement lâché vers 14,4 s, la narratrice qui bâille vers 21,4 s, bâillement retenu qui éclate à la fin ; impacts sur les mots YAWN, tic-tac, ding",
+   "retouches": "retouches demandées le 2026-12-15, sans refaire le montage : « IN ONE STUDY / 2 IN 3 PEOPLE YAWNED » (au lieu de « 2 OUT OF 3 / COULDN'T RESIST ») ; « YOU'RE LUCKY / 1 IN 3 » retiré ; une seule mention des proches ; fin = « DID YOU YAWN? / BE HONEST » + bouton SUBSCRIBE (FOLLOW FOR MORE sur la version TikTok) sur le même écran, écran de fin inchangé ; contour blanc sur « JUST READING / THE WORD » vers 17 s ; affiche « BET YOU CAN'T » au lieu de « 2 IN 3 PEOPLE CAN'T »"
   }
  ]
 }

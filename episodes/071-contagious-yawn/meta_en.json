@@ -24,17 +24,17 @@
  "theme": "why",
  "ai_generated": false,
  "test": "defi-interactif-baillement-v2",
- "title": "Try Not to Yawn: 2 in 3 People Can't 🥱",
- "short_title": "Try Not to Yawn: 2 in 3 People Can't 🥱",
+ "title": "Try Not to Yawn, Bet You Can't 🥱",
+ "short_title": "Try Not to Yawn, Bet You Can't 🥱",
  "title_options": [
-  "Try Not to Yawn: 2 in 3 People Can't 🥱",
+  "Try Not to Yawn, Bet You Can't 🥱",
   "Bet You Yawn Before This Ends 🥱",
   "Reading 'Yawn' Can Make You Yawn 🥱"
  ],
  "seo_intro": "Try not to yawn: why are yawns so contagious?\nIn a Duke University study, about 2 in 3 people yawned just from watching others yawn; even reading the word yawn can trigger one, and we catch yawns most from family and friends.",
  "sources_text": "Bartholomew AJ, Cirulli ET, \"Individual variation in contagious yawning susceptibility is highly stable and largely unexplained by empathy or other known factors\", PLOS ONE 9(3): e91773 (2014), Duke University (222 of 328 participants, about two in three, yawned at least once while watching a three-minute video of people yawning). Provine RR, \"Yawning as a stereotyped action pattern and releasing stimulus\", Ethology 72: 109–122 (1986), and \"Yawning\", American Scientist 93: 532–539 (2005) (seeing a yawn, and even reading or thinking about yawning, can trigger yawns). Norscia I, Palagi E, \"Yawn contagion and empathy in Homo sapiens\", PLOS ONE 6(12): e28472 (2011) (yawn contagion strongest between kin, then friends, then acquaintances, weakest between strangers).",
  "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations.",
- "lesson": "Yawns spread most to loved ones.",
+ "lesson": "We catch yawns most from family and friends (affiché en grand à 23–26 s ; fin resserrée : « DID YOU YAWN? BE HONEST » + bouton d'abonnement)",
  "comment": "Be honest: did you yawn? 🥱👇",
  "hashtags": [
   "#trynottoyawn",
@@ -123,5 +123,6 @@
    "repris_v1": "hook_0, hook_1, hook_2, close_0"
   }
  },
- "version": 2
+ "version": 2,
+ "retouches_v2b": "retouches demandées le 2026-12-15, sans refaire le montage : « IN ONE STUDY / 2 IN 3 PEOPLE YAWNED » (au lieu de « 2 OUT OF 3 / COULDN'T RESIST ») ; « YOU'RE LUCKY / 1 IN 3 » retiré ; une seule mention des proches ; fin = « DID YOU YAWN? / BE HONEST » + bouton SUBSCRIBE (FOLLOW FOR MORE sur la version TikTok) sur le même écran, écran de fin inchangé ; contour blanc sur « JUST READING / THE WORD » vers 17 s ; affiche « BET YOU CAN'T » au lieu de « 2 IN 3 PEOPLE CAN'T »"
 }
