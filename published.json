@@ -1922,6 +1922,29 @@
    "visuels": "dessins maison, aucune image d'IA : la fille au drap de bain qui sent son aisselle, le nuage d'odeur, S. hominis « WANTED », coupe de peau simplifiée, sticks déodorant / anti-transpirant, lit et lune, oreille au cérumen sec ou collant, ADN « ABCC11 » ; promesse « 4 things » avec pastilles de progression 1-2-3-4 ; un plan nouveau toutes les ~1,4 s",
    "ai_generated": false,
    "son": "bruitages originaux (Runway) : douche, reniflement, « beurk », bulles, réveil, déglutition ; whoosh, tic-tac, ding, montées et impacts du moteur"
+  },
+  {
+   "episode": "071",
+   "topic": "Bet You Yawn Before This Ends (bâillement contagieux : défi « Try not to yawn » ; étude Duke, 222 personnes sur 328 ont bâillé ; 21 chiens sur 29 dans une étude de 2008, pas toujours reproduite ; on attrape surtout les bâillements de la famille et des amis ; hypothèse du refroidissement du cerveau) — Short vertical d'environ 36 s",
+   "dir": "episodes/071-contagious-yawn",
+   "date": "2026-12-15",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "defi-interactif-baillement",
+   "duree_s": 36.0,
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "pop enjouée originale (Runway eleven-music-v2.5, 120 bpm), -10 dB sous la voix",
+   "titre": "Bet You Yawn Before This Ends 🥱 (« Je veux créer un short viral » ; accroche A validée : « Ok go pour le bâillement avec l'accroche A » ; « Le bâillement doit être aussi réaliste que possible » ; « Les images runway font moins de vues »)",
+   "versions": "YouTube ≈ 36,0 s avec écran de fin ; TikTok/Instagram ≈ 33,6 s sans écran de fin",
+   "visuels": "dessins maison, aucune image d'IA (7 images de départ Runway générées puis écartées, 42 crédits) : chiot qui bâille à l'image 1 et en boucle à la fin, chaîne de bâillements humains réalistes (gorge, luette, langue, yeux plissés, larme, étirement), étude des 29 chiots, famille sur le canapé, graphique simplifié, cerveau qui refroidit, message au meilleur ami",
+   "ai_generated": false,
+   "son": "vrais bâillements originaux (Runway) : chiot et humain, grand bâillement net vers 5,7 s (pause de 0,45 s dans la voix) ; souffle frais, envoi de message, tic-tac"
   }
  ]
 }

@@ -1,0 +1,45 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "Try not to yawn.",
+   "In one study, two out of three people couldn't.",
+   "Let's see if you can."
+  ],
+  "pause": 0.45
+ },
+ {
+  "scene": "spread",
+  "text": [
+   "Just seeing someone yawn can set off your own."
+  ]
+ },
+ {
+  "scene": "dogs",
+  "text": [
+   "Even dogs catch it.",
+   "In one study, twenty-one out of twenty-nine dogs yawned after watching a human yawn."
+  ]
+ },
+ {
+  "scene": "close",
+  "text": [
+   "And you catch yawns most from family and friends.",
+   "Much less from strangers."
+  ]
+ },
+ {
+  "scene": "why",
+  "text": [
+   "But why do we yawn at all?",
+   "One theory: it helps cool your brain."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So send this to your best friend, and see if they yawn.",
+   "And you? Did you yawn? Be honest!"
+  ]
+ }
+]
