@@ -9,37 +9,40 @@
   "pause": 0.45
  },
  {
-  "scene": "spread",
+  "scene": "feel",
   "text": [
-   "Just seeing someone yawn can set off your own."
-  ]
+   "Feel that?",
+   "Your jaw feels heavy.",
+   "Your eyes get a little watery.",
+   "Your lungs want one huge breath."
+  ],
+  "gap": 0.3,
+  "pause": 1.35
  },
  {
-  "scene": "dogs",
+  "scene": "word",
   "text": [
-   "Even dogs catch it.",
-   "In one study, twenty-one out of twenty-nine dogs yawned after watching a human yawn."
-  ]
+   "Even reading the word can do it.",
+   "Yawn. [pause] Yawn. [pause] Yawn.",
+   "[yawns] Oops."
+  ],
+  "max_pause": 0.5,
+  "gap": 0.22
  },
  {
   "scene": "close",
   "text": [
-   "And you catch yawns most from family and friends.",
-   "Much less from strangers."
+   "And you catch yawns most from family and friends."
   ]
  },
  {
-  "scene": "why",
+  "scene": "twist",
   "text": [
-   "But why do we yawn at all?",
-   "One theory: it helps cool your brain."
-  ]
- },
- {
-  "scene": "lesson",
-  "text": [
-   "So send this to your best friend, and see if they yawn.",
-   "And you? Did you yawn? Be honest!"
-  ]
+   "Still haven't yawned?",
+   "Then you're in the lucky one in three...",
+   "...or you're holding one in right now.",
+   "Be honest!"
+  ],
+  "pause": 1.3
  }
 ]

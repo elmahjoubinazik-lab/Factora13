@@ -18,45 +18,43 @@
  "voix": {
   "provider": "files",
   "files_dir": "rw/voice",
-  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08)",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08 ; 1.10 pour les sensations ; la narratrice bâille elle-même, balise [yawns])",
   "max_pause": 0.2
  },
  "theme": "why",
  "ai_generated": false,
- "test": "defi-interactif-baillement",
- "title": "Bet You Yawn Before This Ends 🥱",
- "short_title": "Bet You Yawn Before This Ends 🥱",
+ "test": "defi-interactif-baillement-v2",
+ "title": "Try Not to Yawn: 2 in 3 People Can't 🥱",
+ "short_title": "Try Not to Yawn: 2 in 3 People Can't 🥱",
  "title_options": [
+  "Try Not to Yawn: 2 in 3 People Can't 🥱",
   "Bet You Yawn Before This Ends 🥱",
-  "Yawns Are Contagious, Even for Dogs 🐶",
-  "Try Not to Yawn: 2 in 3 People Fail 🥱"
+  "Reading 'Yawn' Can Make You Yawn 🥱"
  ],
- "seo_intro": "Why are yawns contagious? Try not to yawn: in a Duke University study, about 2 in 3 people yawned just from watching other people yawn.\nEven dogs can catch human yawns, we catch yawns most from family and friends, and one theory says yawning helps cool your brain.",
- "sources_text": "Bartholomew AJ, Cirulli ET, \"Individual variation in contagious yawning susceptibility is highly stable and largely unexplained by empathy or other known factors\", PLOS ONE 9(3): e91773 (2014), Duke University (222 of 328 participants, about two in three, yawned at least once while watching a three-minute video of people yawning). Provine RR, \"Yawning as a stereotyped action pattern and releasing stimulus\", Ethology 72: 109–122 (1986), and \"Yawning\", American Scientist 93: 532–539 (2005) (seeing a yawn triggers yawning). Joly-Mascheroni RM, Senju A, Shepherd AJ, \"Dogs catch human yawns\", Biology Letters 4(5): 446–448 (2008) (21 of 29 dogs yawned after watching a person yawn; later studies did not all find the effect: Harr AL et al., Animal Cognition 12: 833–837 (2009); O'Hara SJ, Reeve AV, Animal Behaviour 81: 335–340 (2011)). Norscia I, Palagi E, \"Yawn contagion and empathy in Homo sapiens\", PLOS ONE 6(12): e28472 (2011) (yawn contagion strongest between kin, then friends, then acquaintances, weakest between strangers). Gallup AC, Gallup GG Jr, \"Yawning as a brain cooling mechanism\", Evolutionary Psychology 5(1) (2007), and Gallup AC, Eldakar OT, \"Contagious yawning and seasonal climate variation\", Frontiers in Evolutionary Neuroscience 3: 3 (2011) (brain-cooling hypothesis, still debated).",
- "disclaimer": "Original illustrations. Synthetic voice. Simplified chart and illustrations. The brain-cooling idea is one theory, still debated.",
+ "seo_intro": "Try not to yawn: why are yawns so contagious?\nIn a Duke University study, about 2 in 3 people yawned just from watching others yawn; even reading the word yawn can trigger one, and we catch yawns most from family and friends.",
+ "sources_text": "Bartholomew AJ, Cirulli ET, \"Individual variation in contagious yawning susceptibility is highly stable and largely unexplained by empathy or other known factors\", PLOS ONE 9(3): e91773 (2014), Duke University (222 of 328 participants, about two in three, yawned at least once while watching a three-minute video of people yawning). Provine RR, \"Yawning as a stereotyped action pattern and releasing stimulus\", Ethology 72: 109–122 (1986), and \"Yawning\", American Scientist 93: 532–539 (2005) (seeing a yawn, and even reading or thinking about yawning, can trigger yawns). Norscia I, Palagi E, \"Yawn contagion and empathy in Homo sapiens\", PLOS ONE 6(12): e28472 (2011) (yawn contagion strongest between kin, then friends, then acquaintances, weakest between strangers).",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations.",
  "lesson": "Yawns spread most to loved ones.",
  "comment": "Be honest: did you yawn? 🥱👇",
  "hashtags": [
+  "#trynottoyawn",
   "#yawning",
   "#contagiousyawn",
-  "#trynottoyawn",
   "#sciencefacts"
  ],
  "tags": [
   "try not to yawn",
   "try not to yawn challenge",
+  "yawn challenge",
   "contagious yawning",
   "why are yawns contagious",
-  "why do we yawn",
-  "why do I yawn when someone else yawns",
-  "yawning science",
-  "yawn challenge",
-  "do dogs catch yawns",
-  "dogs catch human yawns",
-  "contagious yawn dogs",
-  "yawning family and friends",
-  "yawning brain cooling",
   "why is yawning contagious",
+  "why do I yawn when someone else yawns",
+  "why do we yawn",
+  "yawning science",
+  "reading the word yawn",
+  "does reading about yawning make you yawn",
+  "yawning family and friends",
   "factora",
   "factora official",
   "factoraofficiel",
@@ -68,14 +66,14 @@
   "sFpsWJsxgXA",
   "ymTHFVe6oNg"
  ],
- "tiktok_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Contagious yawning is real, and even dogs can catch human yawns 🐶\n\nYou catch yawns most from family and friends, much less from strangers ❤️ And one theory says yawning helps cool your brain 🧠\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #sciencetok #didyouknow #learnontiktok #factora",
- "instagram_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Contagious yawning is real, and even dogs can catch human yawns 🐶\n\nYou catch yawns most from family and friends, much less from strangers ❤️ And one theory says yawning helps cool your brain 🧠\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #trynottoyawn #contagiousyawn",
- "facebook_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Contagious yawning is real, and even dogs can catch human yawns 🐶\n\nYou catch yawns most from family and friends, much less from strangers ❤️ And one theory says yawning helps cool your brain 🧠\n\nTag your best friend and see if they yawn. Be honest: did you? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #yawning",
- "x_text": "Try not to yawn 🥱\n\nIn a Duke study, about 2 in 3 people yawned just from watching others yawn. Even dogs can catch human yawns 🐶\n\nBe honest: did you yawn? #science #yawning",
+ "tiktok_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nSend this to your best friend and see if they yawn. Be honest: did you? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #trynottoyawn #contagiousyawn",
+ "facebook_text": "Try not to yawn 🥱 In a Duke study, about 2 in 3 people yawned just from watching other people yawn. Even reading the word \"yawn\" can set one off.\n\nAnd you catch yawns most from family and friends, much less from strangers ❤️\n\nTag your best friend and see if they yawn. Be honest: did you? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#trynottoyawn #contagiousyawn #yawning",
+ "x_text": "Try not to yawn 🥱\n\nIn a Duke study, about 2 in 3 people yawned just from watching others yawn. Even reading the word can trigger one.\n\nBe honest: did you yawn? #science #yawning",
  "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
- "visuels": "dessins maison, aucune image d'IA (7 images de départ Runway générées puis écartées, Nazik : les images Runway font moins de vues) : chiot aux grands yeux qui bâille à l'image 1 (inspiration lente, mâchoire grande ouverte, langue enroulée, yeux plissés, larme, oreilles qui s'écartent, tête qui se lève), personnages qui bâillent en chaîne (gorge, luette, langue, sourcils levés, narines, larme, bras qui s'étirent), étude des 29 chiots (21 bâillent, compteur), canapé en famille, graphique simplifié famille / amis / inconnus, arrêt de bus, cerveau qui chauffe puis refroidit (« One theory »), téléphone et lettre envoyée au meilleur ami ; retour du chiot à la fin (boucle) ; un plan nouveau toutes les ~1,1 s",
+ "visuels": "v2, dessins maison, aucune image d'IA, aucun visage réaliste : un VISAGE HUMAIN (fille au chignon) en plein bâillement, yeux bien fermés et plissés, larmes, bras en V, à l'image 1 et à la fin (boucle) ; volontaires devant une vidéo de bâillements (2 sur 3 craquent) ; grand bâillement en clair vers 5,7 s ; bâillement au ralenti piloté par la voix pendant « Feel that? » (mâchoire lourde, yeux qui se ferment et pleurent, grande inspiration avec l'air aspiré, puis le bâillement lâché) ; enfant qui lit « yawn » sur son téléphone, trois gros mots YAWN ; la narratrice bâille (émoji 🥱 puis « OOPS! I YAWNED TOO ») ; famille sur le canapé et amis qui bâillent en chaîne ; trio « 1 IN 3 » ; visage qui se retient (yeux plissés, joues gonflées, lèvres qui tremblent) puis le bâillement éclate ; un plan nouveau toutes les ~1 s",
  "musique": "musique originale Runway (eleven-music-v2.5) : pop enjouée, 120 bpm, ukulélé, marimba, glockenspiel, pizzicato, claps, −10 dB sous la voix",
- "son": "vrais bâillements générés (Runway, effets sonores originaux) : chiot et humain ; pause de 0,45 s après « Let's see if you can. » pour laisser entendre un grand bâillement net vers 5,7 s ; souffle frais, envoi de message, tic-tac du chrono",
+ "son": "vrais bâillements originaux (Runway, effets sonores) bien audibles, la musique s'efface dessous (MUSIC_DUCK) : bâillement à 0 s (image 1), grand bâillement en clair vers 5,7 s, long bâillement lâché vers 14,4 s, la narratrice qui bâille vers 21,4 s, bâillement retenu qui éclate à la fin ; impacts sur les mots YAWN, tic-tac, ding",
  "runway_tasks": {
   "voice": {
    "hook_0": "daf17d59-3dca-4345-9501-e4559d849ed9",
@@ -97,7 +95,8 @@
    "puppy": "47e7450b-21ac-45a3-b087-c3a4576dfddd",
    "human": "d985d14e-757d-4f0f-9d75-0d9bbe35de40",
    "breeze": "345187ba-5d51-4765-bbfa-039ba7f95950",
-   "send": "65f9cef9-e81a-4714-a4ba-36e88bd9f848"
+   "send": "65f9cef9-e81a-4714-a4ba-36e88bd9f848",
+   "slowyawn": "d4cb25b3-ac38-490d-a90f-d68a13eaa736"
   },
   "images_non_utilisees": {
    "puppy": "240f266f-6e84-48a6-85ad-62bbb370ae32",
@@ -107,6 +106,22 @@
    "two_puppies": "8972c636-cc77-4c3f-aec5-2d1759072582",
    "beagle": "722122d1-8e12-4c2f-abd6-2ee5622e732f",
    "husky": "5a9b3b51-3163-4cdb-b34f-bc79349c3f41"
+  },
+  "voice_v2": {
+   "feel_0": "96f5a0e9-f8f5-4148-bd94-850ac2010948",
+   "feel_1": "dd0def38-9979-4c9e-b68d-90621f637026",
+   "feel_2": "f361ce20-7164-443a-a9e2-902a089493ef",
+   "feel_3": "8e744982-c5b6-4492-9b6e-5249599b975c",
+   "word_0": "f365d0dc-f26d-45ae-8cad-810f5e5c0e8a",
+   "word_1": "1b34fe15-454c-429c-a310-1e13780cee9d",
+   "word_2": "cd63515e-393a-47b5-b325-9fa5fd2b4512",
+   "twist_0": "02738ace-5697-4e8c-96b9-aba5fe03b629",
+   "twist_1": "c5831c8b-3f99-4e28-93f7-f8760238a958",
+   "twist_2": "70e7eb6c-635b-4f31-8768-002d8c0cacbe",
+   "twist_3": "e6050958-6350-4f54-9613-18af5ed9e6cb",
+   "inutilise_dogs_0": "20e793a3-60ce-4474-8e31-2dfa3bec5ea0",
+   "repris_v1": "hook_0, hook_1, hook_2, close_0"
   }
- }
+ },
+ "version": 2
 }

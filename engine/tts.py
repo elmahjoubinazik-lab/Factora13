@@ -119,10 +119,12 @@ elif PROVIDER == "files":
         for j, txt in enumerate(seg["text"]):
             f = f"{fd}/{seg['scene']}_{j}.mp3"
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
-            a, _ = squeeze(np.frombuffer(pcm, dtype=np.float32).copy(), [], float(V.get("max_pause", 0.3)))
+            # « max_pause » / « gap » par segment (ép. 071) : pauses internes plus longues et phrases plus espacées (suggestion lente)
+            a, _ = squeeze(np.frombuffer(pcm, dtype=np.float32).copy(), [], float(seg.get("max_pause", V.get("max_pause", 0.3))))
             sents.append({"text": TAGRE.sub("", txt).strip(), "start": t, "end": t + len(a) / SR})
             out.append(a); t += len(a) / SR
-            if j < len(seg["text"]) - 1: out.append(sil(0.15)); t += 0.15
+            gap = float(seg.get("gap", 0.15))
+            if j < len(seg["text"]) - 1: out.append(sil(gap)); t += gap
         extra = float(seg.get("pause", 0))
         out.append(sil(0.25 + extra)); t += 0.25 + extra
         timeline.append({"scene": seg["scene"], "start": s0, "end": t, "sents": sents})

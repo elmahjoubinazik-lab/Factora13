@@ -834,6 +834,10 @@ if _mm.get("music_file"):   # musique ORIGINALE générée (ex. Runway, ép. 035
     _tt = np.arange(len(_m)) / SR; _T = len(_m) / SR
     _m *= np.clip(_tt / 0.3, 0, 1) * np.clip((_T - _tt) / 1.2, 0, 1)
     mus = _m.astype(np.float32)
+for _t0, _d, _db in globals().get("MUSIC_DUCK", []):   # (début, durée, dB) : la musique s'efface sous un bruitage clé (ép. 071 : les bâillements)
+    _tt = np.arange(len(mus)) / SR
+    _w = np.clip((_tt - (_t0 - 0.15)) / 0.15, 0, 1) * np.clip(((_t0 + _d + 0.25) - _tt) / 0.25, 0, 1)
+    mus = (mus * (1 - _w * (1 - 10 ** (-abs(_db) / 20)))).astype(np.float32)
 if _SFX:   # longueurs alignées sur la voix (int(total*sr) peut donner 1 échantillon de moins que la musique externe)
     _s = sfx_track(len(vo) / SR, _SFX); _s = np.pad(_s, (0, max(0, len(vo) - len(_s))))[:len(vo)]
     mus = np.pad(mus, (0, max(0, len(vo) - len(mus))))[:len(vo)] + _s
