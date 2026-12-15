@@ -1031,7 +1031,7 @@ for i in range(4): _s("tick", A(13) + 0.10 + 0.22 * i, 0.8)
 _f("human", BIG_T0, 1.15); MUSIC_DUCK.append((BIG_T0, 1.35, 12))     # LE bâillement, en clair (pause de la voix)
 _s("whoosh", A(18) - 0.08, 0.3)
 _s("whoosh", A(30) - 0.08, 0.3)
-_f("slowyawn", R0 - 0.10, 1.25); MUSIC_DUCK.append((R0 - 0.10, 1.75, 12))   # le bâillement au ralenti, lâché
+_f("slowyawn", R0 - 0.10, 1.80); MUSIC_DUCK.append((R0 - 0.10, 1.75, 12))   # le bâillement au ralenti, lâché
 _s("whoosh", A(36) - 0.08, 0.4)
 for t0, *_ in WORDS: _s("hit", t0, 0.55)
 MUSIC_DUCK.append((NY0, 0.85, 10))                                    # la narratrice bâille
@@ -1041,4 +1041,4 @@ _s("shimmer", A(53), 0.6)
 _s("whoosh", A(56) - 0.08, 0.4)
 _s("whoosh", A(59) - 0.08, 0.4); _f("human", A(59) + 0.05, 0.25); _s("ding", A(64), 0.55)
 _s("whoosh", A(67) - 0.08, 0.4); _s("riser", A(70), 0.35, dur=1.8)
-_f("slowyawn", BURST, 1.15); MUSIC_DUCK.append((BURST, 1.7, 12))    # le bâillement retenu éclate
+_f("slowyawn", BURST, 1.75); MUSIC_DUCK.append((BURST, 1.7, 12))    # le bâillement retenu éclate

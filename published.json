@@ -1925,7 +1925,7 @@
   },
   {
    "episode": "071",
-   "topic": "Bet You Yawn Before This Ends (bâillement contagieux : défi « Try not to yawn » ; étude Duke, 222 personnes sur 328 ont bâillé ; 21 chiens sur 29 dans une étude de 2008, pas toujours reproduite ; on attrape surtout les bâillements de la famille et des amis ; hypothèse du refroidissement du cerveau) — Short vertical d'environ 36 s",
+   "topic": "Try Not to Yawn: 2 in 3 People Can't (v2 ; bâillement contagieux : défi « Try not to yawn » ; étude Duke, 222 personnes sur 328 ont bâillé ; lire le mot « yawn » peut suffire (Provine) ; on attrape surtout les bâillements de la famille et des amis) — Short vertical d'environ 38 s",
    "dir": "episodes/071-contagious-yawn",
    "date": "2026-12-15",
    "format": "short_seul",
@@ -1935,16 +1935,16 @@
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
-   "test": "defi-interactif-baillement",
-   "duree_s": 36.0,
+   "test": "defi-interactif-baillement-v2",
+   "duree_s": 38.2,
    "theme": "why",
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
-   "musique": "pop enjouée originale (Runway eleven-music-v2.5, 120 bpm), -10 dB sous la voix",
-   "titre": "Bet You Yawn Before This Ends 🥱 (« Je veux créer un short viral » ; accroche A validée : « Ok go pour le bâillement avec l'accroche A » ; « Le bâillement doit être aussi réaliste que possible » ; « Les images runway font moins de vues »)",
-   "versions": "YouTube 36,0 s avec écran de fin ; TikTok/Instagram 33,6 s sans écran de fin",
-   "visuels": "dessins maison, aucune image d'IA (7 images de départ Runway générées puis écartées, 42 crédits) : chiot qui bâille à l'image 1 et en boucle à la fin, chaîne de bâillements humains réalistes (gorge, luette, langue, yeux plissés, larme, étirement), étude des 29 chiots, famille sur le canapé, graphique simplifié, cerveau qui refroidit, message au meilleur ami",
+   "musique": "pop enjouée originale (Runway eleven-music-v2.5, 120 bpm), -10 dB sous la voix, effacée sous chaque bâillement",
+   "titre": "Try Not to Yawn: 2 in 3 People Can't 🥱 (v2, après la v1 « Bet You Yawn Before This Ends » : Nazik « I didn't yawn » ; techniques d'une vidéo défi analysée (suggestion des sensations, gros plans de bâillements, mot YAWN répété, retournement puis boucle) ; « Avec A » ; « Utilise un visage humain au lieu du chien et marque le son du bâillement et yeux fermés »)",
+   "versions": "YouTube 38,2 s avec écran de fin ; TikTok/Instagram 35,8 s sans écran de fin ; v1 (36,0 / 33,6 s) gardée dans build/v1, à ne pas publier en plus de la v2",
+   "visuels": "v2, dessins maison, aucune image d'IA, aucun visage réaliste : un VISAGE HUMAIN (fille au chignon) en plein bâillement, yeux bien fermés et plissés, larmes, bras en V, à l'image 1 et à la fin (boucle) ; volontaires devant une vidéo de bâillements (2 sur 3 craquent) ; grand bâillement en clair vers 5,7 s ; bâillement au ralenti piloté par la voix pendant « Feel that? » (mâchoire lourde, yeux qui se ferment et pleurent, grande inspiration avec l'air aspiré, puis le bâillement lâché) ; enfant qui lit « yawn » sur son téléphone, trois gros mots YAWN ; la narratrice bâille (émoji 🥱 puis « OOPS! I YAWNED TOO ») ; famille sur le canapé et amis qui bâillent en chaîne ; trio « 1 IN 3 » ; visage qui se retient (yeux plissés, joues gonflées, lèvres qui tremblent) puis le bâillement éclate ; un plan nouveau toutes les ~1 s",
    "ai_generated": false,
-   "son": "vrais bâillements originaux (Runway) : chiot et humain, grand bâillement net vers 5,7 s (pause de 0,45 s dans la voix) ; souffle frais, envoi de message, tic-tac"
+   "son": "vrais bâillements originaux (Runway, effets sonores) bien audibles, la musique s'efface dessous (MUSIC_DUCK) : bâillement à 0 s (image 1), grand bâillement en clair vers 5,7 s, long bâillement lâché vers 14,4 s, la narratrice qui bâille vers 21,4 s, bâillement retenu qui éclate à la fin ; impacts sur les mots YAWN, tic-tac, ding"
   }
  ]
 }
