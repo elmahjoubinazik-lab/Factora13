@@ -1056,5 +1056,5 @@ _s("whoosh", A(44) - 0.08, 0.4); _f("human", A(44) + 0.05, 0.35)
 _s("shimmer", A(50), 0.6)
 _s("whoosh", A(53) - 0.08, 0.4)
 _s("whoosh", A(56) - 0.08, 0.4); _f("human", A(56) + 0.05, 0.35); _s("ding", A(64), 0.55)
-_s("whoosh", A(65) - 0.08, 0.4); _s("riser", A(68), 0.35, dur=1.8)
+_s("whoosh", A(65) - 0.08, 0.4)   # (plus de « riser » : Nazik, « le bruit d'aspiration à la fin… pas utile »)
 _f("slowyawn", BURST, 1.75); MUSIC_DUCK.append((BURST, 1.7, 12))    # le bâillement retenu éclate
