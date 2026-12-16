@@ -1,0 +1,98 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -10,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08)",
+  "max_pause": 0.2
+ },
+ "theme": "why",
+ "ai_generated": false,
+ "test": "sujet-forte-demande-1M",
+ "title": "Toothpaste Ruins Orange Juice 🤢",
+ "short_title": "Toothpaste Ruins Orange Juice 🤢",
+ "title_options": [
+  "Toothpaste Ruins Orange Juice 🤢",
+  "Your Toothpaste Mutes Sweet Taste 👅",
+  "Never Drink OJ After Brushing 🪥"
+ ],
+ "seo_intro": "Why does orange juice taste bad after brushing your teeth? It's not the juice, it's your toothpaste.\nMany toothpastes foam thanks to sodium lauryl sulfate (SLS), which mutes your sweet taste and makes the citric acid in orange juice taste more bitter.",
+ "sources_text": "DeSimone JA, Heck GL, Bartoshuk LM, \"Surface active taste modifiers: a comparison of the physical and psychophysical properties of gymnemic acid and sodium lauryl sulfate\", Chemical Senses 5(4): 317–330 (1980) (in taste tests, sodium lauryl sulfate reduced sweetness and made citric acid taste more bitter; the effect fades with time). Live Science, \"Why Does OJ Taste Bad After You Brush Your Teeth?\" (explains the 1980 study; the orange juice effect is the leading explanation drawn from it). Colgate, \"Orange Juice and Toothpaste: Why They Don't Mix\" and \"What is sodium lauryl sulfate?\" (SLS is the foaming agent in many toothpastes and is also used in shampoos).",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations. The orange juice effect is the leading explanation from lab taste studies of SLS; not every toothpaste contains SLS.",
+ "lesson": "It's the foam, not the juice.",
+ "comment": "Have you ever tasted orange juice right after brushing? 🍊🪥👇",
+ "hashtags": [
+  "#toothpaste",
+  "#orangejuice",
+  "#tastebuds",
+  "#sciencefacts"
+ ],
+ "tags": [
+  "why does orange juice taste bad after brushing teeth",
+  "orange juice after brushing teeth",
+  "toothpaste and orange juice",
+  "why does food taste weird after brushing",
+  "orange juice toothpaste taste",
+  "sodium lauryl sulfate",
+  "sls toothpaste",
+  "toothpaste taste buds",
+  "why does everything taste bad after brushing",
+  "taste science",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "related": [
+  "ymTHFVe6oNg",
+  "sFpsWJsxgXA",
+  "69ZCE96ljgI"
+ ],
+ "visuels": "dessins maison, aucune image d'IA : l'enfant qui se brosse les dents puis boit son jus d'orange et grimace (image 1, retour à la fin), la langue et ses papilles mignonnes aux grands yeux (sucré en rose, amer en vert), la bulle de mousse « SLS » coquine qui coupe le son du sucré et réveille l'amer, le verre de jus et ses gouttes d'acide citrique, le flacon de shampoing qui mousse, l'enseignement en grand.",
+ "musique": "musique originale Runway (eleven-music-v2.5, 36 s) : pop cartoon pétillante (pizzicati, marimba, ukulélé, claquements de doigts), 120 bpm, −10 dB sous la voix",
+ "runway_tasks": {
+  "music": "476e5f74-5adf-4aa7-9e89-4befc5c27d9b",
+  "voice": {
+   "hook_0": "2ef797d5-efba-49b1-8f8c-7c304bd6456d",
+   "hook_1": "400fc1e0-c73a-4db9-a2bc-f93a734d519a",
+   "hook_2": "eacd2753-ffe9-4074-89fe-63626c71880f",
+   "foam_0": "5829fb82-fbfa-40ba-93e3-8594d09ce2dc",
+   "sweet_0": "0cff6e30-5f41-4f0d-9e73-1ef0ea8d929e",
+   "bitter_0": "4598dc1c-5cae-4348-8095-268be0c113b1",
+   "bitter_1": "1cba30f2-18a6-4d97-9c3d-8837f8ca0a0e",
+   "yuck_0": "3c4f45ff-000e-45dd-876d-473bb69aba98",
+   "bonus_0": "ec9494b9-f363-4a51-af44-62dc39714baf",
+   "lesson_0": "3eb2f9c9-cd42-433d-8824-322b9c9ca938",
+   "lesson_1": "89940adb-211f-4f79-a7ab-572a68d38d3d"
+  },
+  "sfx": {
+   "brushing": "7aa73a67-c52d-415b-b548-566590cc7534",
+   "slurp": "7c74be3a-8ca8-4033-9935-b33244c6d41d",
+   "yuck_a": "dacf7abb-4c8d-4f1a-9753-8d1ae806d6e2",
+   "yuck_b": "a6b00ee6-9626-4480-b9ed-f2483d374b54",
+   "foam": "5198ecda-055b-4872-acff-5e3168b564a2",
+   "mute": "939c3a69-8d02-4b17-a897-c4d6c2a313de"
+  }
+ },
+ "tiktok_text": "Orange juice after brushing tastes awful 🤢 It's not the juice, it's your toothpaste. Many toothpastes foam thanks to a detergent called SLS. In taste tests, SLS mutes your sweet taste and makes citric acid taste more bitter, and orange juice is full of citric acid 🍊\n\nFun fact: SLS also makes many shampoos foam 🫧\n\nIt's the foam, not the juice. Send this to someone who drinks juice after brushing! 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #toothpaste #orangejuice",
+ "instagram_text": "Orange juice after brushing tastes awful 🤢 It's not the juice, it's your toothpaste. Many toothpastes foam thanks to a detergent called SLS. In taste tests, SLS mutes your sweet taste and makes citric acid taste more bitter, and orange juice is full of citric acid 🍊\n\nFun fact: SLS also makes many shampoos foam 🫧\n\nIt's the foam, not the juice. Send this to someone who drinks juice after brushing! 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #toothpaste #orangejuice",
+ "facebook_text": "Orange juice after brushing tastes awful 🤢 It's not the juice, it's your toothpaste. Many toothpastes foam thanks to a detergent called SLS. In taste tests, SLS mutes your sweet taste and makes citric acid taste more bitter, and orange juice is full of citric acid 🍊\n\nFun fact: SLS also makes many shampoos foam 🫧\n\nIt's the foam, not the juice. Tag someone who drinks juice after brushing! 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#toothpaste #orangejuice #tastebuds",
+ "x_text": "Orange juice after brushing tastes awful 🤢 It's not the juice.\n\nThe foaming agent in many toothpastes (SLS) mutes your sweet taste and makes citric acid taste more bitter 🍊\n\nWho else has made this mistake? #science #toothpaste",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}

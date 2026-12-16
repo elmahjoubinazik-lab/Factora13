@@ -1202,6 +1202,12 @@
      "duree_s": 33,
      "retention": "≈ 136 % au départ (revisionnages), ≈ 100 % vers 0:10, ≈ 66 % vers 0:20, ≈ 47 % à la fin",
      "note": "meilleur Short YouTube de la chaîne ; modèle à reproduire : animal connu + fonction du corps (pipi/caca) + affirmation négative (« never ») + « Here's Why », 33 s"
+    },
+    "studio_28j_2026-12-15": {
+     "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+     "vues": 1779,
+     "ont_continue": 63.8,
+     "classement_28j": 1
     }
    },
    "stats_2026-12-01": {
@@ -1236,7 +1242,13 @@
      "source": "Studio (capture Nazik, 2026-11-26 16:20)"
     },
     "vues_2026-12-01_23h45": 1339,
-    "vues_2026-12-03_00h30": 1339
+    "vues_2026-12-03_00h30": 1339,
+    "studio_28j_2026-12-15": {
+     "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+     "vues": 1340,
+     "ont_continue": 50.6,
+     "classement_28j": 3
+    }
    }
   },
   {
@@ -1497,6 +1509,12 @@
      "commentaires": 0,
      "classement": "1 sur 10",
      "abonnes_chaine": 28
+    },
+    "studio_28j_2026-12-15": {
+     "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+     "vues": 1317,
+     "ont_continue": 62.9,
+     "classement_28j": 4
     }
    },
    "lecon": "Le Short chien (dessins maison, chiot mignon, sujet très demandé, enseignement pratique, ~30 s, musique mystère) fait 1 200 vues en 10 h alors que les 4 Shorts précédents (images d'IA réalistes ou sujets santé) faisaient 3–6 vues : pas de blocage de la chaîne ; la formule compte."
@@ -1508,7 +1526,7 @@
    "date": "2026-12-03",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "kZCA_FM4u_s",
    "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
    "theme": "animal_mysteries",
    "thumbnail_set": null,
@@ -1516,7 +1534,15 @@
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-25s",
    "visuels": "dessins maison (même chiot que l'ép. 059)",
-   "heure_conseillee": "YouTube 00:30 Suisse (18:30 New York)"
+   "heure_conseillee": "YouTube 00:30 Suisse (18:30 New York)",
+   "stats": {
+    "studio_28j_2026-12-15": {
+     "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+     "vues": 1385,
+     "ont_continue": 56.6,
+     "classement_28j": 2
+    }
+   }
   },
   {
    "episode": "061",
@@ -1557,14 +1583,22 @@
    "date": "2026-12-05",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "8uyT6yreN1U",
    "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "S2-duree-30s",
    "duree_s": 30.7,
-   "theme": "why"
+   "theme": "why",
+   "stats": {
+    "studio_28j_2026-12-15": {
+     "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+     "vues": 1288,
+     "ont_continue": 58.9,
+     "classement_28j": 5
+    }
+   }
   },
   {
    "episode": "064",
@@ -1947,6 +1981,52 @@
    "son": "vrais bâillements originaux bien en clair, la musique s'efface dessous : bâillement SEUL pendant les 0,7 premières secondes (image 1), bâillement grave après « Go! » (8,8 s), long bâillement lâché (18 s), l'enfant qui bâille après les mots YAWN (22,4 s), bâillement retenu qui éclate à la fin ; plus de « yawn » dit par la voix ni de bâillement de la narratrice ; tic-tac, ding, impacts",
    "retouches": "retouches demandées le 2026-12-15, sans refaire le montage : « IN ONE STUDY / 2 IN 3 PEOPLE YAWNED » (au lieu de « 2 OUT OF 3 / COULDN'T RESIST ») ; « YOU'RE LUCKY / 1 IN 3 » retiré ; une seule mention des proches ; fin = « DID YOU YAWN? / BE HONEST » + bouton SUBSCRIBE (FOLLOW FOR MORE sur la version TikTok) sur le même écran, écran de fin inchangé ; contour blanc sur « JUST READING / THE WORD » vers 17 s ; affiche « BET YOU CAN'T » au lieu de « 2 IN 3 PEOPLE CAN'T »",
    "retouches_v3": "2026-12-15, Nazik : « Supprime la voix de Jessica qui dit yawn, yawn, yawn… transforme cette vidéo en The Yawn Challenge… tu le mets en titre… tu lances le challenge et tu l'expliques… insiste plus sur le son du bâillement, mais enlève le bâillement de Jessica »"
+  },
+  {
+   "episode": "072",
+   "topic": "Toothpaste Ruins Orange Juice (le laurylsulfate de sodium (SLS), agent moussant de beaucoup de dentifrices, atténue le goût sucré et rend l'acide citrique plus amer ; le jus d'orange est riche en acide citrique ; le SLS fait aussi mousser beaucoup de shampoings ; DeSimone et al. 1980) — Short seul ~34 s, dessins maison",
+   "dir": "episodes/072-toothpaste-orange-juice",
+   "date": "2026-12-16",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "sujet-forte-demande-1M (plafond ~1 200 vues : sujet dont plusieurs Shorts dépassent 1 M de vues)",
+   "duree_s": 34.4,
+   "duree_tiktok_s": 32.0,
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "musique originale Runway (eleven-music-v2.5, 36 s) : pop cartoon pétillante (pizzicati, marimba, ukulélé, claquements de doigts), 120 bpm, −10 dB sous la voix",
+   "titre": "Toothpaste Ruins Orange Juice 🤢 (titre et accroche A choisis par Nazik)",
+   "stats": null
+  }
+ ],
+ "chaine_stats": [
+  {
+   "periode": "2026-11-18 → 2026-12-15 (28 j)",
+   "source": "résumé Studio 28 j (18 nov.–15 déc. 2026) envoyé par Nazik, 2026-12-16",
+   "vues": 21255,
+   "vues_evol_pct": 18.4,
+   "vues_engagees": 11821,
+   "vues_engagees_evol_pct": 32.2,
+   "duree_visionnage_h": 100.6,
+   "duree_visionnage_evol_pct": 46.1,
+   "abonnes": 22,
+   "impressions": 16184,
+   "impressions_evol_pct": 261,
+   "ctr_impressions_pct": 1.69,
+   "duree_moyenne_vue_s": 27,
+   "top5_shorts": [
+    "4tlibpU_sgs (050)",
+    "kZCA_FM4u_s (060)",
+    "IRl4HGDMvr0 (051)",
+    "sFpsWJsxgXA (059)",
+    "8uyT6yreN1U (063)"
+   ],
+   "note": "Même à 63,8 % « ont continué de regarder », les meilleurs Shorts plafonnent entre 1 300 et 1 800 vues : cohérent avec l'hypothèse d'un 1er groupe test d'environ 1 000 à 1 800 vues non dépassé. Suggestion de Nazik : plus de questions courtes et contre-intuitives sur les animaux et la biologie."
   }
  ]
 }

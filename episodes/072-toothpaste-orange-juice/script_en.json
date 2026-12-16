@@ -1,0 +1,9 @@
+[
+ {"scene": "hook", "text": ["Orange juice after brushing tastes awful.", "It's not the juice.", "Your toothpaste tricks your tongue. Here's how."]},
+ {"scene": "foam", "text": ["Many toothpastes foam thanks to a detergent called S-L-S."]},
+ {"scene": "sweet", "text": ["It mutes your sweet taste."]},
+ {"scene": "bitter", "text": ["And it makes citric acid taste more bitter.", "Orange juice is full of citric acid."]},
+ {"scene": "yuck", "text": ["Less sweet, more bitter. Bleh!"]},
+ {"scene": "bonus", "text": ["Fun fact: S-L-S also makes many shampoos foam."]},
+ {"scene": "lesson", "text": ["It's the foam, not the juice.", "Send this to someone who drinks juice after brushing!"]}
+]
