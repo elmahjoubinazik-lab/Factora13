@@ -1,0 +1,92 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -10,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08)",
+  "max_pause": 0.2
+ },
+ "theme": "why",
+ "ai_generated": false,
+ "test": "sujet-forte-demande-1M-cheveux",
+ "title": "Stress Makes Hair Fall 3 Months Later 😳",
+ "short_title": "Stress Makes Hair Fall 3 Months Later 😳",
+ "title_options": [
+  "Stress Makes Hair Fall 3 Months Later 😳",
+  "Your Hair Falls Out 3 Months Late 😱",
+  "Hair Loss Has a 3-Month Delay ⏳"
+ ],
+ "seo_intro": "Why is my hair falling out? Stress can make your hair fall out about three months later.\nEach hair grows for years, rests about three months, then falls out. A high fever, having a baby or big stress can send many hairs into that resting phase at once (telogen effluvium), so they shed together two to three months later, and the hair usually grows back.",
+ "sources_text": "Cleveland Clinic, \"Telogen Effluvium\" (shedding starts about two to three months after a trigger such as high fever, surgery, childbirth or severe stress; the hair grows back, and acute telogen effluvium resolves in about 95% of cases). International Society of Hair Restoration Surgery (ISHRS), \"Telogen Effluvium: A Guide to Temporary Hair Loss\" and \"Hair Loss and the Hair Growth Cycle\" (growth phase lasting years, resting phase of about three months). DermNet, \"Hair shedding\" (50 to 100 scalp hairs shed per day is normal; hairs rest about three months in the telogen phase).",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations. General information only, not medical advice. This video is about temporary shedding (telogen effluvium), not hereditary hair loss.",
+ "lesson": "Hair falling out? Think back three months.",
+ "comment": "Has this ever happened to you after a stressful time? 💇‍♀️👇",
+ "hashtags": [
+  "#hairloss",
+  "#hairfall",
+  "#stress",
+  "#hairgrowth"
+ ],
+ "tags": [
+  "why is my hair falling out",
+  "stress hair loss",
+  "hair falling out 3 months after stress",
+  "telogen effluvium",
+  "hair shedding",
+  "how many hairs do you lose a day",
+  "is losing 100 hairs a day normal",
+  "hair loss after fever",
+  "postpartum hair loss",
+  "does hair grow back after stress",
+  "hair growth cycle",
+  "hair fall",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "related": [],
+ "visuels": "dessins maison, aucune image d'IA : la jeune femme qui trouve ses cheveux dans sa brosse (image 1, retour à la fin), le calendrier « +3 MONTHS », la bonde de douche ; les cheveux mignons aux grands yeux dans le cuir chevelu (pousse, repos avec zzz, chute) ; le sablier « 3 MONTHS » ; le compteur 50–100 par jour ; la fièvre, le bébé et le stress ; tous les cheveux qui s'endorment ensemble puis tombent ensemble ; les nouveaux cheveux qui repoussent ; l'enseignement en grand.",
+ "musique": "musique originale Runway (eleven-music-v2.5, 38 s) : pop cartoon rebondissante (pizzicati, marimba, glockenspiel, ukulélé, motif d'horloge au wood-block), 118 bpm, −10 dB sous la voix",
+ "runway_tasks": {
+  "music": "1a67462a-78f9-4b89-baee-ba7a6ed768b0",
+  "voice": {
+   "hook_0": "465a7189-9607-4cc1-9615-e44b44b28f5a",
+   "hook_1": "3bd4fd35-2c62-4a06-ba7f-d4761eaafa37",
+   "cycle_0": "80c42877-9d9d-4db5-9b76-5622cb9f24bb",
+   "normal_0": "47813b7d-42fe-4f5b-9ab3-c8c465e8f946",
+   "shock_0": "80ab213c-bbda-4355-afbe-2f852ef45faf",
+   "fall_0": "9ab94a3c-66be-46dd-89ec-f65884adfd00",
+   "good_0": "e5ce1024-d968-4f84-a1fe-b5c7508c8115",
+   "lesson_0": "5b02d226-30e3-49e9-92ee-911a24dda14c",
+   "lesson_1": "ce3e6374-a47b-4093-af11-60261b9c006f"
+  },
+  "sfx": {
+   "hairfall": "5b333f7c-e678-4b6a-b742-970818db290f",
+   "calendar": "7af60cf3-0a27-4d5a-b01c-de50075ddfac",
+   "snore": "1b037446-7ec6-4e4a-86b0-ca59a5038bbc",
+   "sprout": "d82e740f-d995-4898-b656-afce50b8d93b"
+  }
+ },
+ "tiktok_text": "Stress today can make your hair fall out three months later 😳 Each hair grows for years, rests about three months, then falls out. Losing 50 to 100 hairs a day is normal. But a high fever, having a baby or big stress can send many hairs to rest at once… and three months later, they all fall out together. Good news: it usually grows back 🌱\n\nHair in the drain? Think back three months. Send this to a stressed friend! 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #hairloss #stress",
+ "instagram_text": "Stress today can make your hair fall out three months later 😳 Each hair grows for years, rests about three months, then falls out. Losing 50 to 100 hairs a day is normal. But a high fever, having a baby or big stress can send many hairs to rest at once… and three months later, they all fall out together. Good news: it usually grows back 🌱\n\nHair in the drain? Think back three months. Send this to a stressed friend! 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #hairloss #stress",
+ "facebook_text": "Stress today can make your hair fall out three months later 😳 Each hair grows for years, rests about three months, then falls out. Losing 50 to 100 hairs a day is normal. But a high fever, having a baby or big stress can send many hairs to rest at once… and three months later, they all fall out together. Good news: it usually grows back 🌱\n\nHair in the drain? Think back three months. Tag a stressed friend! 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#hairloss #hairfall #stress",
+ "x_text": "Stress today can make your hair fall out three months later 😳\n\nA fever, a new baby or big stress sends many hairs into their resting phase at once. About 3 months later, they shed together. It usually grows back 🌱\n\nDid you know this? #hairloss #science",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}

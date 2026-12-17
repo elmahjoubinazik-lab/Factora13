@@ -1,0 +1,9 @@
+[
+ {"scene": "hook", "text": ["Stress today can make your hair fall out three months later!", "Here's the hidden timer."]},
+ {"scene": "cycle", "text": ["Each hair grows for years, rests about three months, then falls out."]},
+ {"scene": "normal", "text": ["Losing fifty to a hundred a day is normal."]},
+ {"scene": "shock", "text": ["But a high fever, having a baby, or big stress can send many hairs to rest at once."]},
+ {"scene": "fall", "text": ["Three months later, they all fall out together!"]},
+ {"scene": "good", "text": ["Good news: it usually grows back."]},
+ {"scene": "lesson", "text": ["Hair in the drain? Think back three months.", "Send this to a stressed friend."]}
+]
