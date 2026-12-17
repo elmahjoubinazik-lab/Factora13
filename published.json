@@ -2023,6 +2023,27 @@
    "musique": "musique originale Runway (eleven-music-v2.5, 38 s), −10 dB sous la voix",
    "titre": "Stress Makes Hair Fall 3 Months Later 😳 (accroche A et titre 1 validés par Nazik)",
    "stats": null
+  },
+  {
+   "episode": "074",
+   "topic": "Crows Never Forget Your Face (expérience de l'Université de Washington à Seattle : masque d'homme des cavernes porté par les chercheurs qui ont capturé quelques corbeaux ; les corbeaux crient ensuite sur quiconque porte ce masque, ignorent un masque neutre ; des corbeaux jamais capturés s'y mettent aussi ; la rancune dure plus de dix ans ; Marzluff et al. 2010, Cornell et al. 2012, NPR 2020, Audubon) — Short seul ~32 s, dessins maison",
+   "dir": "episodes/074-crows-remember-faces",
+   "date": "2026-12-17",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "sujet-forte-demande-38M-corbeaux (sujet choisi par Nazik)",
+   "duree_s": 32.4,
+   "duree_tiktok_s": 30.0,
+   "theme": "animal_mysteries",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "musique originale Runway (eleven-music-v2.5, 36 s), −10 dB sous la voix",
+   "titre": "Crows Never Forget Your Face 😳 (accroche A et titre 1)",
+   "stats": null
   }
  ],
  "chaine_stats": [

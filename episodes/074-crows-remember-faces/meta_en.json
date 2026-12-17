@@ -1,0 +1,97 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -10,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.08)",
+  "max_pause": 0.2
+ },
+ "theme": "animal_mysteries",
+ "ai_generated": false,
+ "title": "Crows Never Forget Your Face 😳",
+ "short_title": "Crows Never Forget Your Face 😳",
+ "title_options": [
+  "Crows Never Forget Your Face 😳",
+  "Annoy a Crow and It Remembers You 😬",
+  "Crows Hold Grudges for Years 😠"
+ ],
+ "seo_intro": "Do crows remember faces? Yes: annoy a crow once and it can remember your face for years, and teach other crows to scold you.\nIn a University of Washington experiment in Seattle, crows scolded a caveman mask worn by the researchers who had caught a few of them, ignored a different mask, and the grudge spread to crows that were never caught and lasted more than ten years.",
+ "sources_text": "Marzluff J. M., Walls J., Cornell H. N., Withey J. C. & Craig D. P. (2010), \"Lasting recognition of threatening people by wild American crows\", Animal Behaviour 79 (crows scolded the \"dangerous\" caveman mask worn by the people who had trapped them, whoever wore it, and mostly ignored a neutral mask; the number of scolding crows grew over time). Cornell H. N., Marzluff J. M. & Pecoraro S. (2012), \"Social learning spreads knowledge about dangerous humans among American crows\", Proceedings of the Royal Society B (crows that were never caught learned to scold the mask from others). NPR (2020) and Audubon, interviews with Prof. John Marzluff, University of Washington (crows were still scolding the mask more than a decade after the 2006 trapping).",
+ "lesson": "Be nice to crows. They never forget a face.",
+ "comment": "Has a crow ever yelled at you? 🐦‍⬛👇",
+ "hashtags": [
+  "#crows",
+  "#animalfacts",
+  "#birds",
+  "#crowsofinstagram"
+ ],
+ "tags": [
+  "do crows remember faces",
+  "crows remember faces",
+  "crows never forget a face",
+  "crows hold grudges",
+  "crow grudge",
+  "crow caveman mask experiment",
+  "university of washington crow study",
+  "john marzluff crows",
+  "how smart are crows",
+  "crow intelligence",
+  "crows remember people",
+  "why do crows attack people",
+  "animal facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "related": [
+  "4tlibpU_sgs",
+  "14Nf9GaRO70",
+  "sFpsWJsxgXA"
+ ],
+ "tiktok_text": "Annoy a crow once, and it can remember your face for years 😳 And it tells its friends. Scientists in Seattle wore a caveman mask to catch a few crows. Afterward, crows yelled at anyone wearing that mask, even in a crowd. A different mask? Ignored. Crows that were never caught joined in, and the grudge lasted more than ten years 🐦‍⬛\n\nBe nice to crows. They never forget a face! Send this to someone who yells at crows 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #crows #animalfacts",
+ "instagram_text": "Annoy a crow once, and it can remember your face for years 😳 And it tells its friends. Scientists in Seattle wore a caveman mask to catch a few crows. Afterward, crows yelled at anyone wearing that mask, even in a crowd. A different mask? Ignored. Crows that were never caught joined in, and the grudge lasted more than ten years 🐦‍⬛\n\nBe nice to crows. They never forget a face! Send this to someone who yells at crows 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #crows #animalfacts",
+ "facebook_text": "Annoy a crow once, and it can remember your face for years 😳 And it tells its friends. Scientists in Seattle wore a caveman mask to catch a few crows. Afterward, crows yelled at anyone wearing that mask, even in a crowd. A different mask? Ignored. Crows that were never caught joined in, and the grudge lasted more than ten years 🐦‍⬛\n\nBe nice to crows. They never forget a face! Tag someone who yells at crows 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#crows #animalfacts #birds",
+ "x_text": "Annoy a crow once, and it can remember your face for years 😳\n\nIn a Seattle study, crows scolded the caveman mask worn by the people who caught them. Crows never caught joined in, for 10+ years.\n\nHas a crow ever yelled at you? #crows #science",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "test": "sujet-forte-demande-38M-corbeaux",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations of a real experiment (University of Washington, Seattle).",
+ "visuels": "dessins maison, aucune image d'IA : le corbeau mignon aux grands yeux qui crie « CAW! » sur le passant (image 1, retour à la fin) ; les chercheurs avec le masque d'homme des cavernes et un filet ; les corbeaux qui crient sur le masque au milieu de la foule ; l'autre masque ignoré ; les jeunes corbeaux qui apprennent ; le calendrier « 10+ YEARS » ; l'enseignement en grand.",
+ "runway_tasks": {
+  "voice": {
+   "hook_0": "966e0aa7-8943-41cc-bbc4-c65eb61ce7d5",
+   "hook_1": "3272c3a0-6739-4221-b33c-07f0b0f14ee4",
+   "mask_0": "2c151aec-e654-4b18-af2d-b5d70cc61697",
+   "scold_0": "ab4d89e2-5c2a-48be-b2e6-c8a59b59dc0e",
+   "control_0": "1f6ec2d4-2ebb-458f-bb88-4b0aa59e7a40",
+   "spread_0": "9fee252a-aa92-41f7-b1c9-c11c04f75bd0",
+   "years_0": "55328ed3-908f-46d4-94de-59ea99f161ec",
+   "lesson_0": "607ddb7d-eae7-45e0-a504-c1c01f7c3a34",
+   "lesson_1": "40e74fa4-adf8-4d95-a168-f40447c54768"
+  },
+  "music": "6bd730e6-3460-40cc-a10c-01b056791285",
+  "sfx": {
+   "caw": "93afaf56-1655-40eb-9f91-43ee622f6106",
+   "mob": "47d2ef2a-4190-4d7c-80a1-a9f903d39594",
+   "flap": "69227e6b-3432-43ba-88e3-84a4fe9b52f0",
+   "net": "f2ad8009-ed88-4421-9e79-338529caa78b",
+   "calendar": "b5aae029-2e9f-47ac-83f2-62036f821357"
+  }
+ }
+}
