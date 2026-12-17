@@ -2045,6 +2045,14 @@
      "vues": 626,
      "classement_vues": "1 sur 10",
      "note": "flèche verte (au-dessus de l'habituel) ; miniature affichée dans Studio = une image de la vidéo (sous-titre « or big stress »), pas l'affiche"
+    },
+    "youtube_1h49": {
+     "releve": "2026-12-18 00h39 (capture Studio envoyée par Nazik)",
+     "vues": 1148,
+     "vs_habitude": "+968 ; « 6,4 fois plus élevées par rapport à vos autres Shorts » (Studio)",
+     "abonnes": 0,
+     "courbe": "≈ 200 vues dans le 1er quart d'heure, long palier jusqu'à ≈ 60 min, puis 2e vague forte jusqu'à ≈ 1 100 vers 105 min, aplatie à la fin",
+     "miniature": "l'affiche apparaît désormais dans Studio"
     }
    }
   },
@@ -2075,6 +2083,18 @@
      "vs_habitude": "+499 de plus que d'habitude (Studio)",
      "abonnes": 1,
      "courbe": "≈ 250 vues dans le 1er quart d'heure, palier, puis 2e vague vers 23–30 min (≈ 470), puis montée lente"
+    },
+    "youtube_68min": {
+     "releve": "2026-12-18 00h39 (capture Studio envoyée par Nazik)",
+     "vues": 928,
+     "vs_habitude": "+888 de plus que d'habitude (Studio)",
+     "abonnes": 1,
+     "sources": {
+      "flux_shorts": 903,
+      "autres_fonctionnalites": 13,
+      "recherche_youtube": 12
+     },
+     "courbe": "montée en escalier régulière, aplatie à la fin"
     }
    }
   }
