@@ -2001,7 +2001,18 @@
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "musique originale Runway (eleven-music-v2.5, 36 s) : pop cartoon pétillante (pizzicati, marimba, ukulélé, claquements de doigts), 120 bpm, −10 dB sous la voix",
    "titre": "Toothpaste Ruins Orange Juice 🤢 (titre et accroche A choisis par Nazik)",
-   "stats": null
+   "stats": {
+    "youtube_23h11": {
+     "releve": "2026-12-17 23h15 (capture Studio envoyée par Nazik)",
+     "titre_youtube": "Never Drink OJ After Brushing (titre choisi par Nazik à la mise en ligne)",
+     "vues": 971,
+     "likes": 9,
+     "commentaires": 0,
+     "pct_moyen_regarde": 64.0,
+     "pct_moyen_regarde_note": "flèche vers le bas dans Studio (sous l'habituel de la chaîne)",
+     "classement_vues": "7 sur 10"
+    }
+   }
   },
   {
    "episode": "073",
@@ -2022,7 +2033,14 @@
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "musique originale Runway (eleven-music-v2.5, 38 s), −10 dB sous la voix",
    "titre": "Stress Makes Hair Fall 3 Months Later 😳 (accroche A et titre 1 validés par Nazik)",
-   "stats": null
+   "stats": {
+    "youtube_27min": {
+     "releve": "2026-12-17 23h15 (capture Studio envoyée par Nazik)",
+     "vues": 227,
+     "likes": 4,
+     "commentaires": 0
+    }
+   }
   },
   {
    "episode": "074",
@@ -2069,6 +2087,13 @@
     "8uyT6yreN1U (063)"
    ],
    "note": "Même à 63,8 % « ont continué de regarder », les meilleurs Shorts plafonnent entre 1 300 et 1 800 vues : cohérent avec l'hypothèse d'un 1er groupe test d'environ 1 000 à 1 800 vues non dépassé. Suggestion de Nazik : plus de questions courtes et contre-intuitives sur les animaux et la biologie."
+  },
+  {
+   "periode": "28 derniers jours au 2026-12-17",
+   "source": "capture Studio (tableau de bord mobile) envoyée par Nazik, 2026-12-17 23h15",
+   "abonnes_total": 42,
+   "vues": 22200,
+   "duree_visionnage_h": 105
   }
  ]
 }
