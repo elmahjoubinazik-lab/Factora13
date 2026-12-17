@@ -2039,6 +2039,12 @@
      "vues": 227,
      "likes": 4,
      "commentaires": 0
+    },
+    "youtube_1h19": {
+     "releve": "2026-12-18 00h08 (capture Studio envoyée par Nazik)",
+     "vues": 626,
+     "classement_vues": "1 sur 10",
+     "note": "flèche verte (au-dessus de l'habituel) ; miniature affichée dans Studio = une image de la vidéo (sous-titre « or big stress »), pas l'affiche"
     }
    }
   },
@@ -2061,7 +2067,16 @@
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "musique originale Runway (eleven-music-v2.5, 36 s), −10 dB sous la voix",
    "titre": "Crows Never Forget Your Face 😳 (accroche A et titre 1)",
-   "stats": null
+   "stats": {
+    "youtube_38min": {
+     "releve": "2026-12-18 00h08 (capture Studio envoyée par Nazik)",
+     "publie": "2026-12-17 vers 23h30 heure suisse (le même soir que le 073, environ 45 min après)",
+     "vues": 519,
+     "vs_habitude": "+499 de plus que d'habitude (Studio)",
+     "abonnes": 1,
+     "courbe": "≈ 250 vues dans le 1er quart d'heure, palier, puis 2e vague vers 23–30 min (≈ 470), puis montée lente"
+    }
+   }
   }
  ],
  "chaine_stats": [
