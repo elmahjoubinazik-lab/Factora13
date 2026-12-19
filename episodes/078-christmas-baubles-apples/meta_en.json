@@ -1,0 +1,86 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "theme": "why",
+ "ai_generated": false,
+ "hook_text": " ",
+ "music_file": "rw/music.wav",
+ "music_gain_db": -8,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.15)",
+  "max_pause": 0.24
+ },
+ "end_card_dur": 1.3,
+ "runway_tasks": {
+  "voice": [
+   "182ebee7-45c2-4e5f-b47f-2d78a67dd473 (one take for the whole narration)"
+  ]
+ },
+ "title": "Christmas Baubles Began as Apples 🍎",
+ "short_title": "Christmas Baubles Began as Apples 🍎",
+ "title_options": [
+  "Christmas Baubles Began as Apples 🍎",
+  "Christmas Ornaments Began as Apples 🍎",
+  "Christmas Trees Once Wore Real Apples 🍎"
+ ],
+ "seo_intro": "Why do we hang balls on Christmas trees? Where do Christmas ornaments come from?\nGlass Christmas ornaments (baubles) replaced the real apples of the medieval \"paradise tree\": glassblowers in Lauscha, Germany, made the first glass ornaments around 1848.\nBonus fact: one of the oldest written records of Christmas trees comes from Sélestat, in Alsace, where in 1521 the town paid forest guards to watch over its fir trees at Christmas.",
+ "sources_text": "Encyclopaedia Britannica, \"Christmas tree\" and its video on the paradise tree (medieval mystery plays about Adam and Eve, performed on December 24, used a fir tree hung with apples; the origin of the custom is likely, not certain). Wikipedia, \"Christmas tree\" (paradise tree decorated with apples and wafers; German homes later added nuts and sweets; Sélestat, 1521). Google Arts & Culture, Lauscha glass ornaments (the first glass decorations were shaped like fruits and nuts). German Way & More, \"German glass Christmas ornaments\" (Lauscha, around 1847–1848). Victoria and Albert Museum, \"The magic of the tree\" (the Illustrated London News showed the royal Christmas tree at Windsor in December 1848). Findmypast, Queen Victoria's Christmas tree (Godey's Lady's Book reprinted the picture for American readers in 1850). Sélestat-Haut-Koenigsbourg tourist office, \"Histoire de l'arbre de Noël\" (1521 account entry).",
+ "lesson": "Before glass balls, Christmas trees wore real apples.",
+ "comment": "Real apples or glass balls: which would you hang on your tree? 🍎🎄👇",
+ "hashtags": [
+  "#christmastree",
+  "#christmasornaments",
+  "#christmasfacts",
+  "#christmashistory"
+ ],
+ "tags": [
+  "christmas baubles began as apples",
+  "christmas ornaments history",
+  "christmas baubles history",
+  "where do christmas ornaments come from",
+  "why do we put balls on christmas trees",
+  "origin of christmas ornaments",
+  "christmas tree apples",
+  "paradise tree",
+  "christmas tree history",
+  "first glass christmas ornaments",
+  "lauscha glass ornaments",
+  "queen victoria christmas tree",
+  "christmas tree tradition",
+  "christmas facts",
+  "christmas history",
+  "christmas trivia",
+  "o tannenbaum",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "disclaimer": "Original illustrations (the newspaper is a drawing, not the original 1848 engraving). Synthetic voice. Music: a new arrangement of \"O Tannenbaum\" (traditional German folk melody, public domain), written and recorded for Factora.",
+ "related": [
+  "jbmP3WiIBVw",
+  "ymTHFVe6oNg"
+ ],
+ "test": "noel-boules-pommes (accroche A, titre « Christmas Baubles Began as Apples 🍎 » et musique O Tannenbaum validés par Nazik)",
+ "visuels": "dessins maison, aucune image d'IA : image 1 = une pomme mignonne aux grands yeux suspendue à une branche de sapin, qui se transforme en boule de verre rouge dans la 1re seconde (éclair, étincelles), « FROM APPLES / TO ORNAMENTS 🍎 » dès 0 s ; le sapin mignon dont les boules redeviennent des pommes ; rembobinage (horloge) ; la scène médiévale (rideaux, torches, banderole « ADAM & EVE », sapin qui se couvre de pommes, petit serpent), le jardin d'Éden ; la maison allemande à colombages et le sapin du paradis qui rentre à la maison ; la pièce chaude avec pommes, noix et biscuits ; « 1848 » sur le village de Lauscha ; le souffleur de verre (personnage inventé) et la pomme de verre ; le journal de Londres dessiné (sapin, bougies, couronne, aucun visage) ; maisons anglaise et américaine qui s'illuminent ; l'enseignement en grand ; retour à l'image 1 (boucle).",
+ "music_note": "arrangement NEUF de « O Tannenbaum » (air populaire allemand, domaine public), demandé par Nazik : partition MIDI écrite pour l'épisode (music.py, valse 3/4, 116 bpm, célesta, glockenspiel, harpe, cordes, pizzicati, grelots), jouée avec la banque libre FluidR3_GM (FluidSynth, licence MIT), aucun enregistrement existant ; −8 dB sous la voix. Réclamation Content ID abusive possible (contestable).",
+ "tiktok_text": "Your Christmas ornaments started as real apples 🍎 It likely begins with medieval plays about Adam and Eve, where a fir tree hung with apples stood for the Garden of Eden. German families brought these paradise trees home, with apples, nuts and sweets. Then, around 1848, glassblowers in Lauscha, Germany, started making them in glass. And when a London newspaper showed Queen Victoria's tree, Britain and America followed!\n\nSend this to someone decorating right now 🎄👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #christmastree #christmasornaments",
+ "instagram_text": "Your Christmas ornaments started as real apples 🍎 It likely begins with medieval plays about Adam and Eve, where a fir tree hung with apples stood for the Garden of Eden. German families brought these paradise trees home, with apples, nuts and sweets. Then, around 1848, glassblowers in Lauscha, Germany, started making them in glass. And when a London newspaper showed Queen Victoria's tree, Britain and America followed!\n\nSend this to someone decorating right now 🎄👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #christmastree #christmasornaments",
+ "facebook_text": "Your Christmas ornaments started as real apples 🍎 It likely begins with medieval plays about Adam and Eve, where a fir tree hung with apples stood for the Garden of Eden. German families brought these paradise trees home, with apples, nuts and sweets. Then, around 1848, glassblowers in Lauscha, Germany, started making them in glass. And when a London newspaper showed Queen Victoria's tree, Britain and America followed!\n\nTag someone decorating right now 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#christmastree #christmasornaments #christmasfacts",
+ "x_text": "Your Christmas ornaments started as real apples 🍎\n\nMedieval \"paradise trees\" were hung with apples. Around 1848, glassblowers in Lauscha, Germany, began making them in glass.\n\nApples or glass balls on your tree? #christmastree #christmasfacts",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}

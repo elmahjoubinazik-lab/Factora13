@@ -2195,6 +2195,24 @@
      "retention": "pas encore disponible"
     }
    }
+  },
+  {
+   "episode": "078",
+   "topic": "Christmas Baubles Began as Apples (sujet de Noël « sapin de Noël » ; sapin du paradis aux pommes des mystères médiévaux d'Adam et Ève, au conditionnel ; familles allemandes : pommes, noix et douceurs ; souffleurs de verre de Lauscha vers 1848 ; arbre de la reine Victoria dans l'Illustrated London News en 1848, puis la Grande-Bretagne et l'Amérique ; Britannica, V&A, Google Arts & Culture, German Way, Findmypast) — Short seul ~34 s, dessins maison",
+   "dir": "episodes/078-christmas-baubles-apples",
+   "date": "2026-12-19",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik, prévue le lundi 21 décembre à 18h30 New York = mardi 22 à 00h30 heure suisse)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "noel-boules-pommes (accroche A, titre « Christmas Baubles Began as Apples 🍎 » et musique O Tannenbaum validés par Nazik)",
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise pour toute la narration, découpée par scène aux silences",
+   "musique": "arrangement NEUF de « O Tannenbaum » (air populaire allemand, domaine public), valse 3/4 à 116 bpm, partition MIDI (music.py) jouée avec FluidR3_GM (FluidSynth), −8 dB sous la voix",
+   "titre": "Christmas Baubles Began as Apples 🍎"
   }
  ],
  "chaine_stats": [
