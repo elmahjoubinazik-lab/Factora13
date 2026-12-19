@@ -12,7 +12,7 @@
   "cap_chars": 18,
   "cap_hold_last": true,
   "music": "none",
-  "music_file": "rw/jingle.wav",
+  "music_file": "rw/jb_magic150.wav",
   "music_gain_db": -8,
   "finish": "photo",
   "voix": {
@@ -78,7 +78,7 @@
   "facebook_text": "Coca-Cola didn't invent Santa's red suit 🎅 Here's where he really comes from:\n1) Saint Nicholas, a 4th-century bishop in today's Turkey. Legend says he gave gifts in secret.\n2) The Dutch Sinterklaas became Santa Claus in New York.\n3) An 1823 poem gave him a sleigh and eight reindeer 🦌\n4) Artists drew him in red decades before Coke. Coca-Cola's 1931 ads made that jolly Santa famous. Even Coca-Cola says so!\n\nCoke made Santa famous, not red. Tag someone who still blames Coca-Cola 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations. Not affiliated with The Coca-Cola Company.\n\n#santaclaus #christmasfacts #christmas",
   "x_text": "Coca-Cola didn't invent Santa's red suit 🎅\n\nSaint Nicholas (a bishop in today's Turkey) → Dutch Sinterklaas → an 1823 poem with 8 reindeer → red Santas decades before Coke's 1931 ads.\n\nCoke made him famous, not red. #santaclaus #christmas",
   "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
-  "music_note": "Original arrangement of 'Jingle Bells' (James Lord Pierpont, 1857, public domain), synthesized note by note with jingle.py; no existing recording used.",
+  "music_note": "Original arrangement of 'Jingle Bells' (James Lord Pierpont, 1857, public domain), written as MIDI in jingle.py (variant 'magic': celesta, glockenspiel, harp, strings, pizzicato, sleigh bells; 150 bpm) and played with the FluidR3_GM soundfont (MIT license) via FluidSynth; no existing recording used.",
   "runway_tasks": {
     "voice": [
       "4cc86089-537f-4d56-bd97-510505f50bc3",
