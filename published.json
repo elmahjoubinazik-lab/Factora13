@@ -2117,6 +2117,26 @@
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
    "musique": "musique originale Runway (eleven-music-v2.5, 38 s), −10 dB sous la voix",
    "titre": "4 Foods Your Hair Roots Need 🥚 (accroche C et titre 3)"
+  },
+  {
+   "episode": "076",
+   "topic": "Coca-Cola Didn't Invent Santa's Red Suit (thème Noël proposé par Nazik : origines du Père Noël ; saint Nicolas, évêque de Myre dans l'actuelle Turquie, cadeaux en secret selon la légende ; Sinterklaas néerlandais → Santa Claus à New York ; poème de 1823 : traîneau et 8 rennes ; Père Noël dessiné en rouge des décennies avant 1931 ; les publicités Coca-Cola de 1931 l'ont rendu célèbre, Coca-Cola le dit elle-même ; History.com, Clements Library, Wikipedia « Santa suit », FAQ Coca-Cola, VERIFY) — Short seul ~34 s, dessins maison",
+   "dir": "episodes/076-santa-red-suit",
+   "date": "2026-12-19",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik, avant le 25 décembre)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "noel-origines-pere-noel (accroche A et titre 1)",
+   "duree_s": 34.2,
+   "duree_tiktok_s": 31.8,
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "musique": "arrangement original de « Jingle Bells » (Pierpont 1857, domaine public), synthétisé note par note (jingle.py), −8 dB sous la voix ; demande de Nazik",
+   "titre": "Coca-Cola Didn't Invent Santa's Red Suit 🎅 (accroche A et titre 1)"
   }
  ],
  "chaine_stats": [
