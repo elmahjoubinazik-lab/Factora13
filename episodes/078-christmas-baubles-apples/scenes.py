@@ -1323,29 +1323,27 @@ SCENES = {sc: _mk(sc) for sc in SCN}
 SHORT_SCENES = list(SCN)
 
 def cover(ctx):
-    """Affiche = l'image 1 : « FROM APPLES TO ORNAMENTS 🍎 » ; la pomme et la boule suspendues à la même branche."""
+    """Affiche = l'image 1 : « FROM APPLES TO ORNAMENTS 🍎 » ; la pomme et la boule suspendues à la même branche.
+    v2 (Nazik, 2026-12-19) : sans le bandeau du bas, personnages agrandis ; livrée en 9:16 seul (sans bandes floues)."""
     T = 2.0
-    tree_bg(ctx, T, (0.14, 0.60, 0.48), (0.01, 0.14, 0.15), 0.46, 0.55)
+    tree_bg(ctx, T, (0.14, 0.60, 0.48), (0.01, 0.14, 0.15), 0.46, 0.58)
     branch(ctx, -W * 0.08, H * 0.43, W * 1.08, H * 0.40, T, 1.15)
-    for (x_, sh_) in ((W * 0.25, 0.0), (W * 0.73, 1.0)):
-        glow(ctx, x_, H * 0.60, W * 0.26, mix(YEL, WHITE, 0.3), 0.40)
-        fruit(ctx, x_, H * 0.60, W * 0.165, T, sh_, sh_, "happy", (0.5 if sh_ == 0 else -0.5, 0), hang=H * 0.42, ph=sh_ * 2)
-    sparkles(ctx, W * 0.73, H * 0.60, W * 0.22, W * 0.21, T, 5, 0.95, 70)
-    ctx.new_path(); ctx.move_to(W * 0.40, H * 0.505); ctx.curve_to(W * 0.45, H * 0.465, W * 0.53, H * 0.465, W * 0.575, H * 0.50)
+    R_, Y_ = W * 0.198, H * 0.630
+    for (x_, sh_) in ((W * 0.255, 0.0), (W * 0.750, 1.0)):
+        glow(ctx, x_, Y_, R_ * 1.55, mix(YEL, WHITE, 0.3), 0.42)
+        fruit(ctx, x_, Y_, R_, T, sh_, sh_, "happy", (0.5 if sh_ == 0 else -0.5, 0), hang=H * 0.415, ph=sh_ * 2)
+    for (dx, dy, h_) in ((-0.20, -0.07, 82), (0.21, -0.05, 72), (-0.19, 0.10, 70), (0.20, 0.11, 80)):
+        draw_emoji(ctx, "sparkles", W * (0.750 + dx), Y_ + H * dy, h_ * U)
+    ctx.new_path(); ctx.move_to(W * 0.405, H * 0.535); ctx.curve_to(W * 0.44, H * 0.485, W * 0.53, H * 0.480, W * 0.575, H * 0.515)
     ctx.set_line_width(40 * U); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); ctx.set_line_width(24 * U); rgba(ctx, YEL, 1); ctx.stroke()
-    ax, ay = W * 0.60, H * 0.515
-    ctx.new_path(); ctx.move_to(ax, ay); ctx.line_to(ax - 80 * U, ay - 8 * U); ctx.line_to(ax - 22 * U, ay - 75 * U); ctx.close_path()
+    ax, ay = W * 0.600, H * 0.532
+    ctx.new_path(); ctx.move_to(ax, ay); ctx.line_to(ax - 80 * U, ay - 10 * U); ctx.line_to(ax - 18 * U, ay - 76 * U); ctx.close_path()
     ctx.set_line_width(16 * U); ctx.set_line_join(cairo.LINE_JOIN_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, YEL, 1); ctx.fill()
     scrim(ctx, 0.36, 0.55)
     poster_text(ctx, "FROM APPLES", W * 0.5, H * 0.205, 200 * U, WHITE, W * 0.88)
     size = 168 * U; font(ctx, size); tw = min(ctx.text_extents("TO ORNAMENTS").width, W * 0.74)
     poster_text(ctx, "TO ORNAMENTS", W * 0.5 - 72 * U, H * 0.290, size, YEL, W * 0.74)
     draw_emoji(ctx, "apple", W * 0.5 - 72 * U + tw / 2 + 100 * U, H * 0.290, 140 * U)
-    sz_ = 60 * U; lab = "THE SURPRISING ORIGIN"; font(ctx, sz_); tw_ = ctx.text_extents(lab).width; ew_ = 1.55 * sz_
-    w_ = tw_ + ew_ + 70 * U; h_ = 1.75 * sz_; x_, y_ = W * 0.5, H * 0.818
-    rrect(ctx, x_ - w_ / 2, y_ - h_ / 2, w_, h_, h_ / 2); rgba(ctx, (0, 0, 0), 0.35); ctx.set_line_width(10 * U); ctx.stroke_preserve(); rgba(ctx, WHITE, 0.97); ctx.fill()
-    text(ctx, lab, x_ - ew_ / 2, y_, sz_, DARK, 1.0)
-    draw_emoji(ctx, "xtree", x_ + tw_ / 2 - ew_ / 2 + 1.05 * sz_, y_, 1.05 * sz_)
 
 # ---------------------------------------------------------------- bruitages (originaux : moteur + build/rw/sfx/*.wav de l'ép. 077)
 SFX_EXTRA = []
