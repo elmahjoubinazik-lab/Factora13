@@ -2163,12 +2163,13 @@
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "noel-rennes-femelles (accroche « Wait… Rudolph might actually be a girl! » et titre validés par Nazik)",
-   "duree_s": 32.4,
+   "duree_s": 31.3,
    "duree_tiktok_s": 30.0,
    "theme": "why",
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise pour toute la narration (connecteurs logiques), découpée par scène aux silences",
    "musique": "composition ORIGINALE (pas Jingle Bells, jamais la chanson « Rudolph », protégée), même instrumentation « féerique » que l'ép. 076, 150 bpm ; partition MIDI (music.py) jouée avec FluidR3_GM (FluidSynth), −8 dB sous la voix",
-   "titre": "Rudolph Is Probably a Girl! 🦌"
+   "titre": "Rudolph Is Probably a Girl! 🦌",
+   "v2": "2026-12-19 : conseils d'une relecture relayés par Nazik — « RUDOLPH / IS A GIRL? » dès l'image 1, « FEMALES GROW / ANTLERS TOO! » au lieu de « GIRLS GROW ANTLERS », écran de fin ramené de 2,4 à 1,3 s (end_card_dur) ; livrée avant toute mise en ligne"
   }
  ],
  "chaine_stats": [

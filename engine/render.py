@@ -468,7 +468,8 @@ if MODE == "long" and plan[-1]["end"] - plan[-1]["start"] < 20:
 ENDCARD_T0 = None
 if MODE == "short" and _cm.get("end_card", True):   # écran de fin systématique (Nazik, 2026-11-30)
     ENDCARD_T0 = t0 + 0.15
-    pieces.append(np.zeros(int(2.4 * SR), np.float32)); plan[-1]["end"] += 2.4; t0 += 2.4
+    _ecd = float(_cm.get("end_card_dur", 2.4))   # meta « end_card_dur » : écran de fin plus court (ép. 077 : 1,3 s ; LIKE et SUBSCRIBE sont en place à 1,05 s)
+    pieces.append(np.zeros(int(_ecd * SR), np.float32)); plan[-1]["end"] += _ecd; t0 += _ecd
 TOTAL = t0 + 0.6
 vo = np.concatenate(pieces + [np.zeros(int(0.6 * SR), np.float32)])
 # meta « cap_hold_last » : le dernier sous-titre reste affiché jusqu'à la dernière image (fin sans image vide, ép. 044)

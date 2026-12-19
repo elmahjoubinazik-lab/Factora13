@@ -2028,13 +2028,14 @@ def titles(ctx, T):
     def show(a, b): return (1.0 if a <= 0 and T < b - 0.12 else pk(T, a)) * (1 - pk(T, b - 0.12, 0.12)) * e
     def ttl(s, y, size, col, a, b, emoji=None, halo=False): title(ctx, s, y, size, col, show(a, b), emoji, halo=halo)
     ttl("RUDOLPH", Y1, 240, WHITE, -1, A(7))                          # image 1 : 1 mot
-    ttl("IS A GIRL?", Y2, 225, BOW, A(3), A(7), "bow")
+    ttl("IS A GIRL?", Y2, 225, BOW, -1, A(7), "bow")                  # dès l'image 1 (conseil relayé par Nazik)
     ttl("THE ANTLERS", Y1, 215, WHITE, A(7), A(13))
     ttl("GIVE IT AWAY", Y2, 205, YEL, A(10), A(13), "eyes")
     ttl("RARE FACT", Y1, 235, YEL, A(13), A(19), "sparkles")
     ttl("REINDEER", Y1, 235, WHITE, A(19), A(22), "deer")
-    ttl("THE ONLY DEER", Y1, 205, WHITE, A(22), A(28))
-    ttl("GIRLS GROW ANTLERS", Y2, 165, BOW, A(25), A(28))
+    ttl("THE ONLY DEER", Y1, 205, WHITE, A(22), A(25))
+    ttl("FEMALES GROW", Y1, 215, BOW, A(25), A(28))
+    ttl("ANTLERS TOO!", Y2, 215, WHITE, A(27), A(28), "female")
     ttl("AFTER FALL", Y1, 225, WHITE, A(28), A(34), "leaf")
     ttl("MATING SEASON", Y2, 190, (1.0, 0.36, 0.50), A(32), A(34), "hearts")
     ttl("MALES", Y1, 240, WHITE, A(34), A(39))
