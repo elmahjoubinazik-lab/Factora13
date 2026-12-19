@@ -1,0 +1,102 @@
+{
+ "format": "short_seul",
+ "hook_text": " ",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -10,
+ "finish": "photo",
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.12)",
+  "max_pause": 0.18
+ },
+ "theme": "why",
+ "ai_generated": false,
+ "title": "4 Foods Your Hair Roots Need 🥚",
+ "short_title": "4 Foods Your Hair Roots Need 🥚",
+ "title_options": [
+  "4 Foods Your Hair Roots Need 🥚",
+  "Hair Loss Can Start on Your Plate 🍽️",
+  "Shampoo Can't Feed Dead Hair 🧴"
+ ],
+ "seo_intro": "What foods help stop hair loss? Your hair roots need protein, iron, vitamin C and zinc: eggs, lentils, lemon and pumpkin seeds.\nThe hair you see is dead; only the root under the skin is alive, fed by your blood. Low iron or low zinc can make hair shed, vitamin C helps you absorb plant iron, but if you're not deficient, hair supplements aren't proven to help, and too much vitamin A or selenium can cause hair loss.",
+ "sources_text": "American Academy of Dermatology (AAD), \"18 causes of hair loss\" (getting too little iron or zinc can cause hair loss). Guo E. L. & Katta R. (2017), \"Diet and hair loss: effects of nutrient deficiency and supplement use\", Dermatology Practical & Conceptual 7(1) (hair is mainly protein; iron and zinc deficiencies are linked with hair loss; no proof that supplements help people who are not deficient; excess vitamin A and selenium can cause hair loss). Almohanna H. M. et al. (2018), \"The Role of Vitamins and Minerals in Hair Loss: A Review\", Dermatology and Therapy 9 (same conclusions; selenium toxicity causes hair loss). NIH Office of Dietary Supplements, \"Iron — Fact Sheet for Health Professionals\" (vitamin C enhances the absorption of nonheme iron from plant foods). University of Leeds, Histology Guide, \"Hair\" (the hair shaft is made of dead keratinized cells; the living hair bulb is fed by blood vessels of the dermal papilla). UCLA Health, \"Biotin supplements: helpful or hype?\" (why biotin from the original video is not included: deficiency is rare).",
+ "lesson": "Feed the root, not the bottle.",
+ "comment": "Which one is missing from your plate? 🥚🍋👇 (Shedding a lot? A doctor can check your iron with a simple blood test.)",
+ "hashtags": [
+  "#hairloss",
+  "#hairgrowth",
+  "#healthyhair",
+  "#nutrition"
+ ],
+ "tags": [
+  "foods for hair growth",
+  "foods that stop hair loss",
+  "best foods for hair loss",
+  "what to eat for hair growth",
+  "iron deficiency hair loss",
+  "zinc hair loss",
+  "vitamin c iron absorption",
+  "eggs for hair",
+  "lentils iron",
+  "pumpkin seeds zinc",
+  "do hair vitamins work",
+  "hair supplements hair loss",
+  "too much vitamin a hair loss",
+  "selenium hair loss",
+  "is hair dead",
+  "hair root",
+  "shampoo vs diet hair",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "tiktok_text": "Losing hair? Your plate might be missing one of these 👀 The hair you see is dead: only the root is alive, fed by your blood. 1) Eggs, for protein (hair is mostly protein). 2) Lentils, for iron: low iron can make hair shed. 3) Lemon: its vitamin C helps you absorb plant iron. 4) Pumpkin seeds, for zinc 🌱\n\nBut if you're not low, pills aren't proven to help, and too much vitamin A or selenium can make hair fall!\n\nFeed the root, not the bottle. Send this to someone with ten shampoos 🧴👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations. Not medical advice.\n\n#sciencetok #didyouknow #learnontiktok #factora #hairloss #hairgrowth",
+ "instagram_text": "Losing hair? Your plate might be missing one of these 👀 The hair you see is dead: only the root is alive, fed by your blood. 1) Eggs, for protein (hair is mostly protein). 2) Lentils, for iron: low iron can make hair shed. 3) Lemon: its vitamin C helps you absorb plant iron. 4) Pumpkin seeds, for zinc 🌱\n\nBut if you're not low, pills aren't proven to help, and too much vitamin A or selenium can make hair fall!\n\nFeed the root, not the bottle. Send this to someone with ten shampoos 🧴👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations. Not medical advice.\n\n#science #didyouknow #learnoninstagram #hairloss #healthyhair",
+ "facebook_text": "Losing hair? Your plate might be missing one of these 👀 The hair you see is dead: only the root is alive, fed by your blood. 1) Eggs, for protein (hair is mostly protein). 2) Lentils, for iron: low iron can make hair shed. 3) Lemon: its vitamin C helps you absorb plant iron. 4) Pumpkin seeds, for zinc 🌱\n\nBut if you're not low, pills aren't proven to help, and too much vitamin A or selenium can make hair fall!\n\nFeed the root, not the bottle. Tag someone with ten shampoos 🧴👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations. Not medical advice.\n\n#hairloss #hairgrowth #nutrition",
+ "x_text": "The hair you see is dead. Only the root is alive 😳\n\nIt needs protein, iron, vitamin C and zinc: eggs, lentils, lemon, pumpkin seeds. Hair pills? Not proven if you're not low.\n\nFeed the root, not the bottle 🧴 #hairloss #nutrition",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>",
+ "disclaimer": "Original illustrations. Synthetic voice. Simplified illustrations. General information only, not medical advice. Shedding a lot? A doctor can check your iron with a simple blood test.",
+ "related": [
+  "ymTHFVe6oNg",
+  "z_1vHzuQwd4",
+  "8uyT6yreN1U"
+ ],
+ "test": "video-de-reference-Nazik-TikTok-12k-likes",
+ "visuels": "dessins maison, aucune image d'IA : la jeune femme avec sa brosse pleine de cheveux et une assiette vide « ? » (image 1, retour à la fin) ; l'assiette aux 4 cases « ? » ; le cuir chevelu en coupe (tige morte, racine vivante, vaisseau sanguin) ; l'œuf, le bol de lentilles, le citron et la courge mignons aux grands yeux, numérotés 1 à 4 ; la loupe sur la kératine ; la jauge de fer ; le fer et la vitamine C qui passent dans le sang ; les flacons de pilules ; le shampoing barré ; l'étagère de 10 shampoings ; l'enseignement en grand.",
+ "runway_tasks": {
+  "voice": {
+   "hook_0": "fca465ac-8427-4c3c-9128-0cfde276c1f2",
+   "root_0": "b3557175-c349-4d6f-92d6-a96b8eb22587",
+   "root_1": "9661b2fa-8d20-4cc7-a0de-527f93386088",
+   "protein_0": "38e781cb-3ce9-44bb-89f6-3b82230b3312",
+   "iron_0": "e9cf1cba-ccc0-4ed2-b317-5fb229ee71d7",
+   "vitc_0": "11fccddc-5b5b-4db5-8a60-3324bde7e78c",
+   "zinc_0": "d99a4542-ef24-4937-b741-b9f4e9bacf0d",
+   "twist_0": "dc0a894b-ac09-4f9d-b816-609fc290222f",
+   "twist_1": "389096b6-3774-440b-ab97-a6b93faa0d67",
+   "lesson_0": "abe4b38c-ffb4-49c7-b189-ec8e6e8b1ab0",
+   "lesson_1": "3017cd6c-404e-4828-8b2b-1b5b9fff7c89"
+  },
+  "music": "dbf990f0-77f8-428b-bb03-07a2cf39fd4e",
+  "sfx": {
+   "egg": "395466d9-5bdf-4beb-97fa-288e7acffde9",
+   "lentils": "97dfb3b1-a068-4cb7-a7cf-1d5eb26d9dfd",
+   "lemon": "3bf2f818-39b4-4015-9106-f2ca6b06fb0c",
+   "pills": "b807f077-f1e9-444a-be59-a175cb690466"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "Losing hair? Your plate might be missing one of these."
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "root",
+  "text": [
+   "The hair you see is dead.",
+   "Only the root is alive, fed by your blood."
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "protein",
+  "text": [
+   "Number one: eggs. Hair is mostly protein!"
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "iron",
+  "text": [
+   "Number two: lentils. Low iron can make hair shed."
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "vitc",
+  "text": [
+   "Number three: lemon. Its vitamin C helps you absorb plant iron."
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "zinc",
+  "text": [
+   "Number four: pumpkin seeds, for zinc."
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "twist",
+  "text": [
+   "But if you're not low, pills aren't proven to help.",
+   "And too much vitamin A or selenium can make hair fall!"
+  ],
+  "pause": -0.1
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "Feed the root, not the bottle!",
+   "Send this to someone with ten shampoos!"
+  ]
+ }
+]
