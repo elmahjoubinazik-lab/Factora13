@@ -1,0 +1,8 @@
+[
+  {"scene": "hook", "text": ["Wait… Rudolph might actually be a girl! And the antlers give it away."], "pause": 0.0},
+  {"scene": "fact", "text": ["It starts with a rare fact: reindeer are the only deer whose females grow antlers."], "pause": 0.0},
+  {"scene": "males", "text": ["Then, after the fall mating season, adult males drop their antlers, usually by mid-December."], "pause": 0.0},
+  {"scene": "females", "text": ["But the females keep theirs all winter, to guard their food under the snow."], "pause": 0.0},
+  {"scene": "eve", "text": ["So on Christmas Eve, a reindeer with antlers is most likely a girl… or a neutered male!"], "pause": 0.0},
+  {"scene": "lesson", "text": ["Remember: antlers at Christmas? Probably a girl! Send this to someone who thinks Rudolph's a boy!"]}
+]

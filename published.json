@@ -2149,6 +2149,26 @@
      "retention": "pas encore disponible (traitement jusqu'à 2 jours)"
     }
    }
+  },
+  {
+   "episode": "077",
+   "topic": "Rudolph Is Probably a Girl! (sujet de Noël : rennes femelles ; seule espèce de cerf dont les femelles portent des bois (Britannica) ; les mâles adultes perdent leurs bois après le rut d'automne, en général avant la mi-décembre ; les femelles les gardent tout l'hiver pour défendre leurs trous de nourriture dans la neige (BBC Wildlife) ; les mâles castrés les gardent aussi (PBS NOVA), d'où « or a neutered male ») — Short seul ~32 s, dessins maison",
+   "dir": "episodes/077-rudolph-girl",
+   "date": "2026-12-19",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik, avant le 22 décembre)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "noel-rennes-femelles (accroche « Wait… Rudolph might actually be a girl! » et titre validés par Nazik)",
+   "duree_s": 32.4,
+   "duree_tiktok_s": 30.0,
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise pour toute la narration (connecteurs logiques), découpée par scène aux silences",
+   "musique": "composition ORIGINALE (pas Jingle Bells, jamais la chanson « Rudolph », protégée), même instrumentation « féerique » que l'ép. 076, 150 bpm ; partition MIDI (music.py) jouée avec FluidR3_GM (FluidSynth), −8 dB sous la voix",
+   "titre": "Rudolph Is Probably a Girl! 🦌"
   }
  ],
  "chaine_stats": [

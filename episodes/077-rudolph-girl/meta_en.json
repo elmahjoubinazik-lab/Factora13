@@ -1,0 +1,89 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "theme": "why",
+ "ai_generated": false,
+ "hook_text": " ",
+ "music_file": "rw/music_orig.wav",
+ "music_gain_db": -8,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.13)",
+  "max_pause": 0.24
+ },
+ "title": "Rudolph Is Probably a Girl! 🦌",
+ "short_title": "Rudolph Is Probably a Girl! 🦌",
+ "title_options": [
+  "Rudolph Is Probably a Girl! 🦌",
+  "Santa's Reindeer Are Probably Girls 🦌",
+  "Rudolph's Antlers Reveal a Secret 🦌"
+ ],
+ "seo_intro": "Is Rudolph a girl? Why do Santa's reindeer still have antlers at Christmas?\nAdult male reindeer drop their antlers after the fall rut, usually by mid-December, while females keep theirs all winter: so a reindeer with antlers on Christmas Eve is most likely female (or a neutered male).",
+ "sources_text": "Encyclopaedia Britannica, \"Reindeer\" (the only deer species in which females also have antlers). PBS NOVA, \"The Secret Lives of Reindeer\" (intact males in many places lose their antlers before Christmas; females and steers, castrated males, keep theirs longer into winter). PBS NewsHour, \"7 things you didn't know about reindeer\" (males drop their antlers around November; females keep theirs through winter until their calves are born in May). BBC Wildlife / Discover Wildlife, \"Why do female reindeer grow antlers?\" (females keep their antlers all winter, which lets them defend the feeding craters they dig in the snow). PBS Nature, \"Reindeer Fact Sheet\". USGS, \"The other 364 days of the year: the real lives of wild reindeer\".",
+ "lesson": "Antlers at Christmas? Probably a girl.",
+ "comment": "Did you know Rudolph is probably a girl? 🦌👇",
+ "hashtags": [
+  "#rudolph",
+  "#reindeer",
+  "#christmasfacts",
+  "#animalfacts"
+ ],
+ "tags": [
+  "is rudolph a girl",
+  "rudolph is a girl",
+  "are santa's reindeer female",
+  "santa's reindeer are girls",
+  "do female reindeer have antlers",
+  "why do reindeer have antlers at christmas",
+  "when do reindeer shed their antlers",
+  "male reindeer lose antlers",
+  "reindeer antlers",
+  "female reindeer antlers",
+  "rudolph the red nosed reindeer girl",
+  "reindeer facts",
+  "christmas facts",
+  "christmas animal facts",
+  "animal facts",
+  "caribou antlers",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "disclaimer": "Original illustrations. Synthetic voice. Original music composed for Factora. Not affiliated with or endorsed by the owners of \"Rudolph the Red-Nosed Reindeer\".",
+ "related": [
+  "jbmP3WiIBVw",
+  "ymTHFVe6oNg"
+ ],
+ "test": "noel-rennes-femelles",
+ "visuels": "dessins maison, aucune image d'IA : Rudolph mignon aux grands yeux (nez rouge lumineux, nœud rose, cils) en grand dès l'image 1 ; le couple de rennes avec leurs bois ; la rangée des autres cervidés femelles sans bois (cerf de Virginie, wapiti, élan) ; l'automne et le cœur ; les bois du mâle qui tombent dans la neige ; le calendrier « mi-décembre » ; la femelle qui garde ses bois dans la tempête et creuse la neige pour atteindre le lichen ; le traîneau la nuit de Noël et les pastilles ♀ ; l'enseignement en grand. Aucune copie du Rudolph des films ou des livres.",
+ "music_note": "musique ORIGINALE composée pour l'épisode (music.py : partition MIDI, aucune mélodie existante), même habillage « féerique » et même tempo (150 bpm) que la version A choisie par Nazik pour l'ép. 076, jouée avec la banque libre FluidR3_GM (FluidSynth, licence MIT) ; jamais la chanson « Rudolph the Red-Nosed Reindeer » (protégée).",
+ "runway_tasks": {
+  "voice": [
+   "0bd396fb-40e2-4079-a33f-06391bd0654d (one take for the whole narration)"
+  ],
+  "sfx": {
+   "antlers": "87a322d0-a188-4e10-b66c-b996cf08ff6f",
+   "dig": "2f07b25c-ff0c-4d9f-ac59-2b22f37efc84",
+   "pop": "22172686-ee43-4eb5-9295-b0b52482a587"
+  }
+ },
+ "tiktok_text": "Rudolph is probably a girl 🦌 Here's why: reindeer are the only deer whose females grow antlers. Adult males drop theirs after the fall mating season, usually by mid-December. But females keep their antlers all winter to guard their food under the snow. So a reindeer with antlers on Christmas Eve is most likely a girl… or a neutered male!\n\nSend this to someone who thinks Rudolph's a boy 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #rudolph #reindeer",
+ "instagram_text": "Rudolph is probably a girl 🦌 Here's why: reindeer are the only deer whose females grow antlers. Adult males drop theirs after the fall mating season, usually by mid-December. But females keep their antlers all winter to guard their food under the snow. So a reindeer with antlers on Christmas Eve is most likely a girl… or a neutered male!\n\nSend this to someone who thinks Rudolph's a boy 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #rudolph #reindeer",
+ "facebook_text": "Rudolph is probably a girl 🦌 Here's why: reindeer are the only deer whose females grow antlers. Adult males drop theirs after the fall mating season, usually by mid-December. But females keep their antlers all winter to guard their food under the snow. So a reindeer with antlers on Christmas Eve is most likely a girl… or a neutered male!\n\nTag someone who thinks Rudolph's a boy 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#rudolph #reindeer #christmasfacts",
+ "x_text": "Rudolph is probably a girl 🦌\n\nMale reindeer drop their antlers by mid-December. Females keep theirs all winter.\n\nSo antlers on Christmas Eve? Most likely a girl (or a neutered male). #rudolph #reindeer",
+ "x_reply": "Full video on YouTube 👇 https://youtube.com/shorts/<id>"
+}
