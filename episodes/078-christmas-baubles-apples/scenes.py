@@ -1345,6 +1345,30 @@ def cover(ctx):
     poster_text(ctx, "TO ORNAMENTS", W * 0.5 - 72 * U, H * 0.290, size, YEL, W * 0.74)
     draw_emoji(ctx, "apple", W * 0.5 - 72 * U + tw / 2 + 100 * U, H * 0.290, 140 * U)
 
+def thumbnail(ctx):
+    """Miniature YouTube 16:9 (1280x720) dessinée nativement, sans bandes floues (Nazik, 2026-12-19) :
+    même message que l'affiche 9:16 : « FROM APPLES / TO ORNAMENTS 🍎 », pomme → boule sur la même branche."""
+    T = 2.0
+    tree_bg(ctx, T, (0.14, 0.60, 0.48), (0.01, 0.14, 0.15), 0.50, 0.62)
+    branch(ctx, -W * 0.06, H * 0.47, W * 1.06, H * 0.43, T, 1.05)
+    R_, Y_ = H * 0.235, H * 0.700
+    for (x_, sh_) in ((W * 0.235, 0.0), (W * 0.765, 1.0)):
+        glow(ctx, x_, Y_, R_ * 1.6, mix(YEL, WHITE, 0.3), 0.42)
+        fruit(ctx, x_, Y_, R_, T, sh_, sh_, "happy", (0.5 if sh_ == 0 else -0.5, 0), hang=H * 0.45, ph=sh_ * 2)
+    for (dx, dy, h_) in ((-0.165, -0.10, 70), (0.165, -0.08, 62), (-0.16, 0.17, 60), (0.165, 0.18, 70)):
+        draw_emoji(ctx, "sparkles", W * (0.765 + dx), Y_ + H * dy, h_ * U)
+    x0, x1, ya = W * 0.405, W * 0.575, H * 0.700
+    ctx.new_path(); ctx.move_to(x0, ya); ctx.curve_to(x0 + W * 0.04, ya - H * 0.09, x1 - W * 0.06, ya - H * 0.09, x1 - W * 0.012, ya - H * 0.015)
+    ctx.set_line_width(40 * U); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); ctx.set_line_width(24 * U); rgba(ctx, YEL, 1); ctx.stroke()
+    ax, ay = x1 + W * 0.012, ya + H * 0.010
+    ctx.new_path(); ctx.move_to(ax, ay); ctx.line_to(ax - 82 * U, ay - 14 * U); ctx.line_to(ax - 22 * U, ay - 80 * U); ctx.close_path()
+    ctx.set_line_width(16 * U); ctx.set_line_join(cairo.LINE_JOIN_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, YEL, 1); ctx.fill()
+    scrim(ctx, 0.46, 0.62)
+    poster_text(ctx, "FROM APPLES", W * 0.5, H * 0.135, 150 * U, WHITE, W * 0.80)
+    size = 132 * U; font(ctx, size); tw = min(ctx.text_extents("TO ORNAMENTS").width, W * 0.66)
+    poster_text(ctx, "TO ORNAMENTS", W * 0.5 - 52 * U, H * 0.315, size, YEL, W * 0.66)
+    draw_emoji(ctx, "apple", W * 0.5 - 52 * U + tw / 2 + 92 * U, H * 0.315, 112 * U)
+
 # ---------------------------------------------------------------- bruitages (originaux : moteur + build/rw/sfx/*.wav de l'ép. 077)
 SFX_EXTRA = []
 MUSIC_DUCK = []
