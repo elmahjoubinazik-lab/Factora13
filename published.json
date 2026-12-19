@@ -2131,10 +2131,10 @@
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
    "test": "noel-origines-pere-noel (accroche A et titre 1)",
-   "duree_s": 34.2,
-   "duree_tiktok_s": 31.8,
+   "duree_s": 34.5,
+   "duree_tiktok_s": 32.1,
    "theme": "why",
-   "voix": "Jessica (ElevenLabs) via Runway eleven_v4",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise pour toute la narration (connecteurs logiques, demande de Nazik), découpée par scène",
    "musique": "arrangement original de « Jingle Bells » (Pierpont 1857, domaine public), version A « féerique » choisie par Nazik (célesta, glockenspiel, harpe, cordes, pizzicati, grelots), 150 bpm à sa demande ; partition MIDI (jingle.py) jouée avec la banque libre FluidR3_GM (FluidSynth), −8 dB sous la voix",
    "titre": "Coca-Cola Didn't Invent Santa's Red Suit 🎅 (accroche A et titre 1)"
   }

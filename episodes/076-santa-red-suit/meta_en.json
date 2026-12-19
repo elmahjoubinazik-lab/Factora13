@@ -18,8 +18,8 @@
   "voix": {
     "provider": "files",
     "files_dir": "rw/voice",
-    "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, atempo 1.12)",
-    "max_pause": 0.18
+    "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.13)",
+    "max_pause": 0.24
   },
   "theme": "why",
   "ai_generated": false,
@@ -81,17 +81,7 @@
   "music_note": "Original arrangement of 'Jingle Bells' (James Lord Pierpont, 1857, public domain), written as MIDI in jingle.py (variant 'magic': celesta, glockenspiel, harp, strings, pizzicato, sleigh bells; 150 bpm) and played with the FluidR3_GM soundfont (MIT license) via FluidSynth; no existing recording used.",
   "runway_tasks": {
     "voice": [
-      "4cc86089-537f-4d56-bd97-510505f50bc3",
-      "5e7707e1-2181-4d4f-aa91-241a54812138",
-      "1ef4535a-a217-4200-86fb-d5e1429d6ae1",
-      "894e593a-27d6-4ed9-8936-4c296cefa021",
-      "3452d308-e05d-49af-b71f-d80f98caa7f1",
-      "cd0ddfe2-fbdb-433d-9a85-650f959a3e69",
-      "39521b83-706d-4eec-b8eb-4a8cd7e63d7d",
-      "a6174ea5-8afa-4ba2-b06d-28cdc317f4d5",
-      "401451f0-03cf-448b-8593-07104c9bfe45",
-      "bf7e302e-87a1-4a7d-a68c-dd3511dc1e4e",
-      "a26482f1-09b1-44d3-afaf-0dd07dff7b9b"
+      "78489af6-3820-44db-b1ef-ed3bfbf6ffbc (one take, whole narration with logical connectors)"
     ],
     "sfx": {
       "stamp": "c8f0b48e-f973-4310-81c3-0d1685cb3b60",
@@ -104,6 +94,19 @@
     "music_not_used": [
       "46d4702e-bba2-4a08-8677-86e7dd2a736d (festive, replaced at Nazik's request)",
       "5be45df5-d24e-4337-a12a-b5433480d8d5 (Jingle Bells attempt: melody not recognizable)"
+    ],
+    "voice_v1_not_used": [
+      "4cc86089-537f-4d56-bd97-510505f50bc3",
+      "5e7707e1-2181-4d4f-aa91-241a54812138",
+      "1ef4535a-a217-4200-86fb-d5e1429d6ae1",
+      "894e593a-27d6-4ed9-8936-4c296cefa021",
+      "3452d308-e05d-49af-b71f-d80f98caa7f1",
+      "cd0ddfe2-fbdb-433d-9a85-650f959a3e69",
+      "39521b83-706d-4eec-b8eb-4a8cd7e63d7d",
+      "a6174ea5-8afa-4ba2-b06d-28cdc317f4d5",
+      "401451f0-03cf-448b-8593-07104c9bfe45",
+      "bf7e302e-87a1-4a7d-a68c-dd3511dc1e4e",
+      "a26482f1-09b1-44d3-afaf-0dd07dff7b9b"
     ]
   }
 }

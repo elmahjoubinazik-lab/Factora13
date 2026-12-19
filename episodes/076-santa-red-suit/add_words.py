@@ -5,7 +5,7 @@ import json, os, re
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build")
 tl = json.load(open(f"{B}/timeline.json")); ws = json.load(open(f"{B}/words.json")); i = 0
 # corrections manuelles du calage (mots collés par la transcription automatique)
-FIX = {12: (5.25, 5.58), 13: (5.58, 5.88), 44: (17.40, 17.46), 45: (17.46, 17.74), 52: (19.62, 20.00), 53: (20.34, 21.02), 54: (21.02, 21.35), 55: (21.35, 21.70), 65: (25.78, 25.95), 66: (25.95, 26.20)}
+FIX = {58: (21.02, 21.70), 59: (21.70, 21.98), 60: (21.98, 22.32), 76: (28.30, 28.55), 77: (28.55, 28.92), 78: (29.15, 29.31)}
 for k_, (a_, b_) in FIX.items(): ws[k_][1], ws[k_][2] = a_, b_
 json.dump(ws, open(f"{B}/words.json", "w"))
 norm = lambda s: re.sub(r"[^a-z']", "", s.lower().replace("’", "'"))

@@ -1546,11 +1546,11 @@ def sh_map(ctx, T, lt, k):             # « …a bishop in today's Turkey. »
     ctx.close_path(); ctx.set_line_width(12 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve()
     g = cairo.LinearGradient(0, my, 0, my + mh); g.add_color_stop_rgb(0, 0.62, 0.90, 0.45); g.add_color_stop_rgb(1, 0.95, 0.80, 0.42); ctx.set_source(g); ctx.fill()
     px, py = _lonlat(29.98, 36.26, mx, my, mw, mh)
-    kd = pk(T, A(19) - 0.25, 0.25); bounce = 40 * U * abs(math.sin(math.pi * clamp((T - A(19)) / 0.35))) if T > A(19) else 0
+    kd = pk(T, A(21) - 0.25, 0.25); bounce = 40 * U * abs(math.sin(math.pi * clamp((T - A(21)) / 0.35))) if T > A(21) else 0
     if kd > 0:
         circle(ctx, px, py, 26 * U * (1 + 0.3 * math.sin(T * 6)), RED, 0.35)
         draw_emoji(ctx, "pin", px, py - 70 * U - (1 - kd) * 300 * U - bounce, 150 * U, kd)
-        pill(ctx, "MYRA", px + 150 * U, py + 80 * U, WHITE, 50, pk(T, A(19) + 0.1))
+        pill(ctx, "MYRA", px + 150 * U, py + 80 * U, WHITE, 50, pk(T, A(21) + 0.1))
     _TAG[0] = "Simplified map"
 
 def coin(ctx, x, y, r, T, ph=0.0):
@@ -1583,7 +1583,7 @@ def sh_night(ctx, T, lt, k):           # « Legend says he gave gifts in secret.
     ctx.new_path(); rrect(ctx, WINX - W * 0.13, WINY - H * 0.07, W * 0.26, H * 0.14, 14 * U); ctx.set_line_width(22 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, (1.0, 0.86, 0.48), 1); ctx.fill()
     ctx.new_path(); ctx.move_to(WINX, WINY - H * 0.07); ctx.line_to(WINX, WINY + H * 0.07); ctx.move_to(WINX - W * 0.13, WINY); ctx.line_to(WINX + W * 0.13, WINY); ctx.set_line_width(14 * U); rgba(ctx, WOOD_D, 1); ctx.stroke()
     ctx.rectangle(0, H * 0.84, W, H * 0.16); rgba(ctx, (0.92, 0.96, 1.0), 1); ctx.fill()
-    tk = clamp((T - (A(23) - 0.05)) / 0.55)            # le sac vole jusqu'à la fenêtre
+    tk = clamp((T - (A(24) - 0.05)) / 0.55)            # le sac vole jusqu'à la fenêtre
     bx0, by0 = W * 0.30, H * 0.56
     if tk < 1:
         bxx, byy = lerp(bx0, WINX, tk), lerp(by0, WINY, tk) - H * 0.10 * math.sin(math.pi * tk)
@@ -1591,7 +1591,7 @@ def sh_night(ctx, T, lt, k):           # « Legend says he gave gifts in secret.
     else:
         gold_bag(ctx, WINX, WINY + H * 0.02, W * 0.06, T, 0.0)
         for i in range(7):
-            an = -math.pi / 2 + (i - 3) * 0.42; rr = W * 0.16 * clamp((T - A(23) - 0.5) / 0.4)
+            an = -math.pi / 2 + (i - 3) * 0.42; rr = W * 0.16 * clamp((T - A(24) - 0.5) / 0.4)
             coin(ctx, WINX + math.cos(an) * rr, WINY + math.sin(an) * rr * 0.8, W * 0.022, T, i)
     bishop(ctx, W * 0.20, H * 0.60, W * 0.085, T, mood="happy", arms="point", look=(0.8, -0.3), tilt=0.12, staff=False)
     draw_emoji(ctx, "shush", W * 0.12, H * 0.44, 150 * U * popk(T, A(26)))
@@ -1626,19 +1626,19 @@ def dutch_bg(ctx, T):
 def sinterklaas(ctx, x, y, s, T, **kw):
     bishop(ctx, x, y, s, T, cape=SRED, cape_d=SRED_D, mitre=SRED, mitre_d=SRED_D, robe=WHITE, robe_d=FUR_D, **kw)
 
-def sh_dutch(ctx, T, lt, k):           # « The Dutch Sinterklaas… »
+def sh_dutch(ctx, T, lt, k):           # « …his Dutch name, Sinterklaas… »
     dutch_bg(ctx, T)
     sinterklaas(ctx, DX, DY, DS, T, arms="wave", mood="joy")
 
-def sh_morph(ctx, T, lt, k):           # « …became Santa Claus… » : la figure tourne et devient le Père Noël
-    dutch_bg(ctx, T)
-    t0 = A(30) + 0.10; kk = clamp((T - t0) / 0.50)
-    if kk < 0.5: sinterklaas(ctx, DX, DY, DS, T, arms="wave", mood="joy", sx=max(0.02, 1 - 2 * kk))
-    else: santa(ctx, DX, DY + 0.05 * DS, DS * 1.04, T, "red", "joy", "wave", sx=max(0.02, 2 * kk - 1))
+def sh_morph(ctx, T, lt, k):           # « …became Santa Claus. » : à New York, la figure tourne et devient le Père Noël
+    ny_bg(ctx, T)
+    t0 = A(35) + 0.10; kk = clamp((T - t0) / 0.50)
+    if kk < 0.5: sinterklaas(ctx, NX, NYY, NS, T, arms="wave", mood="joy", sx=max(0.02, 1 - 2 * kk))
+    else: santa(ctx, NX, NYY + 0.05 * NS, NS * 1.04, T, "red", "joy", "wave", sx=max(0.02, 2 * kk - 1))
     if 0.25 < kk < 1:
         pp = (kk - 0.25) / 0.75
-        puffs(ctx, [(DX + math.cos(i * 1.05) * DS * (0.9 + 1.6 * pp), DY + 1.0 * DS + math.sin(i * 1.05) * DS * (0.9 + 1.2 * pp), DS * 0.45 * (1 - pp)) for i in range(6)], 6 * U, a=1 - pp)
-    if kk >= 1: sparkles(ctx, DX, DY + 0.9 * DS, W * 0.32, H * 0.16, T, 5, 0.9)
+        puffs(ctx, [(NX + math.cos(i * 1.05) * NS * (0.9 + 1.6 * pp), NYY + 1.0 * NS + math.sin(i * 1.05) * NS * (0.9 + 1.2 * pp), NS * 0.45 * (1 - pp)) for i in range(6)], 6 * U, a=1 - pp)
+    if kk >= 1: sparkles(ctx, NX, NYY + 0.9 * NS, W * 0.32, H * 0.16, T, 5, 0.9)
 
 def skyline(ctx, T, y0):
     rng = _rnd.Random(7)
@@ -1653,12 +1653,16 @@ def skyline(ctx, T, y0):
                     ctx.rectangle(x + W * 0.012 + i * W * 0.04, y0 - bh + H * 0.012 + j * H * 0.03, W * 0.022, H * 0.016); rgba(ctx, (1.0, 0.86, 0.40), on); ctx.fill()
         x += bw + W * 0.008
 
-def sh_ny(ctx, T, lt, k):              # « …in New York. »
+NX, NYY, NS = W * 0.46, H * 0.47, W * 0.125
+def ny_bg(ctx, T):
     night_bg(ctx, T, (0.50, 0.30, 0.70), (0.06, 0.06, 0.22), (0.80, 0.13))
     skyline(ctx, T, H * 0.62)
     ctx.rectangle(0, H * 0.78, W, H * 0.22); rgba(ctx, (0.92, 0.96, 1.0), 1); ctx.fill()
     snow(ctx, T, 0.8)
-    santa(ctx, W * 0.46, H * 0.47, W * 0.125, T, "red", "joy", "wave")
+
+def sh_ny(ctx, T, lt, k):              # « Later, in New York… » : Sinterklaas arrive à New York
+    ny_bg(ctx, T)
+    sinterklaas(ctx, NX, NYY, NS, T, arms="wave", mood="joy")
 
 def newspaper(ctx, x, y, w, h, T, rot=-0.05):
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot)
@@ -1681,9 +1685,9 @@ def sh_poem(ctx, T, lt, k):            # « An 1823 poem… »
     scaled(ctx, W * 0.46, H * 0.48, sc_)
     newspaper(ctx, W * 0.46, H * 0.50, W * 0.80, H * 0.33, T, -0.05 + 0.02 * math.sin(T * 2))
     ctx.restore()
-    yr = int(round(lerp(1700, 1823, ease(clamp((T - A(37)) / 0.45))))) if T > A(37) else 1700
-    if T > A(37) - 0.1: poster_text(ctx, str(yr), W * 0.46, H * 0.600, 250 * U, YEL, W * 0.8)
-    draw_emoji(ctx, "scroll", W * 0.83, H * 0.33, 170 * U * popk(T, A(39)))
+    yr = int(round(lerp(1700, 1823, ease(clamp((T - A(40)) / 0.45))))) if T > A(40) else 1700
+    if T > A(40) - 0.1: poster_text(ctx, str(yr), W * 0.46, H * 0.600, 250 * U, YEL, W * 0.8)
+    draw_emoji(ctx, "scroll", W * 0.83, H * 0.33, 170 * U * popk(T, A(42)))
     _TAG[0] = "Illustration"
 
 def reindeer(ctx, x, y, s, T, ph=0.0, a=1.0):
@@ -1739,13 +1743,13 @@ def sh_sleigh(ctx, T, lt, k):          # « …gave him eight reindeer. »
     for i in range(8):     # 4 paires
         col, row = i // 2, i % 2
         rx_ = W * 0.38 + col * W * 0.150; ry_ = H * 0.53 - col * H * 0.035 + row * H * 0.075
-        ap = popk(T, A(42) - 0.15 + 0.09 * i, 0.22)
+        ap = popk(T, A(45) - 0.15 + 0.09 * i, 0.22)
         ctx.new_path(); ctx.move_to(sx_ + 2.0 * ss_, sy_ + 1.0 * ss_); ctx.line_to(rx_, ry_); ctx.set_line_width(5 * U); rgba(ctx, GOLD, 0.8 * clamp(ap)); ctx.stroke()
         if ap > 0:
             scaled(ctx, rx_, ry_, ap); reindeer(ctx, rx_, ry_, rs, T, i * 0.7); ctx.restore()
     sleigh(ctx, sx_, sy_, ss_, T)
     ctx.restore()
-    n = sum(1 for i in range(8) if T >= A(42) - 0.15 + 0.09 * i)
+    n = sum(1 for i in range(8) if T >= A(45) - 0.15 + 0.09 * i)
     if n: poster_text(ctx, f"×{n}", W * 0.46, H * 0.36, 230 * U, YEL, W * 0.6)
 
 def easel(ctx, x, y, w, h, T, coat):
@@ -1760,7 +1764,7 @@ def easel(ctx, x, y, w, h, T, coat):
 
 def sh_easel(ctx, T, lt, k):           # « And artists drew him in red… »
     pbg(ctx, T, "mint", 0.46, 0.45, rays=True)
-    seq = [(A(44), "tan"), (A(46) + 0.05, "blue"), (A(47) + 0.10, "green"), (A(49), "red")]
+    seq = [(A(47), "tan"), (A(50) + 0.05, "blue"), (A(51) + 0.10, "green"), (A(53), "red")]
     coat = [c for t_, c in seq if T >= t_][-1] if T >= seq[0][0] else "tan"
     ex, ey, ew, eh = W * 0.46, H * 0.47, W * 0.62, H * 0.33
     z = lerp(1.0, 1.10, ease(k))
@@ -1776,7 +1780,7 @@ def sh_easel(ctx, T, lt, k):           # « And artists drew him in red… »
     ctx.set_line_width(10 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, COATS[coat][0], 1); ctx.fill()
     ctx.restore()
     ctx.restore()
-    if T >= A(49): sparkles(ctx, ex, ey, W * 0.38, H * 0.18, T, 6, 0.9)
+    if T >= A(53): sparkles(ctx, ex, ey, W * 0.38, H * 0.18, T, 6, 0.9)
 
 def frame_pic(ctx, x, y, w, h, T, mood, arms, ph):
     ctx.new_path(); rrect(ctx, x - w / 2 - 26 * U, y - h / 2 - 26 * U, w + 52 * U, h + 52 * U, 14 * U); ctx.set_line_width(14 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); gfill(ctx, x, y, w, GOLD, (0.75, 0.48, 0.05)); ctx.fill()
@@ -1811,8 +1815,8 @@ def sh_1931(ctx, T, lt, k):            # « Coca-Cola's 1931 ads… »
     ctx.restore()
     text(ctx, "AD", x, y + h / 2 - 0.08 * h, 0.07 * h, LINE, 1)
     ctx.restore()
-    yr = int(round(lerp(1823, 1931, ease(clamp((T - A(54)) / 0.40))))) if T > A(54) else 1823
-    if T > A(53) + 0.2: poster_text(ctx, str(yr), W * 0.46, H * 0.630, 250 * U, YEL, W * 0.8)
+    yr = int(round(lerp(1823, 1931, ease(clamp((T - A(59)) / 0.40))))) if T > A(59) else 1823
+    if T > A(58) + 0.2: poster_text(ctx, str(yr), W * 0.46, H * 0.630, 250 * U, YEL, W * 0.8)
     draw_emoji(ctx, "news", W * 0.82, H * 0.30, 160 * U * popk(T, T - lt + 0.3))
 
 FLASH = [(0.15, 0.40, 0.0), (0.82, 0.36, 0.23), (0.12, 0.62, 0.41), (0.85, 0.60, 0.57), (0.30, 0.30, 0.76), (0.70, 0.27, 0.95), (0.20, 0.50, 1.15), (0.78, 0.48, 1.33)]
@@ -1850,7 +1854,7 @@ def sh_faq(ctx, T, lt, k):             # « Even Coca-Cola says so! »
     for i in range(2):
         ctx.new_path(); rrect(ctx, x - 0.36 * w, y + (0.20 + 0.10 * i) * h, (0.72 - 0.25 * i) * w, 0.045 * h, 0.02 * h); rgba(ctx, (0.75, 0.78, 0.86), 1); ctx.fill()
     ctx.restore()
-    stamp(ctx, "NO", W * 0.70, H * 0.60, 150 * U, (0.10, 0.62, 0.30), T, A(63), -0.15, "check")
+    stamp(ctx, "NO", W * 0.70, H * 0.60, 150 * U, (0.10, 0.62, 0.30), T, A(69), -0.15, "check")
     _TAG[0] = "Based on Coca-Cola's own FAQ"
 
 def paint_bucket(ctx, x, y, r, T):
@@ -1864,15 +1868,15 @@ def sh_lesson(ctx, T, lt, k):          # « Coke made Santa famous, not red! »
     pbg(ctx, T, "sun", 0.46, 0.45, rays=True)
     snow(ctx, T, 0.5)
     santa(ctx, W * 0.46, H * 0.43, W * 0.125, T, "red", "joy", "proud")
-    sa = popk(T, A(68) - 0.05)
+    sa = popk(T, A(75) - 0.05)
     if sa > 0:
         scaled(ctx, W * 0.17, H * 0.47, sa); star_path(ctx, W * 0.17, H * 0.47, W * 0.13, inner=0.48, rot=-math.pi / 2 + 0.2 * math.sin(T * 2))
         ctx.set_line_width(14 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); gfill(ctx, W * 0.17, H * 0.47, W * 0.13, YEL, ORANGE); ctx.fill()
         draw_emoji(ctx, "check", W * 0.17, H * 0.47, 120 * U); ctx.restore()
-    sb = popk(T, A(70) - 0.05)
+    sb = popk(T, A(77) - 0.05)
     if sb > 0:
         scaled(ctx, W * 0.78, H * 0.55, sb); paint_bucket(ctx, W * 0.78, H * 0.55, W * 0.10, T); ctx.restore()
-        big_x(ctx, W * 0.78, H * 0.55, W * 0.11, pk(T, A(70) + 0.05, 0.30))
+        big_x(ctx, W * 0.78, H * 0.55, W * 0.11, pk(T, A(77) + 0.05, 0.30))
 
 def sh_send(ctx, T, lt, k):            # « Send this to someone who still blames Coca-Cola! »
     pbg(ctx, T, "pink", 0.46, 0.45, rays=True)
@@ -1893,24 +1897,24 @@ SHOTS = [
     (A(3), _focus(sh_open, (1.30, 1.40), (SX, SY + 1.75 * SS), (0.46, 0.52))),
     (A(6), sh_where),
     (A(12), sh_bishop),
-    (A(16), _zoomed(sh_bishop, (1.10, 1.17), 0.45, 0.40)),
-    (A(18), sh_map),
-    (A(20), sh_night),
-    (A(24), _focus(sh_night, (1.30, 1.42), (WINX - 0.05 * W, WINY), (0.50, 0.48))),
-    (A(27), sh_dutch),
-    (A(30), sh_morph),
-    (A(34), sh_ny),
-    (A(36), sh_poem),
-    (A(40), sh_sleigh),
-    (A(44), sh_easel),
-    (A(50), sh_gallery),
-    (A(53), sh_1931),
-    (A(57), sh_famous),
-    (A(61), sh_faq),
-    (A(65), sh_lesson),
-    (A(69), _zoomed(sh_lesson, (1.06, 1.10), 0.50, 0.50)),
-    (A(71), sh_send),
-    (A(78) + 0.62, sh_open),
+    (A(18), _zoomed(sh_bishop, (1.10, 1.17), 0.45, 0.40)),
+    (A(20), sh_map),
+    (A(22), sh_night),
+    (A(25), _focus(sh_night, (1.30, 1.42), (WINX - 0.05 * W, WINY), (0.50, 0.48))),
+    (A(27), sh_ny),
+    (A(31), sh_dutch),
+    (A(35), sh_morph),
+    (A(38), sh_poem),
+    (A(43), sh_sleigh),
+    (A(47), sh_easel),
+    (A(54), sh_gallery),
+    (A(57), sh_1931),
+    (A(62), sh_famous),
+    (A(66), sh_faq),
+    (A(71), sh_lesson),
+    (A(76), _zoomed(sh_lesson, (1.06, 1.10), 0.50, 0.50)),
+    (A(78), sh_send),
+    (A(85) + 0.35, sh_open),
 ]
 
 def draw_shot(ctx, T):
@@ -1934,33 +1938,33 @@ def titles(ctx, T):
     if T < A(6) - 0.12: stamp(ctx, "MYTH", W * 0.46, Y2 - 0.002 * H, 112 * U, RED, T, 0.50, -0.10, "nope")
     ttl("WHERE IS HE", Y1, 200, WHITE, A(6), A(12))
     ttl("REALLY FROM?", Y2, 200, YEL, A(8), A(12), "think")
-    ttl("SAINT NICHOLAS", Y1, 180, YEL, A(12), A(18))
-    ttl("300s AD", Y2, 220, WHITE, A(13) + 0.30, A(16), "hourglass")
-    ttl("A BISHOP", Y2, 220, WHITE, A(16), A(18))
-    ttl("TODAY'S", Y1, 230, WHITE, A(18), A(20))
-    ttl("TURKEY", Y2, 230, RED, A(18) + 0.15, A(20), "pin")
-    ttl("LEGEND:", Y1, 225, WHITE, A(20), A(27))
-    ttl("SECRET GIFTS", Y2, 200, YEL, A(23), A(27), "gift")
-    ttl("SINTERKLAAS", Y1, 200, (1.0, 0.62, 0.15), A(27), A(34))
-    ttl("SANTA CLAUS", Y2, 205, RED, A(31), A(34), "santa")
-    ttl("NEW YORK", Y1, 230, WHITE, A(34), A(36), "liberty")
-    ttl("1823 POEM", Y1, 225, WHITE, A(36), A(44), "scroll")
-    ttl("8 REINDEER", Y2, 210, YEL, A(42), A(44), "deer")
-    ttl("ARTISTS", Y1, 235, WHITE, A(44), A(50), "palette")
-    ttl("DREW HIM RED", Y2, 205, RED, A(49), A(50))
-    ttl("DECADES", Y1, 235, WHITE, A(50), A(53))
-    ttl("BEFORE COKE", Y2, 210, YEL, A(51), A(53), "hourglass")
-    ttl("COCA-COLA ADS", Y1, 190, WHITE, A(53), A(57))
-    ttl("MADE HIM", Y1, 230, WHITE, A(57), A(61))
-    ttl("FAMOUS", Y2, 240, YEL, A(60), A(61), "star")
-    ttl("EVEN COCA-COLA", Y1, 180, WHITE, A(61), A(65))
-    ttl("SAYS SO", Y2, 230, GREEN, A(63), A(65), "check")
+    ttl("SAINT NICHOLAS", Y1, 180, YEL, A(12), A(20))
+    ttl("300s AD", Y2, 220, WHITE, A(15) + 0.30, A(18), "hourglass")
+    ttl("A BISHOP", Y2, 220, WHITE, A(18), A(20))
+    ttl("TODAY'S", Y1, 230, WHITE, A(20), A(22))
+    ttl("TURKEY", Y2, 230, RED, A(20) + 0.15, A(22), "pin")
+    ttl("LEGEND:", Y1, 225, WHITE, A(22), A(27))
+    ttl("SECRET GIFTS", Y2, 200, YEL, A(25), A(27), "gift")
+    ttl("NEW YORK", Y1, 230, WHITE, A(27), A(31), "liberty")
+    ttl("SINTERKLAAS", Y1, 200, (1.0, 0.62, 0.15), A(31), A(38))
+    ttl("SANTA CLAUS", Y2, 205, RED, A(36), A(38), "santa")
+    ttl("1823 POEM", Y1, 225, WHITE, A(38), A(47), "scroll")
+    ttl("8 REINDEER", Y2, 210, YEL, A(45), A(47), "deer")
+    ttl("ARTISTS", Y1, 235, WHITE, A(47), A(54), "palette")
+    ttl("DREW HIM RED", Y2, 205, RED, A(50), A(54))
+    ttl("DECADES", Y1, 235, WHITE, A(54), A(57))
+    ttl("BEFORE COKE", Y2, 210, YEL, A(55), A(57), "hourglass")
+    ttl("COCA-COLA ADS", Y1, 190, WHITE, A(57), A(62))
+    ttl("MADE HIM", Y1, 230, WHITE, A(62), A(66))
+    ttl("FAMOUS", Y2, 240, YEL, A(65), A(66), "star")
+    ttl("EVEN COCA-COLA", Y1, 180, WHITE, A(66), A(71))
+    ttl("SAYS SO", Y2, 230, GREEN, A(69), A(71), "check")
     # l'enseignement, en grand, jusqu'à la fin
-    ttl("FAMOUS", Y1, 235, YEL, A(65), 1e9, "check")
-    ttl("NOT RED", Y2, 235, RED, A(69), 1e9, "nope")
-    kp = pk(T, A(71) + 0.10, 0.25) * e
+    ttl("FAMOUS", Y1, 235, YEL, A(72), 1e9, "check")
+    ttl("NOT RED", Y2, 235, RED, A(76), 1e9, "nope")
+    kp = pk(T, A(78) + 0.10, 0.25) * e
     if kp > 0:
-        sc_ = 0.6 + 0.4 * ease(clamp((T - A(71) - 0.1) / 0.25)) + 0.10 * math.sin(math.pi * clamp((T - A(71) - 0.1) / 0.35))
+        sc_ = 0.6 + 0.4 * ease(clamp((T - A(78) - 0.1) / 0.25)) + 0.10 * math.sin(math.pi * clamp((T - A(78) - 0.1) / 0.35))
         x, y = W * 0.46, H * 0.285
         ctx.save(); ctx.translate(x, y); ctx.scale(sc_, sc_); ctx.translate(-x, -y)
         pill(ctx, "SEND THIS TO A FRIEND", x, y, WHITE, 48, kp, emoji="send")
@@ -2008,25 +2012,25 @@ MUSIC_DUCK = []
 def _f(name, t_, vol): SFX_EXTRA.append({"type": "file", "file": f"rw/sfx/{name}.wav", "t": max(0.0, t_), "vol": vol})
 def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t_), "vol": vol, **kw})
 _f("stamp", 0.50, 0.65)
-for i_ in (3, 6, 12, 16, 18, 20, 24, 27, 30, 34, 36, 40, 44, 50, 53, 57, 61, 65, 69, 71): _s("whoosh", A(i_) - 0.08, 0.28)
+for i_ in (3, 6, 12, 18, 20, 22, 25, 27, 31, 35, 38, 43, 47, 54, 57, 62, 66, 71, 76, 78): _s("whoosh", A(i_) - 0.08, 0.28)
 for j_ in range(4): _s("tick", A(6) + 0.25 + 0.14 * j_, 0.40)
-_s("ding", A(13), 0.40)
-_s("shimmer", A(15), 0.30)
-_s("hit", A(19), 0.35)
-_f("coins", A(23) + 0.45, 0.60)
+_s("ding", A(15), 0.40)
+_s("shimmer", A(17), 0.30)
+_s("hit", A(21), 0.35)
+_f("coins", A(24) + 0.45, 0.60)
 _s("shimmer", A(26), 0.40)
-_s("shimmer", A(30) + 0.30, 0.50)
-_s("ding", A(31), 0.40)
-_f("page", A(36), 0.60)
-_s("tick", A(37) + 0.40, 0.40)
-_f("sleigh", A(40), 0.55)
-for j_ in range(8): _s("tick", A(42) - 0.15 + 0.09 * j_, 0.30)
-_f("brush", A(46), 0.55); _f("brush", A(49) - 0.05, 0.60)
-_s("ding", A(49) + 0.10, 0.35)
-_s("tick", A(54) + 0.40, 0.40)
-_f("famous", A(60) - 0.10, 0.55)
-_f("stamp", A(63), 0.65)
-_s("ding", A(68), 0.40)
-_s("hit", A(70), 0.35)
-_s("shimmer", A(71) + 0.10, 0.35)
-_f("stamp", A(78) + 0.62 + 0.50, 0.45)
+_s("shimmer", A(35) + 0.30, 0.50)
+_s("ding", A(36), 0.40)
+_f("page", A(38), 0.60)
+_s("tick", A(40) + 0.40, 0.40)
+_f("sleigh", A(43), 0.55)
+for j_ in range(8): _s("tick", A(45) - 0.15 + 0.09 * j_, 0.30)
+_f("brush", A(50), 0.55); _f("brush", A(53) - 0.05, 0.60)
+_s("ding", A(53) + 0.10, 0.35)
+_s("tick", A(59) + 0.40, 0.40)
+_f("famous", A(65) - 0.10, 0.55)
+_f("stamp", A(69), 0.65)
+_s("ding", A(75), 0.40)
+_s("hit", A(77), 0.35)
+_s("shimmer", A(78) + 0.10, 0.35)
+_f("stamp", A(85) + 0.35 + 0.50, 0.45)

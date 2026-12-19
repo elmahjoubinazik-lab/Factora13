@@ -1,9 +1,9 @@
 [
-  {"scene": "hook", "text": ["Coca-Cola didn't invent Santa's red suit.", "Here's where he really comes from."], "pause": -0.10},
-  {"scene": "bishop", "text": ["First, Saint Nicholas, a bishop in today's Turkey.", "Legend says he gave gifts in secret."], "pause": -0.10},
-  {"scene": "dutch", "text": ["The Dutch Sinterklaas became Santa Claus in New York."], "pause": -0.10},
-  {"scene": "poem", "text": ["An eighteen twenty-three poem gave him eight reindeer."], "pause": -0.10},
-  {"scene": "red", "text": ["And artists drew him in red decades before Coke."], "pause": -0.10},
-  {"scene": "coke", "text": ["Coca-Cola's nineteen thirty-one ads just made him famous.", "Even Coca-Cola says so!"], "pause": -0.10},
-  {"scene": "lesson", "text": ["Coke made Santa famous, not red!", "Send this to someone who still blames Coca-Cola!"]}
+  {"scene": "hook", "text": ["Coca-Cola didn't invent Santa's red suit. Here's where he really comes from."], "pause": 0.0},
+  {"scene": "bishop", "text": ["It starts with Saint Nicholas, a bishop in today's Turkey, legendary for his secret gifts."], "pause": 0.0},
+  {"scene": "dutch", "text": ["Later, in New York, his Dutch name, Sinterklaas, became Santa Claus."], "pause": 0.0},
+  {"scene": "poem", "text": ["Then an eighteen twenty-three poem gave him eight reindeer."], "pause": 0.0},
+  {"scene": "red", "text": ["And artists were drawing him in red decades before Coke."], "pause": 0.0},
+  {"scene": "coke", "text": ["So Coca-Cola's nineteen thirty-one ads just made him famous, and even Coca-Cola says so!"], "pause": 0.0},
+  {"scene": "lesson", "text": ["Remember: Coke made Santa famous, not red. Send this to someone who still blames Coke!"]}
 ]
