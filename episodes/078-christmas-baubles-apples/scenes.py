@@ -1325,25 +1325,45 @@ SHORT_SCENES = list(SCN)
 def cover(ctx):
     """Affiche = l'image 1 : « FROM APPLES TO ORNAMENTS 🍎 » ; la pomme et la boule suspendues à la même branche.
     v2 (Nazik, 2026-12-19) : sans le bandeau du bas, personnages agrandis ; livrée en 9:16 seul (sans bandes floues)."""
+    _cover(ctx, False)
+
+def cover_yt(ctx):
+    """Miniature YouTube du Short, verticale (Nazik, 2026-12-19 : la 16:9 ne tenait pas dans le cadre vertical du Short) :
+    même affiche, mais tout l'essentiel (titre + personnages) resserré dans le carré central (22–78 % de la hauteur),
+    pour rester entier même si YouTube recadre la vignette en 3:4, 4:5 ou carré."""
+    _cover(ctx, True)
+
+def _cover(ctx, safe):
     T = 2.0
-    tree_bg(ctx, T, (0.14, 0.60, 0.48), (0.01, 0.14, 0.15), 0.46, 0.58)
-    branch(ctx, -W * 0.08, H * 0.43, W * 1.08, H * 0.40, T, 1.15)
-    R_, Y_ = W * 0.198, H * 0.630
+    k = (lambda v2, sf: sf if safe else v2)
+    tree_bg(ctx, T, (0.14, 0.60, 0.48), (0.01, 0.14, 0.15), 0.46, k(0.58, 0.60))
+    if safe:   # haut et bas : décor seulement (peut être rogné sans rien perdre)
+        branch(ctx, W * 1.08, H * 0.045, -W * 0.08, H * 0.085, T, 0.95)
+        for (fx, fy, h_) in ((0.12, 0.84, 64), (0.86, 0.86, 70), (0.50, 0.90, 58), (0.30, 0.95, 50), (0.70, 0.94, 54)):
+            draw_emoji(ctx, "sparkles", W * fx, H * fy, h_ * U)
+    branch(ctx, -W * 0.08, H * k(0.43, 0.458), W * 1.08, H * k(0.40, 0.432), T, 1.15)
+    R_, Y_ = W * k(0.198, 0.190), H * k(0.630, 0.640)
     for (x_, sh_) in ((W * 0.255, 0.0), (W * 0.750, 1.0)):
         glow(ctx, x_, Y_, R_ * 1.55, mix(YEL, WHITE, 0.3), 0.42)
-        fruit(ctx, x_, Y_, R_, T, sh_, sh_, "happy", (0.5 if sh_ == 0 else -0.5, 0), hang=H * 0.415, ph=sh_ * 2)
+        fruit(ctx, x_, Y_, R_, T, sh_, sh_, "happy", (0.5 if sh_ == 0 else -0.5, 0), hang=H * k(0.415, 0.445), ph=sh_ * 2)
     for (dx, dy, h_) in ((-0.20, -0.07, 82), (0.21, -0.05, 72), (-0.19, 0.10, 70), (0.20, 0.11, 80)):
-        draw_emoji(ctx, "sparkles", W * (0.750 + dx), Y_ + H * dy, h_ * U)
-    ctx.new_path(); ctx.move_to(W * 0.405, H * 0.535); ctx.curve_to(W * 0.44, H * 0.485, W * 0.53, H * 0.480, W * 0.575, H * 0.515)
+        draw_emoji(ctx, "sparkles", W * (0.750 + dx), Y_ + H * dy * k(1.0, 0.92), h_ * U)
+    dy_ = k(0.0, 0.010)
+    ctx.new_path(); ctx.move_to(W * 0.405, H * (0.535 + dy_)); ctx.curve_to(W * 0.44, H * (0.485 + dy_), W * 0.53, H * (0.480 + dy_), W * 0.575, H * (0.515 + dy_))
     ctx.set_line_width(40 * U); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); ctx.set_line_width(24 * U); rgba(ctx, YEL, 1); ctx.stroke()
-    ax, ay = W * 0.600, H * 0.532
+    ax, ay = W * 0.600, H * (0.532 + dy_)
     ctx.new_path(); ctx.move_to(ax, ay); ctx.line_to(ax - 80 * U, ay - 10 * U); ctx.line_to(ax - 18 * U, ay - 76 * U); ctx.close_path()
     ctx.set_line_width(16 * U); ctx.set_line_join(cairo.LINE_JOIN_ROUND); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, YEL, 1); ctx.fill()
-    scrim(ctx, 0.36, 0.55)
-    poster_text(ctx, "FROM APPLES", W * 0.5, H * 0.205, 200 * U, WHITE, W * 0.88)
-    size = 168 * U; font(ctx, size); tw = min(ctx.text_extents("TO ORNAMENTS").width, W * 0.74)
-    poster_text(ctx, "TO ORNAMENTS", W * 0.5 - 72 * U, H * 0.290, size, YEL, W * 0.74)
-    draw_emoji(ctx, "apple", W * 0.5 - 72 * U + tw / 2 + 100 * U, H * 0.290, 140 * U)
+    if safe:
+        g = cairo.LinearGradient(0, H * 0.20, 0, H * 0.42)
+        g.add_color_stop_rgba(0, 0, 0.01, 0.02, 0); g.add_color_stop_rgba(0.35, 0, 0.01, 0.02, 0.50); g.add_color_stop_rgba(1, 0, 0.01, 0.02, 0)
+        ctx.rectangle(0, H * 0.20, W, H * 0.22); ctx.set_source(g); ctx.fill()
+    else:
+        scrim(ctx, 0.36, 0.55)
+    poster_text(ctx, "FROM APPLES", W * 0.5, H * k(0.205, 0.283), k(200, 190) * U, WHITE, W * 0.88)
+    size = k(168, 160) * U; font(ctx, size); tw = min(ctx.text_extents("TO ORNAMENTS").width, W * 0.74)
+    poster_text(ctx, "TO ORNAMENTS", W * 0.5 - 72 * U, H * k(0.290, 0.362), size, YEL, W * 0.74)
+    draw_emoji(ctx, "apple", W * 0.5 - 72 * U + tw / 2 + 100 * U, H * k(0.290, 0.362), 140 * U)
 
 def thumbnail(ctx):
     """Miniature YouTube 16:9 (1280x720) dessinée nativement, sans bandes floues (Nazik, 2026-12-19) :
