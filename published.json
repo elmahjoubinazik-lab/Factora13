@@ -2316,6 +2316,24 @@
      "note": "démarrage normal (073 : 227 vues à 27 min ; 074 : 519 à 38 min) alors que la 079 (images Runway) en est à 3 vues après 2 h 37"
     }
    }
+  },
+  {
+   "episode": "081",
+   "topic": "What the Full Moon Really Does to You (Science vs. Myth) — vidéo longue 7 min 57 (16:9) : pourquoi la Lune est pleine, pleine un instant, pas d'éclipse chaque mois, Lune d'hiver haute, Lune sombre comme l'asphalte (≈ 12 %), effet d'opposition (×10), superlune du 23 déc. 2026 (la plus proche depuis 2018), illusion de la Lune + test du petit doigt, folie lunaire (méta-analyse de 37 études, 1985), naissances (564 039, Caroline du Nord), mémoire sélective, sommeil (Cajochen 2013, Casiraghi 2021), marées de vives-eaux, coraux, bousiers, lions de Tanzanie (Packer 2011)",
+   "dir": "episodes/081-full-moon",
+   "date": "2026-12-20",
+   "format": "long",
+   "long_id": null,
+   "short_id": null,
+   "status": "livré à Nazik le 2026-12-20 (elle publie elle-même : mar. 22 déc. 18 h 30 New York = mer. 23, 00 h 30 en Suisse)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "theme": "cosmic",
+   "voix": "Matilda (ElevenLabs) via Runway eleven_v4, 4 prises continues découpées aux silences",
+   "musique": "originale Runway eleven-music, en boucle avec fondus, −16 dB",
+   "titre": "What the Full Moon Really Does to You (Science vs. Myth) 🌕 (accroche A et titre 1 validés par Nazik ; autres : Full Moon Myths vs. Science: Sleep, Tides, Lions & More 🌕 ; Why the Full Moon Is Brighter Than It Should Be 🌕)",
+   "a_faire_a_la_publication": "relier le Short 080 à cette vidéo longue (Studio → Short 080 → « Vidéo associée ») ; écran de fin sur les 7 dernières secondes (fin muette prévue) ; épingler le commentaire"
   }
  ],
  "chaine_stats": [

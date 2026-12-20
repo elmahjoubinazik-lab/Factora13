@@ -1,0 +1,171 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "The full moon doesn't make people crazy. But it might be quietly stealing your sleep.",
+   "In one lab study, volunteers slept about twenty minutes less around the full moon, even though they couldn't see it. So let's sort the myths from the science. The real answer is stranger than any werewolf story."
+  ],
+  "gap": 0.3,
+  "pause": 0.35
+ },
+ {
+  "scene": "opposite",
+  "text": [
+   "It starts with a simple setup. The Moon makes no light of its own. It's a giant rock, lit by the Sun, and we only see the side that faces the light.",
+   "Once a month, the Moon swings to the far side of Earth, opposite the Sun. From here, we see its whole lit face. That's a full moon.",
+   "And because it sits opposite the Sun, a full moon rises around sunset and sets around sunrise. It's the only Moon that keeps you company all night long."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "instant",
+  "text": [
+   "Here's a detail most people never hear. Technically, the Moon is full for only an instant: the exact moment it lines up opposite the Sun.",
+   "This week, that moment comes on Wednesday, December twenty-third, at eight twenty-eight p.m. Eastern time. To your eyes, though, it looks full for about three days."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "tilt",
+  "text": [
+   "So why don't we get an eclipse every month? Because the Moon's orbit is tilted by about five degrees. Most months, the full moon slips just above or just below Earth's shadow.",
+   "And in December, something else happens. The winter full moon follows the same high path the Sun takes in June. So in the Northern Hemisphere, it climbs higher and stays up longer than any other full moon of the year."
+  ],
+  "gap": 0.3,
+  "pause": 0.55
+ },
+ {
+  "scene": "dark",
+  "text": [
+   "But here's where it gets strange. The Moon is actually dark.",
+   "Its surface reflects only about twelve percent of the sunlight that hits it. That's roughly as dark as an old, worn asphalt road.",
+   "Even at its brightest, a full moon is about four hundred thousand times dimmer than the Sun. And yet, on a clear night, it's bright enough to cast shadows."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "surge",
+  "text": [
+   "Then there's a real puzzle. A half moon shows you half of the Moon's face. A full moon shows you all of it. So you'd expect it to be twice as bright.",
+   "It isn't. It's around ten times brighter.",
+   "The reason is shadows. When the Sun is directly behind you, every rock, every pebble, every grain of dust on the Moon hides its own shadow behind itself. All those tiny shadows vanish at once, and the whole surface lights up. Scientists call it the opposition surge.",
+   "And that sunlit ground is hot. On the Moon's daytime side, it can reach about two hundred fifty degrees Fahrenheit."
+  ],
+  "gap": 0.3,
+  "pause": 0.55
+ },
+ {
+  "scene": "supermoon",
+  "text": [
+   "So the full moon is brighter than it should be. But is it ever bigger?",
+   "Sometimes, yes. The Moon's orbit isn't a perfect circle. When a full moon happens near the Moon's closest point to Earth, we call it a supermoon.",
+   "This Wednesday's full moon will be about two hundred twenty-one thousand miles away. That's the closest full moon since January twenty eighteen. Compared with an average full moon, it will look about eight percent wider and about sixteen percent brighter.",
+   "That's real. But honestly, it's hard to notice with your eyes alone."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "illusion",
+  "text": [
+   "What you will notice is something else. When the Moon is low on the horizon, it looks enormous. A few hours later, high in the sky, it looks small again.",
+   "That one is an illusion. Photograph it at both moments, and it's the same size. Your brain compares it with the trees and houses on the horizon, and blows it up.",
+   "Here's a test for this week. Hold out your arm, and cover the Moon with your pinky nail. It fits, near the horizon and high in the sky."
+  ],
+  "gap": 0.3,
+  "pause": 0.55
+ },
+ {
+  "scene": "lunatic",
+  "text": [
+   "Now, the big question. Does the full moon change how we behave?",
+   "The idea is old. The word lunatic comes from luna, the Latin word for Moon. And many nurses, police officers, and emergency room workers will tell you that full-moon nights are wilder.",
+   "So scientists checked. In nineteen eighty-five, two researchers combined thirty-seven studies on the Moon and behavior, from crime to psychiatric emergencies. Their conclusion: no meaningful link."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "births",
+  "text": [
+   "What about babies? Some people swear that more are born under a full moon.",
+   "One study looked at five hundred sixty-four thousand births in North Carolina, across sixty-two lunar cycles. No effect on the number of births. And no effect on complications."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "memory",
+  "text": [
+   "So why does the myth survive? Because of how memory works. A wild night under a full moon gets noticed, and retold. A quiet full-moon night is simply forgotten.",
+   "One study even found that psychiatric nurses who believed in the lunar effect wrote more notes about strange behavior than nurses who didn't."
+  ],
+  "gap": 0.3,
+  "pause": 0.4
+ },
+ {
+  "scene": "sleep_lab",
+  "text": [
+   "But sleep is a different story.",
+   "Remember that lab study from the start? In twenty thirteen, researchers in Switzerland went back to old data from thirty-three volunteers who had slept in a lab with no windows. They couldn't see the Moon, and nobody was studying it at the time.",
+   "Yet around the full moon, they took about five minutes longer to fall asleep, and slept about twenty minutes less. Their deep-sleep brain activity dropped by about thirty percent. And their melatonin, the hormone that tells your body it's night, was lower.",
+   "It was a small study, and later studies didn't all agree."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "sleep_field",
+  "text": [
+   "Then, in twenty twenty-one, a team from the University of Washington tried again, in real life. They gave wrist monitors to ninety-eight people in Toba-Qom communities in Argentina, some of them living without electricity. Then they looked at four hundred sixty-four college students in Seattle.",
+   "In both groups, the pattern was the same. In the three to five nights before a full moon, people went to bed later, and slept less.",
+   "Their idea: before a full moon, the Moon is already high and bright in the evening, right after sunset. For our ancestors, those were extra hours of light. Our sleep may still follow that ancient rhythm.",
+   "So if you sleep a little worse this week, you may not be imagining it. And if you're a light sleeper, it's a good week to close the curtains."
+  ],
+  "gap": 0.3,
+  "pause": 0.55
+ },
+ {
+  "scene": "tides",
+  "text": [
+   "So the Moon barely changes how we behave, and it may nudge our sleep. But for the rest of the planet, the full moon is a big deal.",
+   "Start with the oceans. The Moon's gravity pulls on Earth's water. At full moon and new moon, the Sun and the Moon line up, and their pulls add together. The result is spring tides: higher high tides, and lower low tides.",
+   "And the name has nothing to do with the season. It comes from the idea of water springing up. When a full moon is also a supermoon, like this week's, those tides can climb a little higher still."
+  ],
+  "gap": 0.3,
+  "pause": 0.15
+ },
+ {
+  "scene": "corals",
+  "text": [
+   "Then there are corals. On Australia's Great Barrier Reef, many corals release their eggs in the same few nights, usually one to six nights after a full moon in late spring. The trigger is a mix of warm water and the lunar cycle.",
+   "On land, some African dung beetles roll their balls of dung at night in a perfectly straight line, guided by moonlight. When researchers put a special filter above them and turned the pattern of the moonlight by ninety degrees, the beetles turned by ninety degrees too."
+  ],
+  "gap": 0.3,
+  "pause": 0.25
+ },
+ {
+  "scene": "lions",
+  "text": [
+   "And then, there are lions.",
+   "In Tanzania, scientists studied hundreds of lion attacks on people over more than twenty years. Attacks were two to four times more frequent in the ten days after a full moon than in the ten days before.",
+   "Why after? Because after a full moon, the Moon rises later each night. So the early evening, when people are still outside, becomes pitch dark. And the lions are hungry: on bright moonlit nights, their prey can see them coming.",
+   "As the scientists put it, the full moon is not dangerous in itself. It's a warning of the darkness to come."
+  ],
+  "gap": 0.3,
+  "pause": 0.5
+ },
+ {
+  "scene": "outro",
+  "text": [
+   "So this Wednesday, December twenty-third, step outside around sunset, and look east. Almanacs call December's full moon the Cold Moon, or the Long Night Moon. And this year, it's a supermoon.",
+   "Now, tell me. Do you sleep worse around the full moon? Let me know in the comments.",
+   "And subscribe to Factora, so you never miss a fascinating fact."
+  ],
+  "gap": 0.3,
+  "pause": 7.0
+ }
+]
