@@ -2242,6 +2242,28 @@
      "note": "3e Short de Noël mis en ligne en ≈ 15 h (076 vers 9h40, 077 en soirée, 078 vers minuit) ; meilleur ratio abonnés/vues des Shorts récents relevés (3 pour 987)"
     }
    }
+  },
+  {
+   "episode": "079",
+   "topic": "Christmas Supermoon: Closest Since 2018 (pleine Lune du 24 déc. 2026 à 01:28 UTC = 23 déc. 20:28 à New York, à 356 738 km / 221 668 mi, ≈ 7 h avant le périgée ; la plus proche depuis le 2 janv. 2018 ; regarder bas au nord-est après le coucher du soleil le 23 ou le 24 ; encore ≈ 98 % éclairée la veille de Noël ; vérifié avec PyEphem) — Short seul ~21 s, 1re vidéo au style « mini-film » (nos dessins animés avec Runway)",
+   "dir": "episodes/079-christmas-supermoon",
+   "date": "2026-12-20",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livré à Nazik (à publier dès que prêt, à sa demande)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "mini-film-runway (S1 du style : nos dessins repeints en rendu cinéma 3D et animés avec Runway, mouvements de caméra continus ; à comparer sur 3 à 5 vidéos, rétention et abonnés) ; sujet d'actualité astronomique choisi par l'analyse virale du 2026-12-20",
+   "theme": "why",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise, découpée aux silences, atempo 1.15",
+   "musique": "originale Runway eleven-music (célesta, glockenspiel, cordes, grelots), −12 dB",
+   "titre": "Christmas Supermoon: Closest Since 2018 (titre validé par Nazik ; autres : This Christmas Moon Is the Closest Since 2018 🌕, Santa Won't Need Rudolph This Year 🌕)",
+   "miniature": "verticale 9:16 (christmas-supermoon-closest-since-2018-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg, toutes deux sur l'image clé de l'ouverture",
+   "visuels": "4 images clés nano-banana-pro (2K, 9:16) à partir de nos planches dessinées + 4 clips gen-4.5 5 s ; schéma d'orbite, calendriers, boussole, traîneau et Rudolph dessinés par-dessus ; version dessinée seule conservée (build/video_short_vector.mp4, non livrée)",
+   "end_card": "aucun (Nazik : pas d'écran de fin statique ; boucle naturelle sur l'image 1)",
+   "duree_s": 21.4
   }
  ],
  "chaine_stats": [

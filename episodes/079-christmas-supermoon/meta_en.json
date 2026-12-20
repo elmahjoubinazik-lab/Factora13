@@ -1,0 +1,129 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": true,
+ "hook_text": " ",
+ "theme": "why",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -12,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.15)",
+  "max_pause": 0.24
+ },
+ "end_card": false,
+ "runway_tasks": {
+  "voice": [
+   "d0ebf0ad-23c6-4821-8f75-d894db390af8 (one take for the whole narration)"
+  ],
+  "music": [
+   "32cec70f-9f1d-4573-a38f-c76fcb432077 (original instrumental, 24 s)"
+  ],
+  "key_open": "76e53001-b248-491e-9c6b-5b7b31f7bd9f",
+  "key_dusk": "111897b4-598d-45c3-8c34-509259708330",
+  "key_eve": "6b273bae-c1cb-45b0-af8e-2b556d1ed9f7",
+  "key_moon": "2290b11f-09c3-4f8b-850e-1ddf84753fe8",
+  "c_open": "4fe865c3-9bf6-490d-9e6b-4679542342ed",
+  "c_dusk": "274bfda4-fdba-4451-8820-ee7583c693b0",
+  "c_eve": "b74f4638-ba54-44ca-a19b-5171443cea27",
+  "c_moon": "536fcfc7-a963-4a14-b16c-29cf2e182ee4"
+ },
+ "title": "Christmas Supermoon: Closest Since 2018",
+ "short_title": "Christmas Supermoon: Closest Since 2018",
+ "title_options": [
+  "Christmas Supermoon: Closest Since 2018",
+  "Christmas Supermoon: Closest Since 2018 🌕",
+  "Closest Full Moon Since 2018 Is Coming 🌕"
+ ],
+ "seo_intro": "When is the Christmas supermoon 2026, and why does the December full moon look so big?\nThe Christmas supermoon (the Cold Moon) is the closest full Moon since January 2018: it is full on December 23 at 8:28 pm EST (December 24 at 1:28 UTC), only about 7 hours before the Moon's closest point to Earth, at about 221,700 miles (356,738 km). Look low in the northeast after sunset on December 23 or 24.\nBonus fact: on Christmas Eve it is still about 98% lit, so it looks full all night.",
+ "sources_text": "Sky at Night Magazine (BBC), \"Biggest and brightest supermoon of 2026\" (December 24 full Moon, closest of the year). Farmers' Almanac, \"Super Cold Moon 2026\" (date and time of the full Moon). Starlust, \"Cold Moon 2026\". Times, distances, perigee and moonrise directions checked by Factora with the open-source PyEphem astronomy library: full Moon 2026-12-24 01:28 UTC at 356,738 km; perigee about 08:30 UTC the same day at about 356,650 km; closest full Moon since 2018-01-02 (356,602 km); the next closer one is on 2028-02-10.",
+ "lesson": "After sunset on Dec 23 or 24, look low in the northeast.",
+ "comment": "Where will you watch the Christmas supermoon from? Drop your country 🌕👇",
+ "hashtags": [
+  "#supermoon",
+  "#christmasmoon",
+  "#fullmoon",
+  "#coldmoon"
+ ],
+ "tags": [
+  "christmas supermoon",
+  "christmas supermoon 2026",
+  "christmas moon 2026",
+  "christmas eve full moon",
+  "christmas eve supermoon",
+  "christmas full moon 2026",
+  "cold moon 2026",
+  "super cold moon",
+  "supermoon december 2026",
+  "full moon december 2026",
+  "december 23 full moon",
+  "closest full moon since 2018",
+  "biggest full moon 2026",
+  "supermoon 2026",
+  "supermoon tonight",
+  "when is the full moon",
+  "where to see the supermoon",
+  "why does the moon look so big",
+  "moon perigee",
+  "moon facts",
+  "space facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "disclaimer": "Our original illustrations, animated with Runway (simplified diagram: the Moon's size and its oval orbit are exaggerated). Original music.",
+ "related": [
+  "mLyvIsmmDYY",
+  "dBl-sMY6TCo"
+ ],
+ "test": "lune-noel (sujet daté, recherche de 1 614 Shorts ; titre et accroche de Nazik : « This Christmas supermoon will be the closest full Moon since 2018. » ; 18–22 s ; sans écran de fin, boucle naturelle ; publication dès que prête)",
+ "clips": [
+  {
+   "name": "c_open",
+   "file": "c_open.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_dusk",
+   "file": "c_dusk.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_eve",
+   "file": "c_eve.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  },
+  {
+   "name": "c_moon",
+   "file": "c_moon.mp4",
+   "from": 0.0,
+   "to": 5.0,
+   "dur": 5.0
+  }
+ ],
+ "tiktok_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on December 23 or 24. It still looks full on Christmas Eve.\n\nWhere will you watch it from? Drop your country 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#supermoon #christmasmoon #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on December 23 or 24. It still looks full on Christmas Eve.\n\nWhere will you watch it from? Drop your country 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#supermoon #christmasmoon #science #didyouknow #learnoninstagram",
+ "facebook_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on December 23 or 24. It still looks full on Christmas Eve.\n\nWhere will you watch it from? Drop your country 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#supermoon #christmasmoon #fullmoon",
+ "x_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on Dec 23 or 24. Where will you watch it from? #supermoon #ChristmasMoon",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>"
+}

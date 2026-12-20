@@ -1,0 +1,7 @@
+[
+  {"scene": "hook", "text": ["This Christmas supermoon will be the closest full Moon since 2018! Here's why."], "pause": -0.05},
+  {"scene": "orbit", "text": ["The Moon travels on an oval, and this time, it's full just hours from its closest point to Earth."], "pause": -0.05},
+  {"scene": "look", "text": ["So after sunset on December 23rd or 24th, look low in the northeast."], "pause": -0.05},
+  {"scene": "eve", "text": ["And on Christmas Eve, it'll still look full, so Santa won't need Rudolph's nose!"], "pause": -0.05},
+  {"scene": "where", "text": ["Where will you watch it from?"]}
+]
