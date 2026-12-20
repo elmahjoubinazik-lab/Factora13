@@ -2354,6 +2354,28 @@
    "source": "capture Studio (tableau de bord mobile) envoyée par Nazik, 2026-12-19 20h09",
    "vues": 25200,
    "duree_visionnage_h": 117
+  },
+  {
+   "periode": "bilan rétrospectif au 2026-12-20 : dessins maison contre images IA",
+   "source": "vues publiques de l'onglet Shorts de la chaîne, relevées le 2026-12-20 vers 18h45 heure suisse (48 derniers Shorts), classées par meta_en.json (ai_generated ou clips = images/clips IA)",
+   "dessins_maison": {
+    "n": 28,
+    "mediane_vues": 1100,
+    "au_moins_500_vues": 24
+   },
+   "images_ia_runway": {
+    "n": 17,
+    "mediane_vues": 39,
+    "au_moins_500_vues": 2,
+    "moins_de_50_vues": 10,
+    "exceptions": "035 baleine (cercles) ≈ 1 000, 048 requin-baleine ≈ 1 000"
+   },
+   "meme_periode_ep_040_a_058": {
+    "dessins_mediane": 767,
+    "ia_mediane": 39
+   },
+   "hors_calcul": "079 (IA, 2 vues, trop récente) et 080 (dessins, 90 vues, trop récente)",
+   "conclusion": "corrélation forte et répétée, cause non prouvée ; décision de Nazik : plus d'images ni de clips IA dans les Shorts (voir CLAUDE.md)"
   }
  ]
 }
