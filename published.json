@@ -2278,6 +2278,13 @@
      "classement": "9 sur 10",
      "comparaison": "073 : 227 vues à 27 min ; 074 : 519 à 38 min ; mais 059 (chien) : 1 vue à 25 min puis 1 200 à 10 h",
      "note": "1er Short entièrement en images Runway (style 3D) depuis les essais de novembre ; à revoir à ~3 h et ~24 h avant toute conclusion"
+    },
+    "youtube_2h37": {
+     "releve": "2026-12-20 vers 18h27 heure suisse (capture Studio de Nazik)",
+     "vues": 3,
+     "jaime": 1,
+     "commentaires": 1,
+     "note": "toujours 3 vues (celles de Nazik) après 2 h 37 : la vidéo n'a quasiment pas été proposée ; comparaison avec la 080 en dessins maison mise en ligne le même jour"
     }
    }
   },
@@ -2289,7 +2296,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livré à Nazik le 2026-12-20 (elle publie elle-même) ; version YouTube avec écran de fin, version TikTok / Instagram en boucle",
+   "status": "public (mis en ligne par Nazik le 2026-12-20 vers 18h00 heure suisse)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -2299,7 +2306,16 @@
    "musique": "originale Runway eleven-music, −12 dB",
    "titre": "Your Pinky Can Cover the Supermoon 🌕 (titre choisi par Nazik ; autres : The Giant Horizon Moon Is an Illusion 🌕, Even Astronauts See This Moon Illusion 🌕)",
    "miniature": "verticale 9:16 (your-pinky-can-cover-the-supermoon-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg : image 1 (Lune géante derrière le village) + le petit doigt devant elle",
-   "end_card": "YouTube : écran de fin du moteur (2 s ; vidéo de 28,6 s). TikTok / Instagram : sans écran de fin, retour en zoom sur l'image 1 (26,6 s)"
+   "end_card": "YouTube : écran de fin du moteur (2 s ; vidéo de 28,6 s). TikTok / Instagram : sans écran de fin, retour en zoom sur l'image 1 (26,6 s)",
+   "stats": {
+    "youtube_27min": {
+     "releve": "2026-12-20 vers 18h27 heure suisse (capture Studio de Nazik)",
+     "vues": 72,
+     "jaime": 0,
+     "commentaires": 0,
+     "note": "démarrage normal (073 : 227 vues à 27 min ; 074 : 519 à 38 min) alors que la 079 (images Runway) en est à 3 vues après 2 h 37"
+    }
+   }
   }
  ],
  "chaine_stats": [
