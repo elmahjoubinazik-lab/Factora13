@@ -2245,25 +2245,26 @@
   },
   {
    "episode": "079",
-   "topic": "Christmas Supermoon: Closest Since 2018 (pleine Lune du 24 déc. 2026 à 01:28 UTC = 23 déc. 20:28 à New York, à 356 738 km / 221 668 mi, ≈ 7 h avant le périgée ; la plus proche depuis le 2 janv. 2018 ; regarder bas au nord-est après le coucher du soleil le 23 ou le 24 ; encore ≈ 98 % éclairée la veille de Noël ; vérifié avec PyEphem) — Short seul ~21 s, 1re vidéo au style « mini-film » (nos dessins animés avec Runway)",
+   "topic": "Christmas Supermoon: Closest Since 2018 (pleine Lune du 24 déc. 2026 à 01:28 UTC = 23 déc. 20:28 à New York, à 356 738 km / 221 668 mi, ≈ 7 h avant le périgée ; la plus proche depuis le 2 janv. 2018 ; regarder bas au nord-est après le coucher du soleil le 23 ou le 24 ; encore ≈ 98 % éclairée la veille de Noël ; vérifié avec PyEphem) — Short seul ~21 s, v2 « montée en gamme » (style de l'image de référence de Nazik : Lune personnage 3D stylisé, rendu film d'animation), remplace la v1 avant toute mise en ligne",
    "dir": "episodes/079-christmas-supermoon",
    "date": "2026-12-20",
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livré à Nazik (à publier dès que prêt, à sa demande)",
+   "status": "v2 livrée à Nazik le 2026-12-20 (à publier dès que prête) ; la v1 (dessins repeints, build/video_short_v1.mp4) n'est PAS à mettre en ligne",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
-   "test": "mini-film-runway (S1 du style : nos dessins repeints en rendu cinéma 3D et animés avec Runway, mouvements de caméra continus ; à comparer sur 3 à 5 vidéos, rétention et abonnés) ; sujet d'actualité astronomique choisi par l'analyse virale du 2026-12-20",
+   "test": "mini-film-runway v2 (montée en gamme : textures riches, vrais mouvements de caméra, titres sans gros contour, un seul bloc de texte à la fois, schéma d'orbite épuré) ; sujet d'actualité astronomique choisi par l'analyse virale du 2026-12-20",
    "theme": "why",
    "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise, découpée aux silences, atempo 1.15",
    "musique": "originale Runway eleven-music (célesta, glockenspiel, cordes, grelots), −12 dB",
    "titre": "Christmas Supermoon: Closest Since 2018 (titre validé par Nazik ; autres : This Christmas Moon Is the Closest Since 2018 🌕, Santa Won't Need Rudolph This Year 🌕)",
    "miniature": "verticale 9:16 (christmas-supermoon-closest-since-2018-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg, toutes deux sur l'image clé de l'ouverture",
-   "visuels": "4 images clés nano-banana-pro (2K, 9:16) à partir de nos planches dessinées + 4 clips gen-4.5 5 s ; schéma d'orbite, calendriers, boussole, traîneau et Rudolph dessinés par-dessus ; version dessinée seule conservée (build/video_short_vector.mp4, non livrée)",
+   "visuels": "v2 : 4 images clés nano-banana-3 (2K, 9:16) dans le style de la référence de Nazik + 4 clips gen-4.5 5 s (crépuscule : prompt de Nazik mot pour mot ; autres : ses contraintes « Preserve the original character design and landscape. No morphing, no facial distortion, smooth natural movement. ») ; Terre, Lune, fond spatial et silhouette du traîneau générés sur fond transparent pour le schéma d'orbite et le passage du traîneau ; titres, compteurs et schéma animés par le moteur ; ≈ 458 crédits",
    "end_card": "aucun (Nazik : pas d'écran de fin statique ; boucle naturelle sur l'image 1)",
-   "duree_s": 21.4
+   "duree_s": 21.4,
+   "sous_titres": "cap_style « soft » (halo diffus, contour fin, mot actif en or chaud)"
   }
  ],
  "chaine_stats": [

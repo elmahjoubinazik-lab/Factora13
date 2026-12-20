@@ -1,5 +1,7 @@
 exec(open("engine/photo.py", encoding="utf-8").read())   # poster_text, scrim (aucune image extérieure n'est chargée)
-# Épisode 079 (Short seul, 9:16, ≈ 21 s) — « Christmas Supermoon: Closest Since 2018 », en DESSINS MAISON (aucune image d'IA).
+# Épisode 079 (Short seul, 9:16, ≈ 21 s) — « Christmas Supermoon: Closest Since 2018 ». Version livrée = v2 « montée en gamme » (section
+# « version 2 » plus bas : images et clips Runway dans le style de la référence de Nazik + schéma et titres du moteur) ; les sections plus
+# anciennes (dessins maison, v1 mini-film) restent pour mémoire.
 # Sujet choisi après l'analyse de 1 614 Shorts de la semaine (2026-12-20) ; titre et accroche fixés par Nazik :
 # « This Christmas supermoon will be the closest full Moon since 2018. » ; 18–22 s ; pas d'écran de fin, boucle naturelle vers l'image 1.
 # Faits (vérifiés avec PyEphem + sources dans meta_en.json) : pleine Lune le 2026-12-24 à 01:28 UTC (23 déc. 20:28 à New York, 24 déc. 02:28
@@ -2167,90 +2169,224 @@ def sh_loop(ctx, T, lt, k):                   # « Where will you watch it from?
     village_scene(ctx, T, "happy", (0, 0.3))
     sparkles(ctx, W * M1X, H * M1Y, W * 0.46, H * 0.20, T, 6, 0.9, 64)
 
-# ---------------------------------------------------------------- version « mini-film » (Nazik, 2026-12-20) :
-# nos dessins (planches plate_*) repeints en rendu cinéma puis animés avec Runway (build/rw/c_*.mp4 → build/clips/c_*/),
-# nos textes, le calendrier, la boussole, le traîneau et Rudolph restent dessinés par-dessus ; le schéma d'orbite reste dessiné.
+# ---------------------------------------------------------------- v2 « montée en gamme » (Nazik, 2026-12-20, après la relecture de la v1 :
+# « Je préfère soumettre une meilleure vidéo que celle-ci ») : images Runway en rendu 3D de film d'animation (Lune au visage doux,
+# textures riches, même personnage dans tous les plans), schéma d'orbite épuré avec une Terre et une Lune en 3D (images Runway
+# détourées, schéma simplifié signalé), titres fins à halo doux (plus de gros contour noir), un seul bloc de texte à la fois,
+# 2 changements visuels dans les 4 premières secondes. Images : build/rw/v2/ ; clips : build/clips/c2_*/ (engine/clips.py).
+# La v1 (dessins repeints, mini-film) reste dans scratchpad / build/video_short_v1.mp4 : jamais mise en ligne.
+V2 = os.path.join(RW, "v2")
+
 def clipbg(ctx, name, t, zoom=1.0, fx=0.5, fy=0.5):
     paint(ctx, frame(name, max(0.0, t)), fx, fy, zoom)
 
 def smooth(fn): fn.smooth = True; return fn
 
+_RGBA, _SPR = {}, {}
+def load_rgba(path):
+    """Image PNG avec transparence → surface cairo (alpha prémultiplié)."""
+    if path in _RGBA: return _RGBA[path][0]
+    a = _np.asarray(_Img.open(path).convert("RGBA")).astype(_np.float32); al = a[..., 3:4] / 255.0
+    pm = (a[..., :3] * al + 0.5).astype(_np.uint8); h, w = a.shape[:2]
+    buf = _np.empty((h, w, 4), _np.uint8); buf[..., 0] = pm[..., 2]; buf[..., 1] = pm[..., 1]; buf[..., 2] = pm[..., 0]; buf[..., 3] = a[..., 3].astype(_np.uint8)
+    surf = cairo.ImageSurface.create_for_data(memoryview(buf), cairo.FORMAT_ARGB32, w, h, w * 4)
+    _RGBA[path] = (surf, buf); return surf
+
+def sprite(ctx, path, x, y, r, a=1.0, shade=0.0):
+    """Sphère détourée (Terre, Lune) centrée en (x, y), rayon r ; shade = côté nuit à droite (le Soleil est à gauche)."""
+    if path not in _SPR:
+        al = _np.asarray(_Img.open(path).convert("RGBA"))[..., 3]; ys, xs = _np.nonzero(al > 128)
+        _SPR[path] = ((xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2, (xs.max() - xs.min() + ys.max() - ys.min()) / 4)
+    sx, sy, sr = _SPR[path]; k = r / sr
+    ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.translate(-sx, -sy)
+    ctx.set_source_surface(load_rgba(path), 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint_with_alpha(a); ctx.restore()
+    if shade > 0:
+        ctx.save(); ctx.new_path(); ctx.arc(x, y, r * 0.99, 0, 2 * math.pi); ctx.clip()
+        g = cairo.LinearGradient(x - r * 0.10, y, x + r, y)
+        g.add_color_stop_rgba(0, 0.0, 0.01, 0.06, 0.0); g.add_color_stop_rgba(0.45, 0.0, 0.01, 0.06, 0.55 * shade * a); g.add_color_stop_rgba(1, 0.0, 0.01, 0.06, 0.88 * shade * a)
+        ctx.rectangle(x - r, y - r, 2 * r, 2 * r); ctx.set_source(g); ctx.fill(); ctx.restore()
+
+def stext(ctx, s, x, y, size, col=WHITE, a=1.0, maxw=None, track=0.045, face="Inter ExtraBold", halo=1.0):
+    """Titre « montée en gamme » : lettres légèrement espacées, halo sombre diffus (pas de gros contour noir), centré en (x, y)."""
+    if a <= 0.01 or not s: return
+    ctx.select_font_face(face, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    def adv(sz):
+        ctx.set_font_size(sz); v = [ctx.text_extents(c).x_advance for c in s]
+        return v, sum(v) + track * sz * (len(s) - 1)
+    av, tw = adv(size)
+    if maxw and tw > maxw: size *= maxw / tw; av, tw = adv(size)
+    caph = ctx.text_extents("H").height
+    ctx.new_path(); xx, yb = x - tw / 2, y + caph / 2
+    for c, ad in zip(s, av): ctx.move_to(xx, yb); ctx.text_path(c); xx += ad + track * size
+    path = ctx.copy_path()
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    for lw_, al_ in ((0.46, 0.05), (0.32, 0.08), (0.20, 0.12), (0.11, 0.20)):
+        ctx.new_path(); ctx.append_path(path); ctx.set_line_width(size * lw_ * halo); ctx.set_source_rgba(0.0, 0.01, 0.06, al_ * a); ctx.stroke()
+    ctx.new_path(); ctx.append_path(path); rgba(ctx, col, a); ctx.fill()
+
+WARM = (1.0, 0.84, 0.48)          # or chaud de la Lune (titres)
+ICE = (0.70, 0.90, 1.0)           # bleu glacier (2e ligne)
+P1, P2 = 0.115, 0.178             # lignes de titre (fractions de H), au-dessus des visages
+
+# ---- plan 1 (0 → « full ») : la caméra s'élève au-dessus des toits vers la Lune géante (image 1 = le fait en action)
 @smooth
-def sh_c_open(ctx, T, lt, k):                 # 0 → « Here's why » : la caméra traverse le village et monte vers la Lune
-    clipbg(ctx, "c_open", T)
-    t0 = A(9) + 0.12; dt = (A(10) + 0.55 - t0) / (len(YEARS) - 1)
-    s_ = popk(T, A(9) - 0.05)
-    if s_ > 0:
-        ctx.save(); scaled(ctx, W * 0.175, H * 0.585, s_)
-        calendar(ctx, W * 0.175, H * 0.585, W * 0.27, T, YEARS, t0, dt, 0.20)
-        ctx.restore(); ctx.restore()
-        if T > t0 + dt * (len(YEARS) - 1): sparkles(ctx, W * 0.175, H * 0.585, W * 0.18, H * 0.10, T, 5, 1.0, 50)
-    snow(ctx, T, 0.35, 0.03)
+def sh2_open(ctx, T, lt, k):
+    clipbg(ctx, "c2_open", T)
+    snow(ctx, T, 0.30, 0.03)
+
+# ---- plan 2 (« …full Moon since 2018! Here's… ») : gros plan sur la Lune qui cligne des yeux ; à « since », les années défilent
+@smooth
+def sh2_face(ctx, T, lt, k):
+    clipbg(ctx, "c2_face", lt)
+
+# ---- plans 3 à 6 (« Here's why… closest point to Earth ») : l'orbite ovale (schéma simplifié, ovale très exagéré)
+ORB_C = (0.45, 0.45)
+ORB_A, ORB_CF = 0.37, 0.15          # demi-grand axe et distance centre–foyer (fractions de W)
+RE, RM = 0.075, 0.036               # rayons de la Terre et de la Lune (fractions de W)
+def orb():
+    cx, cy = W * ORB_C[0], H * ORB_C[1]; a = W * ORB_A; c = W * ORB_CF
+    return cx, cy, a, math.sqrt(a * a - c * c), c
+def orb_pt(th):
+    cx, cy, a, b, c = orb(); return cx + a * math.cos(th), cy - b * math.sin(th)
+T_AP, T_PE = A(11) - 0.05, A(26) + 0.05      # la Lune part de l'apogée (à gauche) et arrive au périgée (à droite) sur « from »
+def moon_th(T):
+    if T >= T_PE: return -0.035 * (T - T_PE)
+    u = clamp((T - T_AP) / (T_PE - T_AP)); return math.pi * (1 - u ** 1.7)      # lente loin de la Terre, rapide près d'elle
+def _cam(T, keys):
+    if T <= keys[0][0]: return keys[0][1]
+    for (t0, v0), (t1, v1) in zip(keys, keys[1:]):
+        if T <= t1:
+            u = ease(clamp((T - t0) / max(t1 - t0, 1e-3))); return tuple(lerp(p, q, u) for p, q in zip(v0, v1))
+    return keys[-1][1]
+CAMK = [(A(11) - 0.05, (3.0, 0.080, 0.45)),     # tout près de la Lune (raccord avec le gros plan précédent)…
+        (A(13) + 0.10, (1.0, 0.470, 0.45)),     # …on recule : tout le système apparaît
+        (A(19) - 0.05, (1.05, 0.480, 0.45)),
+        (A(22) - 0.10, (1.45, 0.700, 0.43)),    # « and this time » : on se rapproche du côté du périgée
+        (A(28) - 0.10, (1.50, 0.710, 0.45)),
+        (A(28) + 0.45, (1.80, 0.710, 0.45)),    # « closest point » : la Terre et la Lune en grand, la distance entre elles
+        (A(32) + 0.10, (1.86, 0.710, 0.45))]
+TW = [(_rnd.Random(500 + i).random(), _rnd.Random(600 + i).random(), _rnd.Random(700 + i).uniform(0.4, 1.0), _rnd.Random(800 + i).random() * 6.28) for i in range(34)]
+
+def orbit_scene(ctx, T):
+    z, fxw, fyh = _cam(T, CAMK)
+    paint(ctx, load_img(V2 + "/space.png"), 0.5, 0.52, 1.0 + (z - 1.0) * 0.22)          # fond (parallaxe lente)
+    for (sx_, sy_, sr_, ph) in TW:                                                      # étoiles qui scintillent
+        tw_ = 0.5 + 0.5 * math.sin(T * 2.6 + ph)
+        if tw_ > 0.6: glow(ctx, W * sx_, H * sy_, 9 * U * sr_, WHITE, 0.55 * (tw_ - 0.6) / 0.4)
+    cx, cy, a, b, c = orb(); ex, ey = cx + c, cy
+    th = moon_th(T); mx, my = orb_pt(th)
+    full_k = pk(T, A(22) - 0.05, 0.45); dist_k = pk(T, A(28) - 0.05, 0.35)
+    ctx.save(); ctx.translate(CX, CY); ctx.scale(z, z); ctx.translate(-W * fxw, -H * fyh)
+    if full_k > 0:                                                                       # la lumière du Soleil traverse jusqu'à la Lune
+        for i in range(12): glow(ctx, lerp(-W * 0.10, mx, i / 11), lerp(cy, my, i / 11), W * 0.09, (1.0, 0.86, 0.55), 0.045 * full_k)
+    draw_k = ease(clamp((T - A(13) + 0.25) / 1.1))                                        # l'ovale se trace
+    n = 220; m_ = max(2, int(n * draw_k))
+    pts = [orb_pt(math.pi - 2 * math.pi * i / n) for i in range(m_ + 1)]
+    for lw, col, al in ((16 * U, ICE, 0.10), (7 * U, ICE, 0.16), (2.6 * U, WHITE, 0.75)):
+        ctx.new_path(); ctx.move_to(*pts[0])
+        for p_ in pts[1:]: ctx.line_to(*p_)
+        ctx.set_line_width(lw / max(z, 1) * 1.2); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, col, al); ctx.stroke()
+    for j in range(1, 9):                                                                # traînée derrière la Lune
+        tx_, ty_ = orb_pt(th + 0.05 * j)
+        glow(ctx, tx_, ty_, W * RM * (1.1 - j / 10), WHITE, 0.10 * (1 - j / 9))
+    glow(ctx, ex, ey, W * RE * 1.9, (0.45, 0.70, 1.0), 0.30)
+    sprite(ctx, V2 + "/earth.png", ex, ey, W * RE, 1.0, 0.75)
+    glow(ctx, mx, my, W * RM * (2.0 + 1.6 * full_k), (1.0, 0.90, 0.62), 0.22 + 0.33 * full_k)
+    sprite(ctx, V2 + "/moon_sprite.png", mx, my, W * RM, 1.0, 0.80 * (1 - full_k))
+    if dist_k > 0:                                                                       # la distance Terre–Lune
+        x0, x1 = ex + W * RE * 1.15, mx - W * RM * 1.25; yl = ey
+        xm = lerp(x0, x1, 0.5); kk = ease(dist_k)
+        ctx.new_path(); ctx.move_to(lerp(xm, x0, kk), yl); ctx.line_to(lerp(xm, x1, kk), yl)
+        ctx.set_line_width(3.2 * U); ctx.set_dash([10 * U, 8 * U], -T * 30 * U); rgba(ctx, WARM, 0.95); ctx.stroke(); ctx.set_dash([])
+        for xe in (x0, x1):
+            ctx.new_path(); ctx.move_to(xe, yl - 16 * U); ctx.line_to(xe, yl + 16 * U); ctx.set_line_width(3.2 * U); rgba(ctx, WARM, 0.95 * kk); ctx.stroke()
+    ctx.restore()
 
 @smooth
-def sh_c_dusk(ctx, T, lt, k):                 # « So after sunset… 23rd or 24th, look low in the northeast »
-    clipbg(ctx, "c_dusk", T - A(32))
-    out = 1 - pk(T, A(40) - 0.10, 0.18)
-    for (x_, big, t_, col) in ((0.255, "23", A(37), CORAL), (0.705, "24", A(39), (0.10, 0.55, 1.0))):
-        s_ = popk(T, t_) * out
-        if s_ > 0:
-            ctx.save(); scaled(ctx, W * x_, H * 0.535, s_); cal_page(ctx, W * x_, H * 0.535, W * 0.30, big, "DECEMBER", col); ctx.restore(); ctx.restore()
-    so = popk(T, A(38)) * out
-    if so > 0:
-        ctx.save(); scaled(ctx, W * 0.48, H * 0.545, so); poster_text(ctx, "OR", W * 0.48, H * 0.545, 110 * U, YEL); ctx.restore(); ctx.restore()
-    s_ = popk(T, A(43) + 0.02)
-    if s_ > 0:
-        sw = A(44) + 0.05; u = clamp((T - sw) / 0.55)
-        ang = math.radians(-30 + 75 * ease(u) + 10 * math.sin(math.pi * u) * (1 - u))
-        ctx.save(); scaled(ctx, W * 0.24, H * 0.40, s_)
-        compass(ctx, W * 0.24, H * 0.40, W * 0.14, T, ang)
-        ctx.restore(); ctx.restore()
-        kp = pk(T, sw + 0.35, 0.25)
-        if kp > 0: pill(ctx, "NE", W * 0.24, H * 0.40 + W * 0.21, CYANT, 64, kp)
+def sh2_orbit(ctx, T, lt, k):
+    _TAG[0] = SIMPL
+    orbit_scene(ctx, T)
+
+# ---- plans 7–8 (« So after sunset on December 23rd or 24th, / look low in the northeast ») : la Lune se lève au crépuscule
+DUSK_MOON = (0.68, 0.43)            # position de la Lune dans l'image (début du clip)
+@smooth
+def sh2_dusk(ctx, T, lt, k):
+    clipbg(ctx, "c2_dusk", T - A(32))
+    snow(ctx, T, 0.22, 0.03)
 
 @smooth
-def sh_c_eve(ctx, T, lt, k):                  # « And on Christmas Eve, it'll still look full, »
-    clipbg(ctx, "c_eve", T - A(45))
+def sh2_low(ctx, T, lt, k):         # même clip, nouveau cadrage serré sur la Lune basse (coupe franche)
+    z = 1.42 + 0.06 * ease(k)
+    clipbg(ctx, "c2_dusk", T - A(32), z, DUSK_MOON[0] - 0.06, DUSK_MOON[1] + 0.02)
+    snow(ctx, T, 0.25, 0.03)
 
-def sh_c_sleigh(ctx, T, lt, k):               # « …so Santa won't need… » : le traîneau passe devant la Lune
-    clipbg(ctx, "c_moon", T - A(53))
-    u = clamp(lt / 1.15)
-    ox, oy = W * lerp(0.40, 1.02, u), H * lerp(0.335, 0.300, u)
-    ctx.push_group(); team(ctx, ox, oy, T, 1.10); pat = ctx.pop_group()
-    rgba(ctx, (0.06, 0.05, 0.20), 0.94); ctx.mask(pat)
-    for j in range(10):
-        tx_ = ox - W * 0.53 - j * W * 0.05; ty_ = oy + H * 0.055 + j * H * 0.004
-        star_path(ctx, tx_, ty_ + 10 * U * math.sin(T * 6 + j), 14 * U * (1 - j / 12), 4, 0.35); rgba(ctx, YEL, 0.85 * (1 - j / 11)); ctx.fill()
+# ---- plan 9 (« And on Christmas Eve, it'll still look full, ») : le sapin du village, la Lune derrière
+@smooth
+def sh2_eve(ctx, T, lt, k):
+    clipbg(ctx, "c2_eve", T - A(45))
+
+# ---- plans 10–11 (« …so Santa won't need Rudolph's nose! ») : le traîneau passe devant la Lune ; le nez rouge s'éteint
+T_SL = A(53) - 0.10
+def team_pos(T):
+    u = clamp((T - T_SL) / (A(57) + 0.05 - T_SL)); v = clamp((T - A(57) - 0.05) / 1.4)
+    return W * lerp(0.12, 0.60, ease(u)) + W * 0.12 * v, H * lerp(0.300, 0.272, ease(u)) - H * 0.010 * v
+SL_SC = 1.0
+NOSE_OFF = A(58) + 0.22
+SLEIGH = os.path.join(V2, "sleigh.png")       # silhouette fine du traîneau et de ses six rennes (Runway, fond transparent)
+SL_NOSE, SL_REAR = (2875, 382), (200, 1000)    # museau du renne de tête et arrière du traîneau, en pixels de l'image
+def sleigh_layer(ctx, T):
+    ox, oy = team_pos(T)
+    rs = W * 0.052 * SL_SC; nx, ny = ox + 1.66 * rs, oy - 0.78 * rs
+    k = W * 0.60 * SL_SC / (SL_NOSE[0] - 155)
+    ctx.save(); ctx.translate(nx, ny); ctx.scale(k, k); ctx.translate(-SL_NOSE[0], -SL_NOSE[1])
+    pat = cairo.SurfacePattern(load_rgba(SLEIGH)); pat.set_filter(cairo.FILTER_GOOD)
+    rgba(ctx, (0.04, 0.04, 0.13), 0.96); ctx.mask(pat); ctx.restore()
+    rx, ry = nx + (SL_REAR[0] - SL_NOSE[0]) * k, ny + (SL_REAR[1] - SL_NOSE[1]) * k
+    for j in range(12):                                                                  # traînée d'étincelles dorées
+        tx_ = rx - j * W * 0.045; ty_ = ry + j * H * 0.0035
+        glow(ctx, tx_, ty_ + 8 * U * math.sin(T * 6 + j), 20 * U * (1 - j / 13), WARM, 0.55 * (1 - j / 12))
+    if T < NOSE_OFF:
+        fl = 0.85 + 0.15 * math.sin(T * 9)
+        glow(ctx, nx, ny, 0.75 * rs, (1.0, 0.20, 0.18), 0.55 * fl); circle(ctx, nx, ny, 0.10 * rs, (1.0, 0.30, 0.26), 1)
+    else:
+        kf = clamp((T - NOSE_OFF) / 0.35)
+        if kf < 1: glow(ctx, nx, ny, rs * (0.9 + 1.2 * kf), (1.0, 0.85, 0.70), 0.45 * (1 - kf))
+    return nx, ny
 
 @smooth
-def sh_c_rudolph(ctx, T, lt, k):              # « …Rudolph's nose! » : le nez s'éteint devant la Lune
-    clipbg(ctx, "c_moon", T - A(53))
-    off = T > A(58) + 0.22
-    RX_, RY_, RS_ = W * lerp(0.36, 0.50, ease(clamp(lt / 0.5))), H * 0.805 + 8 * U * math.sin(T * 3), W * 0.14
-    glow(ctx, RX_ + 0.4 * RS_, RY_, RS_ * 2.2, (1.0, 0.95, 0.80), 0.25)
-    rprof(ctx, RX_, RY_, RS_, T, 0.3, 0.95, True, not off, gallop=True, mood="joy" if off else "happy", look=(0.6, -0.4))
-    kf = pk(T, A(58) + 0.22, 0.30)
-    if 0 < kf < 1:
-        burst(ctx, RX_ + 1.66 * RS_, RY_ - 0.78 * RS_, W * 0.05 * (1 - kf * 0.5), T)
+def sh2_sleigh(ctx, T, lt, k):
+    clipbg(ctx, "c2_face", 2.99 + (T - A(53)))           # le clignement du clip (≈ 3,6–4,0 s) tombe dans ce plan large
+    sleigh_layer(ctx, T)
+    snow(ctx, T, 0.25, 0.03)
 
+@smooth
+def sh2_nose(ctx, T, lt, k):        # cadrage serré qui suit le renne de tête
+    ox, oy = team_pos(T); rs = W * 0.052 * SL_SC
+    fx_, fy_ = ox + 0.4 * rs, oy - 0.3 * rs
+    z = 1.75 + 0.08 * ease(k)
+    ctx.save(); ctx.translate(W * 0.50, H * 0.40); ctx.scale(z, z); ctx.translate(-fx_, -fy_)
+    clipbg(ctx, "c2_face", min(4.98, 2.99 + (A(57) - A(53)) + 0.78 * (T - A(57))))   # léger ralenti : pas de clignement grossi au zoom
+    sleigh_layer(ctx, T)
+    ctx.restore()
+    snow(ctx, T, 0.25, 0.03)
+
+# ---- plan 12 (« Where will you watch it from? ») : la caméra redescend jusqu'à l'image 1 (boucle naturelle)
 TEND = S1("where") + 0.6
 @smooth
-def sh_c_loop(ctx, T, lt, k):                 # « Where will you watch it from? » : la caméra revient à l'image 1 (boucle)
-    clipbg(ctx, "c_open", TEND - T)
-    snow(ctx, T, 0.35, 0.03)
+def sh2_loop(ctx, T, lt, k):
+    clipbg(ctx, "c2_open", TEND - T)
+    snow(ctx, T, 0.30, 0.03)
 
 SHOTS = [
-    (0.0, sh_c_open),
-    (A(11), sh_why),
-    (A(13), sh_orbit),
-    (A(19), sh_this),
-    (A(22), sh_full),
-    (A(26), sh_close),
-    (A(32), sh_c_dusk),
-    (A(45), sh_c_eve),
-    (A(53), sh_c_sleigh),
-    (A(57), sh_c_rudolph),
-    (A(59), sh_c_loop),
+    (0.0, sh2_open),
+    (A(7), sh2_face),
+    (A(11), sh2_orbit),
+    (A(32), sh2_dusk),
+    (A(40), sh2_low),
+    (A(45), sh2_eve),
+    (A(53), sh2_sleigh),
+    (A(57), sh2_nose),
+    (A(59), sh2_loop),
 ]
 
 def draw_shot(ctx, T):
@@ -2258,42 +2394,59 @@ def draw_shot(ctx, T):
     t0, fn = SHOTS[i]
     t1 = SHOTS[i + 1][0] if i + 1 < len(SHOTS) else S1("where") + 0.8
     lt = max(0.0, T - t0); k = clamp(lt / max(t1 - t0, 0.1))
-    punch = 1 + (0.0 if (i == 0 or getattr(fn, 'smooth', False)) else 0.07) * math.exp(-lt * 9)
-    ctx.save(); ctx.translate(CX, CY); ctx.scale(punch, punch); ctx.translate(-CX, -CY)
     fn(ctx, T, lt, k)
-    ctx.restore()
 
-# ---------------------------------------------------------------- titres (temps absolu T)
+# ---------------------------------------------------------------- titres : un seul bloc à la fois, halo doux (temps absolu T)
 def titles(ctx, T):
-    Y1, Y2 = H * 0.115, H * 0.195
-    def show(a, b): return (1.0 if a <= 0 and T < b - 0.12 else pk(T, a)) * (1 - pk(T, b - 0.12, 0.12))
-    def ttl(s, y, size, col, a, b, emoji=None, halo=False): title(ctx, s, y, size, col, show(a, b), emoji, halo=halo)
-    ttl("CLOSEST", Y1, 240, WHITE, -1, A(11))                         # dès l'image 1 (titre et accroche de Nazik)
-    ttl("SINCE 2018", Y2, 215, YEL, -1, A(11), "fullmoon")
-    ttl("HERE'S WHY", Y1, 225, WHITE, A(11), A(13), "think")
-    ttl("AN OVAL PATH", Y1, 200, WHITE, A(13), A(19))
-    ttl("THIS TIME…", Y1, 225, WHITE, A(19), A(22))
-    ttl("FULL MOON", Y1, 230, YEL, A(22), A(32), "fullmoon")
-    ttl("+ CLOSEST POINT", Y2, 165, CYANT, A(28), A(32))
-    ttl("AFTER SUNSET", Y1, 210, WHITE, A(32), A(36), "sunset")
-    ttl("LOOK LOW", Y1, 235, WHITE, A(40), A(45))
-    ttl("NORTHEAST", Y2, 215, CYANT, A(44), A(45), "compass")
-    ttl("CHRISTMAS EVE", Y1, 200, WHITE, A(45), A(49), "xtree")
-    ttl("STILL FULL!", Y1, 235, YEL, A(49), A(53), "fullmoon")
-    ttl("BRIGHT ENOUGH", Y1, 200, WHITE, A(53), A(57))
-    ttl("FOR SANTA", Y2, 215, (1.0, 0.45, 0.45), A(54), A(57), "santa")
-    ttl("NO NOSE", Y1, 235, WHITE, A(57), A(59))
-    ttl("NEEDED!", Y2, 230, (1.0, 0.45, 0.45), A(58), A(59), "wink")
-    # l'enseignement, en grand, jusqu'à la fin
-    ttl("DEC 23 OR 24", Y1, 210, WHITE, A(59), 1e9)
-    ttl("LOOK NORTHEAST", Y2, 175, CYANT, A(59) + 0.15, 1e9, "compass")
+    def vis(a, b, fin=0.30, fout=0.22):
+        kin = 1.0 if a <= 0 else ease(clamp((T - a) / fin))
+        return kin * (1 - ease(clamp((T - (b - fout)) / fout))), kin
+    def ttl(s, y, size, col, a, b, maxw=None):
+        al, kin = vis(a, b)
+        if al > 0: stext(ctx, s, W * 0.47, H * y + (1 - kin) * 26 * U, size * U, col, al, maxw or W * 0.86)
+    # accroche (titre et accroche de Nazik), dès l'image 1 ; disparaît à la coupe de 2 s
+    ttl("CLOSEST", P1 - 0.008, 196, WHITE, -1, A(7) + 0.05)
+    ttl("SINCE 2018", P2 + 0.014, 150, WARM, -1, A(7) + 0.05)
+    # « since 2018 » : les années remontent de 2026 à 2018
+    ys, ye = A(9) - 0.08, A(10) + 0.45
+    al, kin = vis(ys, A(11) - 0.05)
+    if al > 0:
+        yr = 2026 - int(round(8 * ease(clamp((T - ys) / (ye - ys)))))
+        pulse = 1 + 0.06 * math.sin(math.pi * clamp((T - ye) / 0.35)) * (T > ye)
+        if T > ye: glow(ctx, W * 0.47, H * 0.130, W * 0.30, WARM, 0.22 * al)
+        stext(ctx, str(yr), W * 0.47, H * 0.130, 250 * U * pulse, WARM if T > ye else WHITE, al)
+    # le schéma : « FULL MOON », puis la distance (compteur)
+    ttl("FULL MOON", P1 + 0.02, 175, WARM, A(22) - 0.05, A(28) - 0.08)
+    al, kin = vis(A(28) - 0.05, A(32) - 0.06)
+    if al > 0:
+        kc = clamp((T - A(28) - 0.05) / 0.95); val = int(round(lerp(252000, 221668, ease(kc))))
+        stext(ctx, f"{val:,}", W * 0.47, H * 0.112, 196 * U, WARM, al)
+        stext(ctx, "MILES AWAY", W * 0.47, H * 0.198, 92 * U, WHITE, al)
+    # au crépuscule
+    ttl("DEC 23 OR 24", P1 + 0.01, 176, WHITE, A(36) - 0.10, A(40) - 0.04)
+    al, kin = vis(A(40) - 0.05, A(45) - 0.05)
+    if al > 0:
+        stext(ctx, "LOOK NORTHEAST", W * 0.47, H * (P1 + 0.01) + (1 - kin) * 26 * U, 150 * U, ICE, al, W * 0.86)
+        kk = ease(clamp((T - A(40) - 0.15) / 0.5))                                          # flèche fine vers la Lune
+        x0, y0, x1, y1 = W * 0.50, H * 0.165, W * 0.56, H * 0.255
+        if kk > 0:
+            xe, ye_ = lerp(x0, x1, kk), lerp(y0, y1, kk)
+            ctx.new_path(); ctx.move_to(x0, y0); ctx.line_to(xe, ye_); ctx.set_line_width(5 * U); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, ICE, 0.9 * al); ctx.stroke()
+            ang = math.atan2(y1 - y0, x1 - x0)
+            for s_ in (-1, 1):
+                ctx.new_path(); ctx.move_to(xe, ye_); ctx.line_to(xe - 26 * U * math.cos(ang + s_ * 0.5), ye_ - 26 * U * math.sin(ang + s_ * 0.5)); ctx.stroke()
+    # la veille de Noël
+    ttl("STILL 98% LIT", P1 + 0.01, 168, WARM, A(50) - 0.05, A(53) - 0.04)
+    # l'enseignement, en grand, jusqu'à la fin (la vidéo reboucle ensuite sur l'image 1)
+    ttl("DEC 23 OR 24", P1, 176, WHITE, A(59) - 0.02, 1e9)
+    ttl("LOOK NORTHEAST", P2 + 0.012, 128, ICE, A(59) + 0.15, 1e9)
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
     if TNOW < 2.0 / FPS: T = TNOW
     _TAG[0] = False
     draw_shot(ctx, T)
-    scrim(ctx, 0.27, 0.45)
+    scrim(ctx, 0.25, 0.42)
     if _TAG[0]: tag(ctx, _TAG[0], 1.0)
     titles(ctx, T)
 
@@ -2302,58 +2455,58 @@ def _mk(sc): return lambda ctx, t, d: sc_all(ctx, t, d, sc)
 SCENES = {sc: _mk(sc) for sc in SCN}
 SHORT_SCENES = list(SCN)
 
+# ---------------------------------------------------------------- affiche 9:16 et miniature verticale (image clé de l'ouverture + nos titres)
 def cover(ctx):
-    """Affiche 9:16 (TikTok, Instagram, Facebook) : « CHRISTMAS SUPERMOON », la Lune géante sur le village, « CLOSEST SINCE 2018 »."""
+    """Affiche 9:16 (TikTok, Instagram, Facebook) : « CHRISTMAS SUPERMOON » au-dessus de la Lune, « CLOSEST SINCE 2018 » en bas."""
     _cover(ctx, False)
 
 def cover_yt(ctx):
-    """Miniature YouTube du Short, verticale : l'essentiel (titre + Lune + bandeau) resserré dans le carré central (22–78 % de H)."""
+    """Miniature YouTube du Short, verticale : Lune, titre et bandeau resserrés dans le carré central (22–78 % de H)."""
     _cover(ctx, True)
 
+def _band(ctx, s, y, size):
+    font(ctx, size); bw = ctx.text_extents(s).width + 120 * U; bh = size * 1.75
+    rrect(ctx, W * 0.5 - bw / 2, y - bh / 2, bw, bh, bh / 2); rgba(ctx, (0.03, 0.05, 0.16), 0.72); ctx.fill_preserve()
+    ctx.set_line_width(4 * U); rgba(ctx, WARM, 0.95); ctx.stroke()
+    stext(ctx, s, W * 0.5, y, size, WARM, 1.0, bw - 100 * U, track=0.05, halo=0.6)
+
 def _cover(ctx, safe):
-    T = 2.0
-    k = (lambda v, s: s if safe else v)
-    paint(ctx, load_img(RW + "/key_open.png"), 0.5, k(0.5, 0.47), 1.0)     # image clé de l'ouverture (notre dessin, rendu cinéma)
-    if safe:
-        g = cairo.LinearGradient(0, H * 0.18, 0, H * 0.40)
-        g.add_color_stop_rgba(0, 0, 0.01, 0.06, 0); g.add_color_stop_rgba(0.35, 0, 0.01, 0.06, 0.55); g.add_color_stop_rgba(1, 0, 0.01, 0.06, 0)
-        ctx.rectangle(0, H * 0.18, W, H * 0.22); ctx.set_source(g); ctx.fill()
+    if not safe:
+        paint(ctx, load_img(V2 + "/key_open.png"), 0.5, 0.5, 1.0)
+        scrim(ctx, 0.30, 0.55)
+        g = cairo.LinearGradient(0, H * 0.66, 0, H); g.add_color_stop_rgba(0, 0, 0.01, 0.05, 0); g.add_color_stop_rgba(1, 0, 0.01, 0.05, 0.55)
+        ctx.rectangle(0, H * 0.66, W, H * 0.34); ctx.set_source(g); ctx.fill()
+        stext(ctx, "CHRISTMAS", W * 0.5, H * 0.098, 196 * U, WHITE, 1.0, W * 0.84, halo=1.3)
+        stext(ctx, "SUPERMOON", W * 0.5, H * 0.170, 214 * U, WARM, 1.0, W * 0.86, halo=1.3)
+        _band(ctx, "CLOSEST SINCE 2018", H * 0.815, 76 * U)
     else:
-        scrim(ctx, 0.33, 0.55)
-    poster_text(ctx, "CHRISTMAS", W * 0.5, H * k(0.115, 0.255), k(215, 190) * U, WHITE, W * 0.90)
-    size = k(200, 180) * U; font(ctx, size); tw = min(ctx.text_extents("SUPERMOON").width, W * 0.74)
-    poster_text(ctx, "SUPERMOON", W * 0.5 - 80 * U, H * k(0.205, 0.330), size, YEL, W * 0.74)
-    draw_emoji(ctx, "fullmoon", W * 0.5 - 80 * U + tw / 2 + 92 * U, H * k(0.205, 0.330), 140 * U)
-    by = H * k(0.800, 0.735)
-    ctx.save(); ctx.translate(W * 0.5, by); ctx.rotate(-0.035)
-    font(ctx, k(104, 96) * U); bw = ctx.text_extents("CLOSEST SINCE 2018").width + 110 * U; bh = k(170, 158) * U
-    rrect(ctx, -bw / 2, -bh / 2, bw, bh, 34 * U); ctx.set_line_width(16 * U); rgba(ctx, LINE, 1); ctx.stroke_preserve(); rgba(ctx, CORAL, 1); ctx.fill()
-    ctx.restore()
-    ctx.save(); ctx.translate(W * 0.5, by); ctx.rotate(-0.035); ctx.translate(-W * 0.5, -by)
-    poster_text(ctx, "CLOSEST SINCE 2018", W * 0.5, by, k(104, 96) * U, WHITE, W * 0.86)
-    ctx.restore()
+        paint(ctx, load_img(V2 + "/key_open.png"), 0.5, 0.47, 1.06)        # la Lune descend un peu : visage entier dans le carré central
+        g = cairo.LinearGradient(0, H * 0.52, 0, H * 0.80); g.add_color_stop_rgba(0, 0, 0.01, 0.05, 0); g.add_color_stop_rgba(1, 0, 0.01, 0.05, 0.70)
+        ctx.rectangle(0, H * 0.52, W, H * 0.48); ctx.set_source(g); ctx.fill()
+        stext(ctx, "CHRISTMAS", W * 0.5, H * 0.612, 186 * U, WHITE, 1.0, W * 0.82, halo=1.4)
+        stext(ctx, "SUPERMOON", W * 0.5, H * 0.676, 204 * U, WARM, 1.0, W * 0.84, halo=1.4)
+        _band(ctx, "CLOSEST SINCE 2018", H * 0.748, 72 * U)
 
 # ---------------------------------------------------------------- bruitages (originaux : moteur + build/rw/sfx/*.wav)
 SFX_EXTRA = []
 MUSIC_DUCK = []
 def _f(name, t_, vol): SFX_EXTRA.append({"type": "file", "file": f"rw/sfx/{name}.wav", "t": max(0.0, t_), "vol": vol})
 def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t_), "vol": vol, **kw})
-_s("shimmer", 0.0, 0.55)
-for t_ in [t for t, _ in SHOTS[1:]]: _s("whoosh", t_ - 0.08, 0.24)
-_t0 = A(9) + 0.12; _dt = (A(10) + 0.55 - _t0) / (len(YEARS) - 1)
-for j_ in range(len(YEARS) - 1): _s("tick", _t0 + j_ * _dt, 0.28)
-_s("ding", A(10) + 0.60, 0.32)
-_f("pop", A(12), 0.40)
-_s("shimmer", A(23), 0.50)
-for j_ in range(6): _s("tick", A(26) + 0.15 + j_ * 0.16, 0.22)
-_s("ding", A(26) + 1.12, 0.35)
-_f("pop", A(37), 0.45); _f("pop", A(38), 0.35); _f("pop", A(39), 0.45)
-_f("pop", A(43) + 0.02, 0.40); _s("tick", A(44) + 0.05, 0.30); _s("tick", A(44) + 0.30, 0.30)
-_s("shimmer", A(45), 0.45)
-_s("shimmer", A(49), 0.40)
-_f("sleigh", A(53) - 0.05, 0.55)
-_s("tick", A(58) + 0.22, 0.45)
-_s("shimmer", A(59), 0.45)
+_s("shimmer", 0.0, 0.50)
+for t_, v_ in ((A(7), 0.20), (A(11), 0.26), (A(32), 0.22), (A(40), 0.14), (A(45), 0.22), (A(53), 0.20), (A(57), 0.12), (A(59), 0.20)):
+    _s("whoosh", t_ - 0.08, v_)
+_ys, _ye = A(9) - 0.08, A(10) + 0.45
+for j_ in range(8): _s("tick", _ys + (j_ + 0.5) * (_ye - _ys) / 8, 0.24)
+_s("ding", _ye + 0.02, 0.30)
+_s("shimmer", A(22) - 0.05, 0.45)
+for j_ in range(6): _s("tick", A(28) + 0.10 + j_ * 0.15, 0.20)
+_s("ding", A(28) + 1.02, 0.30)
+_f("pop", A(36) - 0.10, 0.22); _f("pop", A(40) - 0.05, 0.22)
+_s("shimmer", A(45), 0.35)
+_s("shimmer", A(50) - 0.05, 0.30)
+_f("sleigh", A(53) - 0.12, 0.55)
+_s("tick", NOSE_OFF, 0.45)
+_s("shimmer", A(59), 0.40)
 
 # ---------------------------------------------------------------- planches de référence pour Runway (images sans texte)
 def plate_open(ctx):

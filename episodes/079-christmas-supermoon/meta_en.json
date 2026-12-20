@@ -31,14 +31,27 @@
   "music": [
    "32cec70f-9f1d-4573-a38f-c76fcb432077 (original instrumental, 24 s)"
   ],
-  "key_open": "76e53001-b248-491e-9c6b-5b7b31f7bd9f",
-  "key_dusk": "111897b4-598d-45c3-8c34-509259708330",
-  "key_eve": "6b273bae-c1cb-45b0-af8e-2b556d1ed9f7",
-  "key_moon": "2290b11f-09c3-4f8b-850e-1ddf84753fe8",
-  "c_open": "4fe865c3-9bf6-490d-9e6b-4679542342ed",
-  "c_dusk": "274bfda4-fdba-4451-8820-ee7583c693b0",
-  "c_eve": "b74f4638-ba54-44ca-a19b-5171443cea27",
-  "c_moon": "536fcfc7-a963-4a14-b16c-29cf2e182ee4"
+  "v1 (dessins repeints, non publiée)": {
+   "key_open": "76e53001-b248-491e-9c6b-5b7b31f7bd9f",
+   "key_dusk": "111897b4-598d-45c3-8c34-509259708330",
+   "key_eve": "6b273bae-c1cb-45b0-af8e-2b556d1ed9f7",
+   "key_moon": "2290b11f-09c3-4f8b-850e-1ddf84753fe8",
+   "c_open": "4fe865c3-9bf6-490d-9e6b-4679542342ed",
+   "c_dusk": "274bfda4-fdba-4451-8820-ee7583c693b0",
+   "c_eve": "b74f4638-ba54-44ca-a19b-5171443cea27",
+   "c_moon": "536fcfc7-a963-4a14-b16c-29cf2e182ee4"
+  },
+  "v2_key_open": "69fb5187-4f3c-46c3-98b3-b3271f7f552c",
+  "v2_key_face": "287c2881-07d2-44b1-aad2-02efe6419a11",
+  "v2_key_dusk": "69a7b67a-4db1-4e88-aa4f-959e0f6e94f0",
+  "v2_key_eve": "2c8f14d7-7f4e-4e19-8de8-b835244df48a",
+  "v2_earth_sprite": "a216f63b-26df-4676-8554-dda962cbf20d",
+  "v2_moon_sprite": "bf783d9b-7abd-438e-9171-2c37c7f6ab79",
+  "v2_space": "76589670-b9fe-464d-88ae-414233783f4c",
+  "v2_c_open": "dec48067-b344-424a-aef5-684d02515d3e",
+  "v2_c_face": "5016cfe8-cc73-4e86-9b82-7e75846ec246",
+  "v2_c_dusk": "a4d0d5bd-246a-4527-b0c7-d443a6f79a0d (prompt de Nazik)",
+  "v2_c_eve": "8fa60b45-2686-4a9a-b00f-e8c867bc4e46"
  },
  "title": "Christmas Supermoon: Closest Since 2018",
  "short_title": "Christmas Supermoon: Closest Since 2018",
@@ -85,7 +98,7 @@
   "factora shorts",
   "factora science"
  ],
- "disclaimer": "Our original illustrations, animated with Runway (simplified diagram: the Moon's size and its oval orbit are exaggerated). Original music.",
+ "disclaimer": "Images and animation made with Runway, plus our own animated diagram (simplified: the Moon's size and its oval orbit are exaggerated). Original music.",
  "related": [
   "mLyvIsmmDYY",
   "dBl-sMY6TCo"
@@ -93,29 +106,29 @@
  "test": "lune-noel (sujet daté, recherche de 1 614 Shorts ; titre et accroche de Nazik : « This Christmas supermoon will be the closest full Moon since 2018. » ; 18–22 s ; sans écran de fin, boucle naturelle ; publication dès que prête)",
  "clips": [
   {
-   "name": "c_open",
-   "file": "c_open.mp4",
+   "name": "c2_open",
+   "file": "v2/c2_open_b.mp4",
    "from": 0.0,
    "to": 5.0,
    "dur": 5.0
   },
   {
-   "name": "c_dusk",
-   "file": "c_dusk.mp4",
+   "name": "c2_face",
+   "file": "v2/c2_face.mp4",
    "from": 0.0,
    "to": 5.0,
    "dur": 5.0
   },
   {
-   "name": "c_eve",
-   "file": "c_eve.mp4",
+   "name": "c2_dusk",
+   "file": "v2/c2_dusk_n.mp4",
    "from": 0.0,
    "to": 5.0,
    "dur": 5.0
   },
   {
-   "name": "c_moon",
-   "file": "c_moon.mp4",
+   "name": "c2_eve",
+   "file": "v2/c2_eve.mp4",
    "from": 0.0,
    "to": 5.0,
    "dur": 5.0
@@ -125,5 +138,11 @@
  "instagram_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on December 23 or 24. It still looks full on Christmas Eve.\n\nWhere will you watch it from? Drop your country 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#supermoon #christmasmoon #science #didyouknow #learnoninstagram",
  "facebook_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on December 23 or 24. It still looks full on Christmas Eve.\n\nWhere will you watch it from? Drop your country 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nCreated with AI tools. Synthetic voice.\n\n#supermoon #christmasmoon #fullmoon",
  "x_text": "This Christmas supermoon is the closest full Moon since 2018 🌕 Look low in the northeast after sunset on Dec 23 or 24. Where will you watch it from? #supermoon #ChristmasMoon",
- "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>"
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ]
 }

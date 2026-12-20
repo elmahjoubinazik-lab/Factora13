@@ -371,6 +371,10 @@ except Exception:
 CAP_Y = float(_cm.get("cap_y", 0.73 if VERT else 0.86)); CAP_CX = float(_cm.get("cap_cx", 0.5)); CAP_MAXW = float(_cm.get("cap_maxw", 0.88))
 CAP_SIZE = float(_cm.get("cap_size", 76 if VERT else 58)); CAP_WORDS = int(_cm.get("cap_words", 4 if VERT else 6)); CAP_CHARS = int(_cm.get("cap_chars", 99))
 
+# « cap_style » : "outline" (défaut, gros contour sombre) ou "soft" (montée en gamme 2026-12-20 : halo sombre diffus, contour fin,
+# police un cran plus légère ; « cap_font » pour la changer) ; « cap_hi » = couleur du mot prononcé [r, g, b] (défaut GOLD).
+CAP_STYLE = _cm.get("cap_style", "outline"); CAP_FONT = _cm.get("cap_font", "Inter ExtraBold")
+CAP_HI = tuple(_cm["cap_hi"]) if "cap_hi" in _cm else None
 CAP_REPL = _cm.get("cap_replace", {})   # ex. {"Saint": "St."} : la voix lit « Saint », le sous-titre écrit « St. » (ép. 044c)
 def chunks_words(sent):
     """Groupes de mots calés sur l'horodatage réel de chaque mot → [(début, fin, texte, [(début_mot, fin_mot)…])]."""
@@ -399,7 +403,7 @@ def chunks(sent):
     return out
 
 def cap_font(ctx, size):
-    ctx.select_font_face("Inter ExtraBold", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.select_font_face(CAP_FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     ctx.set_font_size(size)
 
 def draw_caption(ctx, s, k=1.0, act=None):
@@ -434,12 +438,20 @@ def draw_caption(ctx, s, k=1.0, act=None):
             on = (i == act)
             z = 1.0
             ctx.save(); ctx.translate(x + wd / 2, y - size * 0.35); ctx.scale(z, z); ctx.translate(-(x + wd / 2), -(y - size * 0.35))
-            # ombre portée douce
-            ctx.move_to(x + 4 * U, y + 6 * U); ctx.text_path(words[i]); ctx.set_source_rgba(0, 0, 0, 0.45); ctx.fill()
-            # contour épais
-            ctx.move_to(x, y); ctx.text_path(words[i])
-            ctx.set_source_rgba(0.01, 0.02, 0.06, 1); ctx.set_line_width(size * 0.16); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
-            rgba(ctx, GOLD if on else WHITE); ctx.fill()
+            if CAP_STYLE == "soft":
+                # halo sombre diffus (plusieurs passes larges et transparentes) + contour fin : lisible sans gros trait noir
+                for lw_, al_ in ((0.42, 0.07), (0.30, 0.10), (0.20, 0.14), (0.11, 0.22)):
+                    ctx.move_to(x, y + 3 * U); ctx.text_path(words[i])
+                    ctx.set_source_rgba(0.0, 0.01, 0.05, al_); ctx.set_line_width(size * lw_); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
+                ctx.move_to(x, y); ctx.text_path(words[i])
+                ctx.set_source_rgba(0.02, 0.03, 0.10, 0.55); ctx.set_line_width(size * 0.045); ctx.stroke_preserve()
+            else:
+                # ombre portée douce
+                ctx.move_to(x + 4 * U, y + 6 * U); ctx.text_path(words[i]); ctx.set_source_rgba(0, 0, 0, 0.45); ctx.fill()
+                # contour épais
+                ctx.move_to(x, y); ctx.text_path(words[i])
+                ctx.set_source_rgba(0.01, 0.02, 0.06, 1); ctx.set_line_width(size * 0.16); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke_preserve()
+            rgba(ctx, (CAP_HI or GOLD) if on else WHITE); ctx.fill()
             ctx.restore()
             x += wd + sp
 
