@@ -1,0 +1,8 @@
+[
+  {"scene": "hook", "text": ["This week's giant supermoon? Your pinky can cover it! Here's the trick."], "pause": -0.05},
+  {"scene": "arm", "text": ["When it rises, stretch your arm out, and your pinky tip hides the whole Moon."], "pause": -0.05},
+  {"scene": "high", "text": ["Later that night, when it's high in the sky, try again. It's the same size!"], "pause": -0.05},
+  {"scene": "brain", "text": ["So that giant Moon on the horizon is mostly a trick of your brain."], "pause": -0.05},
+  {"scene": "astro", "text": ["And scientists still can't fully explain it. Even astronauts in orbit see it!"], "pause": -0.05},
+  {"scene": "lesson", "text": ["Remember: Wednesday or Thursday at sunset, look northeast and try the pinky test!"]}
+]

@@ -120,7 +120,7 @@ Les vidéos sont en anglais : traduire le sujet en titre anglais accrocheur au m
 - [ ] [SHORT] Why does a spinning coin speed up before it stops? (quotidien/paradoxe — « Euler's disk » : la fréquence du bruit augmente quand l'angle diminue)
 - [ ] [SHORT] Why do onions make you cry? (corps — l'oignon coupé libère un gaz irritant (syn-propanethial-S-oxide) qui réagit avec les larmes ; astuce : oignon froid, couteau bien aiguisé)
 - [ ] [SHORT] Why do you get static shocks in winter? (quotidien — air sec : les charges ne s'écoulent plus ; quelques milliers de volts mais courant minuscule)
-- [ ] [SHORT] Why does the Moon look bigger near the horizon? (illusion — taille réelle identique, illusion lunaire, se vérifie en photo)
+- [x] [SHORT] Why does the Moon look bigger near the horizon? (illusion — taille réelle identique, illusion lunaire, se vérifie en photo) — 2026-12-20, ép. 080 « Your Pinky Can Cover the Supermoon »
 - [ ] [SHORT] Why does ice float when almost every solid sinks? (paradoxe — l'eau se dilate en gelant (~9 %) ; sinon les lacs gèleraient par le fond)
 - [ ] [SHORT] Why do your ears pop on a plane? (corps — trompe d'Eustache, différence de pression ; bâiller ou avaler)
 - [ ] [SHORT] Why is a bubble always round? (quotidien — tension de surface : la sphère enferme le plus de volume pour la plus petite surface)

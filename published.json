@@ -2280,6 +2280,26 @@
      "note": "1er Short entièrement en images Runway (style 3D) depuis les essais de novembre ; à revoir à ~3 h et ~24 h avant toute conclusion"
     }
    }
+  },
+  {
+   "episode": "080",
+   "topic": "Your Pinky Can Cover the Supermoon (illusion de la Lune : à bout de bras, le bout du petit doigt ≈ 1° cache la Lune ≈ 0,5°, basse comme haute ; la Lune géante à l'horizon est surtout une illusion du cerveau, sans explication scientifique définitive, vue aussi par les astronautes en orbite — NASA Science, NASA JPL, Universe Today ; essayer mercredi 23 ou jeudi 24 déc. 2026 au coucher du soleil, vers le nord-est) — Short seul ~26 s, DESSINS MAISON (sans image d'IA), proposé par Nazik après le démarrage lent de la 079 pour comparer les deux styles",
+   "dir": "episodes/080-pinky-supermoon",
+   "date": "2026-12-20",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livré à Nazik le 2026-12-20 (elle publie elle-même) ; version YouTube avec écran de fin, version TikTok / Instagram en boucle",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "test": "style-maison-vs-3d : dessins maison « montée en gamme » (titres stext à halo doux, sous-titres soft, Lune au visage discret aux yeux en amande, un seul personnage à visage) contre le rendu 3D Runway de la 079 ; même sujet de la semaine (superlune), angle différent (illusion de la Lune)",
+   "theme": "cosmic",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise, découpée aux silences, atempo 1.15",
+   "musique": "originale Runway eleven-music, −12 dB",
+   "titre": "Your Pinky Can Cover the Supermoon 🌕 (titre choisi par Nazik ; autres : The Giant Horizon Moon Is an Illusion 🌕, Even Astronauts See This Moon Illusion 🌕)",
+   "miniature": "verticale 9:16 (your-pinky-can-cover-the-supermoon-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg : image 1 (Lune géante derrière le village) + le petit doigt devant elle",
+   "end_card": "YouTube : écran de fin du moteur (2 s ; vidéo de 28,6 s). TikTok / Instagram : sans écran de fin, retour en zoom sur l'image 1 (26,6 s)"
   }
  ],
  "chaine_stats": [

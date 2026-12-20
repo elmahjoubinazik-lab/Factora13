@@ -1,0 +1,96 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "theme": "cosmic",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -12,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.15)",
+  "max_pause": 0.24
+ },
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "runway_tasks": {
+  "voice": [
+   "d88d630a-ff98-42d1-9dfc-72e1c1f77f4e (one take for the whole narration)"
+  ],
+  "music": [
+   "fb342ffe-6db7-41e9-8b3b-76bfc8d07aff (eleven-music-v2.5, 32 s, instrumental)"
+  ]
+ },
+ "title": "Your Pinky Can Cover the Supermoon 🌕",
+ "short_title": "Your Pinky Can Cover the Supermoon 🌕",
+ "title_options": [
+  "Your Pinky Can Cover the Supermoon 🌕",
+  "The Giant Horizon Moon Is an Illusion 🌕",
+  "Even Astronauts See This Moon Illusion 🌕"
+ ],
+ "seo_intro": "Why does the Moon look so big on the horizon? The pinky test for this week's supermoon.\nThe Moon illusion: a rising Moon looks huge, but hold your arm out and your pinky tip covers it, low on the horizon or high in the sky. Its size in the sky barely changes; the giant look is mostly in your brain, and scientists still debate exactly why (even astronauts in orbit see it).\nThis week's supermoon (December 23, 2026) really is the closest full Moon since 2018: look northeast at sunset on Wednesday or Thursday and try the pinky test.",
+ "sources_text": "NASA Science, \"The Moon Illusion: Why Does the Moon Look So Big Sometimes?\" (the size is the same in photos taken low and high with the same zoom; no settled scientific explanation; astronauts in orbit also see the illusion). NASA JPL, \"What's Up: April 2020\" (pilots and astronauts report the Moon illusion). Universe Today, \"Explaining the Moon Illusion\" (at arm's length, the full Moon is about the size of the tip of your pinky). Supermoon date and distance: Sky at Night Magazine (BBC) and Farmers' Almanac, checked by Factora with the open-source PyEphem library (full Moon 2026-12-24 01:28 UTC at 356,738 km, closest full Moon since 2018-01-02; moonrise toward the northeast).",
+ "lesson": "Wednesday or Thursday at sunset, look northeast and try the pinky test.",
+ "comment": "Try it Wednesday night: did your pinky cover the Moon? 🌕👇",
+ "hashtags": [
+  "#supermoon",
+  "#moonillusion",
+  "#fullmoon",
+  "#christmasmoon"
+ ],
+ "tags": [
+  "your pinky can cover the supermoon",
+  "moon illusion",
+  "pinky test moon",
+  "why does the moon look bigger on the horizon",
+  "why does the moon look so big",
+  "moon looks bigger near horizon",
+  "moon illusion explained",
+  "supermoon",
+  "supermoon 2026",
+  "christmas supermoon",
+  "christmas supermoon 2026",
+  "december full moon 2026",
+  "full moon december 23",
+  "closest full moon since 2018",
+  "cold moon 2026",
+  "supermoon tonight",
+  "moon facts",
+  "space facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "disclaimer": "Original illustrations (simplified: the arm, the hand and the Moon are drawn, not to scale). Synthetic voice. Original music.",
+ "related": [
+  "1Ib5KTL9bEI",
+  "mLyvIsmmDYY"
+ ],
+ "test": "style-maison-vs-3d (même semaine que le 079 en 3D Runway, qui démarrait à 3 vues en 33 min ; Short de secours en dessins maison, sujet différent : le test du petit doigt ; accroche A et titre 1 choisis par Nazik le 2026-12-20)",
+ "tiktok_text": "This week's giant supermoon? Your pinky can cover it 🌕 Stretch your arm out when it rises: your pinky tip hides the whole Moon. Try again when it's high in the sky: same size. The giant Moon on the horizon is mostly a trick of your brain, and even astronauts in orbit see it.\n\nTry it Wednesday or Thursday at sunset, looking northeast. Did your pinky cover it? 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#supermoon #moonillusion #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "This week's giant supermoon? Your pinky can cover it 🌕 Stretch your arm out when it rises: your pinky tip hides the whole Moon. Try again when it's high in the sky: same size. The giant Moon on the horizon is mostly a trick of your brain, and even astronauts in orbit see it.\n\nTry it Wednesday or Thursday at sunset, looking northeast. Did your pinky cover it? 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#supermoon #moonillusion #science #didyouknow #learnoninstagram",
+ "facebook_text": "This week's giant supermoon? Your pinky can cover it 🌕 Stretch your arm out when it rises: your pinky tip hides the whole Moon. Try again when it's high in the sky: same size. The giant Moon on the horizon is mostly a trick of your brain.\n\nTry it Wednesday or Thursday at sunset, looking northeast. Did your pinky cover it? 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#supermoon #moonillusion #fullmoon",
+ "x_text": "This week's giant supermoon? Your pinky can cover it 🌕 Hold your arm out when it rises, then again when it's high: same size. The huge horizon Moon is mostly in your head. #supermoon #MoonIllusion",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "versions": "YouTube : écran de fin du moteur (chouette, LIKE, SUBSCRIBE ; end_card true, 2 s). TikTok / Instagram : même montage avec end_card false (boucle naturelle vers l'image 1)."
+}
