@@ -2262,8 +2262,11 @@
    "titre": "Christmas Supermoon: Closest Since 2018 (titre validé par Nazik ; autres : This Christmas Moon Is the Closest Since 2018 🌕, Santa Won't Need Rudolph This Year 🌕)",
    "miniature": "verticale 9:16 (christmas-supermoon-closest-since-2018-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg, toutes deux sur l'image clé de l'ouverture",
    "visuels": "v2 : 4 images clés nano-banana-3 (2K, 9:16) dans le style de la référence de Nazik + 4 clips gen-4.5 5 s (crépuscule : prompt de Nazik mot pour mot ; autres : ses contraintes « Preserve the original character design and landscape. No morphing, no facial distortion, smooth natural movement. ») ; Terre, Lune, fond spatial et silhouette du traîneau générés sur fond transparent pour le schéma d'orbite et le passage du traîneau ; titres, compteurs et schéma animés par le moteur ; ≈ 458 crédits",
-   "end_card": "aucun (Nazik : pas d'écran de fin statique ; boucle naturelle sur l'image 1)",
-   "duree_s": 21.4,
+   "end_card": "YouTube : écran de fin du moteur ajouté à la demande de Nazik (chouette Factora, LIKE, SUBSCRIBE ; 2 s ; vidéo de 23,4 s). TikTok / Instagram : sans écran de fin, boucle naturelle sur l'image 1 (21,4 s).",
+   "duree_s": {
+    "youtube": 23.4,
+    "tiktok_instagram": 21.4
+   },
    "sous_titres": "cap_style « soft » (halo diffus, contour fin, mot actif en or chaud)"
   }
  ],

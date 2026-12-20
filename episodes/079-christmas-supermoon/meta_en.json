@@ -23,7 +23,7 @@
   "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.15)",
   "max_pause": 0.24
  },
- "end_card": false,
+ "end_card": true,
  "runway_tasks": {
   "voice": [
    "d0ebf0ad-23c6-4821-8f75-d894db390af8 (one take for the whole narration)"
@@ -144,5 +144,7 @@
   1.0,
   0.84,
   0.48
- ]
+ ],
+ "end_card_dur": 2.0,
+ "versions": "YouTube : écran de fin du moteur (chouette, LIKE, SUBSCRIBE ; end_card true, 2 s). TikTok / Instagram : même montage avec end_card false (boucle naturelle vers l'image 1)."
 }

@@ -2227,6 +2227,8 @@ def stext(ctx, s, x, y, size, col=WHITE, a=1.0, maxw=None, track=0.045, face="In
 WARM = (1.0, 0.84, 0.48)          # or chaud de la Lune (titres)
 ICE = (0.70, 0.90, 1.0)           # bleu glacier (2e ligne)
 P1, P2 = 0.115, 0.178             # lignes de titre (fractions de H), au-dessus des visages
+_EC_ON = _json.load(open(EP + "/meta_en.json", encoding="utf-8")).get("end_card", True)
+EC_T0 = (S1("where") + 0.15) if _EC_ON else None   # même instant que ENDCARD_T0 du moteur (version YouTube avec CTA)
 
 # ---- plan 1 (0 → « full ») : la caméra s'élève au-dessus des toits vers la Lune géante (image 1 = le fait en action)
 @smooth
@@ -2374,7 +2376,7 @@ def sh2_nose(ctx, T, lt, k):        # cadrage serré qui suit le renne de tête
 TEND = S1("where") + 0.6
 @smooth
 def sh2_loop(ctx, T, lt, k):
-    clipbg(ctx, "c2_open", TEND - T)
+    clipbg(ctx, "c2_open", globals().get("TOTAL", TEND) - T)
     snow(ctx, T, 0.30, 0.03)
 
 SHOTS = [
@@ -2438,8 +2440,9 @@ def titles(ctx, T):
     # la veille de Noël
     ttl("STILL 98% LIT", P1 + 0.01, 168, WARM, A(50) - 0.05, A(53) - 0.04)
     # l'enseignement, en grand, jusqu'à la fin (la vidéo reboucle ensuite sur l'image 1)
-    ttl("DEC 23 OR 24", P1, 176, WHITE, A(59) - 0.02, 1e9)
-    ttl("LOOK NORTHEAST", P2 + 0.012, 128, ICE, A(59) + 0.15, 1e9)
+    _lend = EC_T0 + 0.22 if EC_T0 else 1e9
+    ttl("DEC 23 OR 24", P1, 176, WHITE, A(59) - 0.02, _lend)
+    ttl("LOOK NORTHEAST", P2 + 0.012, 128, ICE, A(59) + 0.15, _lend)
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
@@ -2449,6 +2452,11 @@ def sc_all(ctx, t, d, sc):
     scrim(ctx, 0.25, 0.42)
     if _TAG[0]: tag(ctx, _TAG[0], 1.0)
     titles(ctx, T)
+    if EC_T0 and T > EC_T0:      # écran de fin (YouTube) : ombre douce derrière la chouette, pour ne pas la poser sur le visage de la Lune
+        ke = ease(clamp((T - EC_T0) / 0.35))
+        g = cairo.RadialGradient(W * 0.5, H * 0.28, 0, W * 0.5, H * 0.28, W * 0.52)
+        g.add_color_stop_rgba(0, 0.01, 0.01, 0.05, 0.62 * ke); g.add_color_stop_rgba(0.6, 0.01, 0.01, 0.05, 0.40 * ke); g.add_color_stop_rgba(1, 0.01, 0.01, 0.05, 0)
+        ctx.rectangle(0, 0, W, H); ctx.set_source(g); ctx.fill()
 
 SCN = ("hook", "orbit", "look", "eve", "where")
 def _mk(sc): return lambda ctx, t, d: sc_all(ctx, t, d, sc)
@@ -2507,6 +2515,8 @@ _s("shimmer", A(50) - 0.05, 0.30)
 _f("sleigh", A(53) - 0.12, 0.55)
 _s("tick", NOSE_OFF, 0.45)
 _s("shimmer", A(59), 0.40)
+if EC_T0:
+    _s("whoosh", EC_T0 - 0.05, 0.14); _f("pop", EC_T0 + 0.36, 0.24); _s("ding", EC_T0 + 0.72, 0.30)
 
 # ---------------------------------------------------------------- planches de référence pour Runway (images sans texte)
 def plate_open(ctx):
