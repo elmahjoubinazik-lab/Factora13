@@ -2204,7 +2204,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik, prévue le lundi 21 décembre à 18h30 New York = mardi 22 à 00h30 heure suisse)",
+   "status": "public (mis en ligne par Nazik vers minuit heure suisse dans la nuit du 19 au 20 décembre, ≈ 18h à New York le samedi 19 ; plus tôt que le lundi 21 prévu ; déduit du graphique Studio)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -2215,7 +2215,33 @@
    "titre": "Christmas Trees Once Wore Real Apples 🍎 (titre retenu par Nazik ; autres titres : Christmas Baubles Began as Apples 🍎, Christmas Ornaments Began as Apples 🍎)",
    "miniature": "v2 (Nazik, 2026-12-19, 9/10) : sans le bandeau « THE SURPRISING ORIGIN », pomme et boule agrandies, livrée en 9:16 seul (sans bandes latérales floutées) ; miniature YouTube 16:9 dessinée (christmas-trees-once-wore-real-apples-youtube-thumbnail.jpg) écartée : trop grande pour le cadre vertical du Short (Nazik, 2026-12-19) → remplacée par la miniature YouTube verticale christmas-trees-once-wore-real-apples-youtube-thumbnail-vertical.jpg (1080x1920, cover_yt, titre et personnages dans le carré central)",
    "duree_s": 34.1,
-   "duree_tiktok_s": 32.8
+   "duree_tiktok_s": 32.8,
+   "stats": {
+    "youtube_14h": {
+     "releve": "2026-12-20 13h59 (captures Studio envoyées par Nazik)",
+     "vues": 987,
+     "vs_habitude": "« comparable à vos résultats habituels (800–1 200 vues) » (Studio)",
+     "vues_engagees": 601,
+     "ont_continue": 59.1,
+     "ont_balaye": 40.9,
+     "abonnes": 3,
+     "sources_pct": {
+      "flux_shorts": 95.8,
+      "recherche_youtube": 3.6,
+      "navigation": 0.2,
+      "autres_fonctionnalites": 0.2,
+      "autre": 0.2
+     },
+     "termes_recherche_pct_de_la_recherche": {
+      "no signal": 8.8,
+      "lady gaga": 5.9,
+      "ai fruit story": 2.9
+     },
+     "courbe": "≈ 950 vues dans la 1re heure environ, puis palier presque plat pendant 13 h (plafond habituel ≈ 1 000)",
+     "retention": "pas encore disponible (traitement jusqu'à 2 jours)",
+     "note": "3e Short de Noël mis en ligne en ≈ 15 h (076 vers 9h40, 077 en soirée, 078 vers minuit) ; meilleur ratio abonnés/vues des Shorts récents relevés (3 pour 987)"
+    }
+   }
   }
  ],
  "chaine_stats": [
