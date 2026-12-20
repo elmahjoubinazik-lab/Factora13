@@ -2267,7 +2267,19 @@
     "youtube": 23.4,
     "tiktok_instagram": 21.4
    },
-   "sous_titres": "cap_style « soft » (halo diffus, contour fin, mot actif en or chaud)"
+   "sous_titres": "cap_style « soft » (halo diffus, contour fin, mot actif en or chaud)",
+   "stats": {
+    "youtube_33min": {
+     "releve": "2026-12-20 vers 16h25 heure suisse (capture Studio envoyée par Nazik)",
+     "vues": 3,
+     "note_vues": "les 3 vues sont celles de Nazik",
+     "jaime": 1,
+     "commentaires": 1,
+     "classement": "9 sur 10",
+     "comparaison": "073 : 227 vues à 27 min ; 074 : 519 à 38 min ; mais 059 (chien) : 1 vue à 25 min puis 1 200 à 10 h",
+     "note": "1er Short entièrement en images Runway (style 3D) depuis les essais de novembre ; à revoir à ~3 h et ~24 h avant toute conclusion"
+    }
+   }
   }
  ],
  "chaine_stats": [
