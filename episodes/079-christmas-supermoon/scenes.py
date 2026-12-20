@@ -2472,13 +2472,13 @@ def _band(ctx, s, y, size):
 
 def _cover(ctx, safe):
     if not safe:
-        paint(ctx, load_img(V2 + "/key_open.png"), 0.5, 0.5, 1.0)
-        scrim(ctx, 0.30, 0.55)
+        paint(ctx, load_img(V2 + "/key_open.png"), 0.5, 0.0, 1.16)          # image descendue : titre dans la zone sûre 3:4 des grilles (14–86 % de H)
+        scrim(ctx, 0.34, 0.55)
         g = cairo.LinearGradient(0, H * 0.66, 0, H); g.add_color_stop_rgba(0, 0, 0.01, 0.05, 0); g.add_color_stop_rgba(1, 0, 0.01, 0.05, 0.55)
         ctx.rectangle(0, H * 0.66, W, H * 0.34); ctx.set_source(g); ctx.fill()
-        stext(ctx, "CHRISTMAS", W * 0.5, H * 0.098, 196 * U, WHITE, 1.0, W * 0.84, halo=1.3)
-        stext(ctx, "SUPERMOON", W * 0.5, H * 0.170, 214 * U, WARM, 1.0, W * 0.86, halo=1.3)
-        _band(ctx, "CLOSEST SINCE 2018", H * 0.815, 76 * U)
+        stext(ctx, "CHRISTMAS", W * 0.5, H * 0.178, 182 * U, WHITE, 1.0, W * 0.80, halo=1.3)
+        stext(ctx, "SUPERMOON", W * 0.5, H * 0.246, 200 * U, WARM, 1.0, W * 0.82, halo=1.3)
+        _band(ctx, "CLOSEST SINCE 2018", H * 0.805, 76 * U)
     else:
         paint(ctx, load_img(V2 + "/key_open.png"), 0.5, 0.47, 1.06)        # la Lune descend un peu : visage entier dans le carré central
         g = cairo.LinearGradient(0, H * 0.52, 0, H * 0.80); g.add_color_stop_rgba(0, 0, 0.01, 0.05, 0); g.add_color_stop_rgba(1, 0, 0.01, 0.05, 0.70)
