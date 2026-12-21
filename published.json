@@ -2285,6 +2285,11 @@
      "jaime": 1,
      "commentaires": 1,
      "note": "toujours 3 vues (celles de Nazik) après 2 h 37 : la vidéo n'a quasiment pas été proposée ; comparaison avec la 080 en dessins maison mise en ligne le même jour"
+    },
+    "~32h (API 2026-12-21 23h30)": {
+     "vues": 6,
+     "likes": 1,
+     "commentaires": 1
     }
    }
   },
@@ -2295,7 +2300,7 @@
    "date": "2026-12-20",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "1eNVjIarzNQ",
    "status": "public (mis en ligne par Nazik le 2026-12-20 vers 18h00 heure suisse)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
@@ -2314,6 +2319,11 @@
      "jaime": 0,
      "commentaires": 0,
      "note": "démarrage normal (073 : 227 vues à 27 min ; 074 : 519 à 38 min) alors que la 079 (images Runway) en est à 3 vues après 2 h 37"
+    },
+    "~30h (API 2026-12-21 23h30)": {
+     "vues": 886,
+     "likes": 11,
+     "commentaires": 0
     }
    }
   },
@@ -2323,9 +2333,9 @@
    "dir": "episodes/081-full-moon",
    "date": "2026-12-20",
    "format": "long",
-   "long_id": null,
+   "long_id": "BiTTulKTv10",
    "short_id": null,
-   "status": "livré à Nazik le 2026-12-20 (elle publie elle-même : mar. 22 déc. 18 h 30 New York = mer. 23, 00 h 30 en Suisse)",
+   "status": "public (mis en ligne par Nazik le lun. 2026-12-21 à 19:18 UTC = 14 h 18 New York, 20 h 18 en Suisse ; miniature B « STEALING YOUR SLEEP? »)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -2333,7 +2343,15 @@
    "voix": "Matilda (ElevenLabs) via Runway eleven_v4, 4 prises continues découpées aux silences",
    "musique": "originale Runway eleven-music, en boucle avec fondus, −16 dB",
    "titre": "What the Full Moon Really Does to You (Science vs. Myth) 🌕 (accroche A et titre 1 validés par Nazik ; autres : Full Moon Myths vs. Science: Sleep, Tides, Lions & More 🌕 ; Why the Full Moon Is Brighter Than It Should Be 🌕)",
-   "a_faire_a_la_publication": "relier le Short 080 à cette vidéo longue (Studio → Short 080 → « Vidéo associée ») ; écran de fin sur les 7 dernières secondes (fin muette prévue) ; épingler le commentaire"
+   "a_faire_a_la_publication": "relier le Short 080 à cette vidéo longue (Studio → Short 080 → « Vidéo associée ») ; écran de fin sur les 7 dernières secondes (fin muette prévue) ; épingler le commentaire",
+   "stats": {
+    "~3h10 (Studio + API 2026-12-21 23h30)": {
+     "vues": 0,
+     "ctr_miniature": "0,0 %",
+     "classement": "5 sur 10",
+     "note": "en ligne avec les 15 vidéos longues précédentes de la chaîne (1 à 18 vues chacune au total) : pas encore de public de vidéos longues"
+    }
+   }
   }
  ],
  "chaine_stats": [
