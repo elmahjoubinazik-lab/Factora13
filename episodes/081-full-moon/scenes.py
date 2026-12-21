@@ -4730,9 +4730,13 @@ def thumbnail(c):
     g = cairo.LinearGradient(0, 0, W * 0.62, 0); g.add_color_stop_rgba(0, 0.0, 0.01, 0.06, 0.78); g.add_color_stop_rgba(1, 0.0, 0.01, 0.06, 0.0)
     c.rectangle(0, 0, W * 0.62, H); c.set_source(g); c.fill()
     x0 = W * 0.27
-    stext(c, "FULL MOON", x0, H * 0.22, 128 * U, WARM, 1.0, W * 0.50, halo=1.3)
-    stext(c, "vs", x0, H * 0.37, 72 * U, WHITE, 1.0, halo=1.2)
-    stext(c, "YOUR SLEEP", x0, H * 0.52, 120 * U, WHITE, 1.0, W * 0.50, halo=1.3)
+    if __import__("os").environ.get("THUMB81") == "b":                          # variante B (test A/B dans Studio)
+        stext(c, "STEALING", x0, H * 0.25, 132 * U, WARM, 1.0, W * 0.50, halo=1.3)
+        stext(c, "YOUR SLEEP?", x0, H * 0.47, 120 * U, WHITE, 1.0, W * 0.50, halo=1.3)
+    else:
+        stext(c, "FULL MOON", x0, H * 0.22, 128 * U, WARM, 1.0, W * 0.50, halo=1.3)
+        stext(c, "vs", x0, H * 0.37, 72 * U, WHITE, 1.0, halo=1.2)
+        stext(c, "YOUR SLEEP", x0, H * 0.52, 120 * U, WHITE, 1.0, W * 0.50, halo=1.3)
     bx, by, bw, bh = W * 0.27, H * 0.79, 380 * U, 150 * U                     # le réveil : gros chiffres rouges
     glow(c, bx, by, 300 * U, (1.0, 0.20, 0.20), 0.40)
     for sg in (-1, 1):
