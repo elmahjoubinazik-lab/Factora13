@@ -1,0 +1,93 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "theme": "hygiene",
+ "music_file": "rw/music.mp3",
+ "music_gain_db": -12,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.15)",
+  "max_pause": 0.24
+ },
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "runway_tasks": {
+  "voice": [
+   "622ae942-c727-48df-a374-daf6782e52ca (one take for the whole narration)"
+  ],
+  "music": [
+   "9606981d-3c8e-41b4-8998-c621b65153d2 (eleven-music-v2.5, 33 s, instrumental)"
+  ]
+ },
+ "title": "Outside Clothes on Your Bed: The Truth 🛏️",
+ "short_title": "Outside Clothes on Your Bed: The Truth 🛏️",
+ "title_options": [
+  "Outside Clothes on Your Bed: The Truth 🛏️",
+  "Your Jeans Bring the Bus Seat to Bed 🛏️",
+  "Outside Clothes Can Carry Smoke 😳"
+ ],
+ "seo_intro": "Is it bad to sit on your bed in outside clothes? Here's what science says about the outside clothes on the bed debate.\nYour outside clothes pick up germs from bus seats and handrails (a London study found bacteria on 95% of the touch surfaces it tested), pollen, dust and even smoke chemicals. Most of those germs are harmless, but the pollen and dust end up on your sheets and pillow, right where your face sleeps. The simple fix: change before bed.",
+ "sources_text": "Otter J.A. & French G.L. (2009), Letters in Applied Microbiology 49(6): 803–805, \"Bacterial contamination on touch surfaces in the public transport system and in public areas of a hospital in London\" (bacteria cultured from 95% of 118 hand-touch sites in buses, trains, stations, hotels and hospital public areas; no MRSA found). Mayo Clinic, \"Seasonal allergies: Nip them in the bud\" (remove clothes you've worn outside and shower to rinse pollen from your skin and hair). Sheu R. et al. (2020), Science Advances 6(10): eaay4109, \"Human transport of thirdhand tobacco smoke: A prominent source of hazardous air pollutants into indoor nonsmoking environments\" (Yale; smoke compounds carried into a nonsmoking movie theater on people's clothing and bodies).",
+ "lesson": "Change before bed.",
+ "comment": "Be honest: team pajamas or team jeans on the bed? 🛏️👇",
+ "hashtags": [
+  "#outsideclothes",
+  "#bedroomrules",
+  "#germs",
+  "#hygiene"
+ ],
+ "tags": [
+  "outside clothes on bed",
+  "outside clothes on the bed",
+  "is it bad to sit on your bed in outside clothes",
+  "outside clothes debate",
+  "no outside clothes on the bed",
+  "outside clothes germs",
+  "why you shouldn't sit on your bed in outside clothes",
+  "outside clothes vs inside clothes",
+  "germs on clothes",
+  "pollen on clothes",
+  "bus seat germs",
+  "how dirty are your clothes",
+  "bed hygiene",
+  "change before bed",
+  "hygiene facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "disclaimer": "Original illustrations (simplified: germs, pollen and smoke particles are drawn, not to scale). Synthetic voice. Original music.",
+ "related": [
+  "IATWgUI5HzY",
+  "WxC6F5E0vAU",
+  "EuuyAoUPAcg"
+ ],
+ "inspiration": "Sujet suggéré par Nazik à partir d'un TikTok en français d'un autre créateur (non repris : texte, dessins, structure et faits refaits et vérifiés par Factora).",
+ "tiktok_text": "Do you wear outside clothes on your bed? 🛏️ Here's what science says. Your jeans and jacket pick up germs from bus seats and handrails (a London study found bacteria on 95% of the touch surfaces it tested), plus pollen, dust and even smoke chemicals that cling to fabric. Most of those germs are harmless, but the pollen and dust end up on your pillow, right where your face sleeps. So remember: change before bed.\n\nTeam pajamas or team jeans? Tell me below 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#outsideclothes #bedroomrules #sciencetok #didyouknow #learnontiktok #factora",
+ "instagram_text": "Do you wear outside clothes on your bed? 🛏️ Here's what science says. Your jeans and jacket pick up germs from bus seats and handrails (a London study found bacteria on 95% of the touch surfaces it tested), plus pollen, dust and even smoke chemicals that cling to fabric. Most of those germs are harmless, but the pollen and dust end up on your pillow, right where your face sleeps. So remember: change before bed.\n\nTeam pajamas or team jeans? Tell me below 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#outsideclothes #bedroomrules #science #didyouknow #learnoninstagram",
+ "facebook_text": "Do you wear outside clothes on your bed? 🛏️ Here's what science says. Your jeans and jacket pick up germs from bus seats and handrails (a London study found bacteria on 95% of the touch surfaces it tested), plus pollen, dust and even smoke chemicals that cling to fabric. Most of those germs are harmless, but the pollen and dust end up on your pillow, right where your face sleeps. So remember: change before bed.\n\nTeam pajamas or team jeans? Tell me below 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#outsideclothes #bedroomrules #hygiene",
+ "x_text": "Do you wear outside clothes on your bed? 🛏️ Your jeans carry bus-seat bacteria, pollen, dust and even smoke chemicals. Most germs are harmless, but the pollen ends up on your pillow. Team pajamas or team jeans? #outsideclothes #hygiene",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>"
+}

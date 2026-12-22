@@ -1896,8 +1896,8 @@
    "date": "2026-12-13",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "short_id": "WxC6F5E0vAU",
+   "status": "public (mis en ligne par Nazik ; publiée le 2026-12-13T23:01:28Z, id vérifié par l'API le 2026-12-22)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -1941,8 +1941,8 @@
    "date": "2026-12-13",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "short_id": "IATWgUI5HzY",
+   "status": "public (mis en ligne par Nazik ; publiée le 2026-12-14T23:06:10Z, id vérifié par l'API le 2026-12-22)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -2352,6 +2352,25 @@
      "note": "en ligne avec les 15 vidéos longues précédentes de la chaîne (1 à 18 vues chacune au total) : pas encore de public de vidéos longues"
     }
    }
+  },
+  {
+   "episode": "082",
+   "topic": "Outside Clothes on Your Bed: The Truth (les vêtements du dehors ramènent sur le lit des bactéries des sièges et barres de bus — Otter & French 2009 : bactéries sur 95 % de 118 surfaces touchées à Londres, sans SARM —, du pollen — Mayo Clinic — et des composés de fumée de tabac — Sheu et al. 2020, Science Advances ; la plupart des germes sont inoffensifs, mais pollen et poussière finissent sur l'oreiller ; leçon : « Change before bed ») — Short seul ~27,6 s, DESSINS MAISON, sujet suggéré par Nazik d'après un TikTok d'un autre créateur (refait de zéro, rien de repris)",
+   "dir": "episodes/082-outside-clothes-bed",
+   "date": "2026-12-22",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "thumbnail_set": null,
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "theme": "hygiene",
+   "voix": "Jessica (ElevenLabs) via Runway eleven_v4, une seule prise, découpée aux silences, atempo 1.15",
+   "musique": "originale Runway eleven-music, −12 dB",
+   "titre": "Outside Clothes on Your Bed: The Truth 🛏️ (accroche et titre choisis par Nazik ; autres : Your Jeans Bring the Bus Seat to Bed 🛏️, Outside Clothes Can Carry Smoke 😳)",
+   "miniature": "verticale 9:16 (outside-clothes-on-your-bed-the-truth-youtube-thumbnail-vertical.jpg, cover_yt) + affiche short_cover.jpg : image 1 (vue du dessus, le personnage en veste et jean sur le lit, germes, pollen et poussière autour) + « OUTSIDE CLOTHES ON YOUR BED? »",
+   "end_card": "YouTube : écran de fin du moteur (2 s ; vidéo de 27,6 s). TikTok / Instagram : sans écran de fin, fin sur le lit propre en pyjama, même cadre que l'image 1 (25,6 s)"
   }
  ],
  "chaine_stats": [
