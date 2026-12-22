@@ -2360,8 +2360,8 @@
    "date": "2026-12-22",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "short_id": "OgMuiogXE6I",
+   "status": "public (mis en ligne par Nazik le 2026-12-22 à 09:25 UTC = 10 h 25 en Suisse, 4 h 25 New York ; titre choisi par Nazik à la publication : « Never Wear Outside Clothes on Your Bed? 🛏️ » ; langue du titre fr-FR, audio en)",
    "thumbnail_set": null,
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
@@ -2382,6 +2382,17 @@
      "enregistrements": 0,
      "abonnes_gagnes": 0,
      "note": "version TikTok/IG de 25,6 s → ≈ 39 % regardé en moyenne ; 1,43 vue par spectateur"
+    },
+    "YouTube ~79 min (Studio, capture de Nazik 11 h 45)": {
+     "vues_engagees": 554,
+     "ont_continue_de_regarder": "54,4 %",
+     "ont_balaye": "45,6 %",
+     "courbe": "montée régulière, pas encore de plateau"
+    },
+    "YouTube (API 2026-12-22, peu après)": {
+     "vues": 770,
+     "likes": 16,
+     "commentaires": 1
     }
    }
   }
