@@ -1,0 +1,8 @@
+[
+  {"scene": "hook", "text": ["Reindeer eyes change color for winter: gold in summer, deep blue at Christmas! Here's why."], "pause": -0.05},
+  {"scene": "summer", "text": ["It starts in the Arctic summer, when the sun never sets, and the mirror at the back of their eyes shines gold."], "pause": -0.05},
+  {"scene": "winter", "text": ["Then winter brings weeks of darkness, and that mirror slowly turns deep blue."], "pause": -0.05},
+  {"scene": "see", "text": ["So less light escapes their eyes, and scientists think that helps reindeer see in the dark."], "pause": -0.05},
+  {"scene": "lesson", "text": ["Remember: blue eyes for the long polar night."], "pause": -0.05},
+  {"scene": "merry", "text": ["Merry Christmas from Factora!"]}
+]

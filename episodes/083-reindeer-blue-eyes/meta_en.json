@@ -1,0 +1,90 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "music_file": "rw/music.wav",
+ "music_gain_db": -9,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.12)",
+  "max_pause": 0.24
+ },
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "theme": "animal_mysteries",
+ "runway_tasks": {
+  "voice": [
+   "05cd6b89-4109-460b-969e-4ec518ecfdd6 (one take for the whole narration)"
+  ]
+ },
+ "title": "Reindeer Eyes Turn Blue for Winter 🦌",
+ "short_title": "Reindeer Eyes Turn Blue for Winter 🦌",
+ "title_options": [
+  "Reindeer Eyes Turn Blue for Winter 🦌",
+  "Reindeer Eyes Turn Blue at Christmas 🦌",
+  "Reindeer Have Gold Eyes in Summer 😳"
+ ],
+ "seo_intro": "Why do reindeer eyes change color in winter? Arctic reindeer eyes shine gold in summer and turn deep blue in winter.\nThe mirror at the back of a reindeer's eye (the tapetum lucidum) changes color with the seasons: in the long polar night it turns blue and lets less light escape, which scientists think helps reindeer see in the dark.",
+ "lesson": "Gold in summer, blue in winter.",
+ "comment": "Gold summer eyes or blue winter eyes: which would you pick? Merry Christmas from Factora! 🦌🎄👇",
+ "hashtags": [
+  "#reindeer",
+  "#christmas",
+  "#animalfacts",
+  "#arctic"
+ ],
+ "tags": [
+  "reindeer eyes",
+  "reindeer eyes change color",
+  "reindeer eyes turn blue in winter",
+  "why do reindeer eyes change color",
+  "reindeer blue eyes",
+  "reindeer gold eyes summer",
+  "reindeer eyes winter",
+  "tapetum lucidum",
+  "reindeer facts",
+  "christmas reindeer facts",
+  "arctic reindeer",
+  "polar night",
+  "how reindeer see in the dark",
+  "animal eyes",
+  "christmas facts",
+  "animal facts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora science"
+ ],
+ "sources_text": "Stokkan K.-A. et al. (2013), Proceedings of the Royal Society B 280(1773): 20132451, \"Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer\" (the tapetum lucidum is golden in summer, reflecting most light back through the retina, and deep blue in winter, with less light reflected out of the eye; retinal sensitivity is higher in winter; the change comes from the spacing of collagen fibers). Fosbury R.A.E. & Jeffery G. (2022), Proceedings of the Royal Society B (the tapetum shifts from gold-turquoise in summer to deep blue in winter, matching the blue Arctic twilight), and UCL News, \"How reindeer eyes transform in winter to give them twilight vision\" (2022). National Geographic, \"Why are reindeer eyes golden in summer but blue in winter?\" (2013).",
+ "disclaimer": "Original illustrations (simplified diagram of the eye, not to scale). Synthetic voice. Music: original arrangement of the traditional English carol \"We Wish You a Merry Christmas\" (public domain).",
+ "music_note": "Original arrangement of 'We Wish You a Merry Christmas' (traditional English carol, public domain), written as MIDI in carol.py (celesta, glockenspiel, harp, strings, pizzicato, flute, sleigh bells; 3/4, 129 bpm, G major) and played with the FluidR3_GM soundfont (MIT license) via FluidSynth; no existing recording used.",
+ "related": [
+  "BiTTulKTv10",
+  "1eNVjIarzNQ"
+ ],
+ "tiktok_text": "Reindeer eyes change color for winter 🦌 Gold in summer, deep blue at Christmas. Here's why: in the Arctic summer the sun never sets, and the mirror at the back of their eyes (the tapetum lucidum) shines gold. Then winter brings weeks of darkness, and that mirror slowly turns deep blue. So less light escapes their eyes, and scientists think that helps reindeer see in the dark.\n\nRemember: gold in summer, blue in winter. Merry Christmas from Factora! 🎄\n\nSend this to someone who loves reindeer 👇\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\nMusic: original arrangement of \"We Wish You a Merry Christmas\" (traditional, public domain).\n\n#sciencetok #didyouknow #learnontiktok #factora #reindeer #christmas",
+ "instagram_text": "Reindeer eyes change color for winter 🦌 Gold in summer, deep blue at Christmas. Here's why: in the Arctic summer the sun never sets, and the mirror at the back of their eyes (the tapetum lucidum) shines gold. Then winter brings weeks of darkness, and that mirror slowly turns deep blue. So less light escapes their eyes, and scientists think that helps reindeer see in the dark.\n\nRemember: gold in summer, blue in winter. Merry Christmas from Factora! 🎄\n\nSend this to someone who loves reindeer 👇\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\nMusic: original arrangement of \"We Wish You a Merry Christmas\" (traditional, public domain).\n\n#science #didyouknow #learnoninstagram #factora #reindeer #christmas",
+ "facebook_text": "Reindeer eyes change color for winter 🦌 Gold in summer, deep blue at Christmas. Here's why: in the Arctic summer the sun never sets, and the mirror at the back of their eyes (the tapetum lucidum) shines gold. Then winter brings weeks of darkness, and that mirror slowly turns deep blue. So less light escapes their eyes, and scientists think that helps reindeer see in the dark.\n\nRemember: gold in summer, blue in winter. Merry Christmas from Factora! 🎄\n\nSend this to someone who loves reindeer 👇\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\nMusic: original arrangement of \"We Wish You a Merry Christmas\" (traditional, public domain).\n\n#reindeer #christmas #animalfacts",
+ "x_text": "Reindeer eyes change color for winter 🦌\n\nGold in summer, deep blue at Christmas: in the long polar night the mirror at the back of their eyes turns blue, and less light escapes.\n\nMerry Christmas! #reindeer #christmas",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>"
+}

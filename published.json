@@ -2416,6 +2416,29 @@
      "commentaires": 1
     }
    }
+  },
+  {
+   "episode": "083",
+   "topic": "Reindeer Eyes Turn Blue for Winter (sujet de Noël : le tapetum lucidum des rennes arctiques est doré en été et bleu profond en hiver, moins de lumière ressort de l'œil ; Stokkan et al. 2013, Proc. R. Soc. B ; Fosbury & Jeffery 2022) — Short seul ~28 s, dessins maison, fin « Merry Christmas from Factora! » avec la chouette au bonnet de Père Noël",
+   "dir": "episodes/083-reindeer-blue-eyes",
+   "date": "2026-12-24",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "theme": "animal_mysteries",
+   "title_options": [
+    "Reindeer Eyes Turn Blue for Winter 🦌",
+    "Reindeer Eyes Turn Blue at Christmas 🦌",
+    "Reindeer Have Gold Eyes in Summer 😳"
+   ],
+   "test": "noel-yeux-renne (option A choisie par Nazik : accroche « Reindeer eyes change color for winter… Here's why. », titre 1)",
+   "sujet_valide": "recherche YouTube : qD6_06YncS8 4,3 M vues ; Hv1VQuRWmq8 48 k ; pntM4vsKENE 30,8 k ; MeBxNmsN5JU 20,4 k (≥ 3 Shorts anglais > 20 000 vues)",
+   "voix": "Jessica (ElevenLabs via Runway eleven_v4), une seule prise, découpée aux silences",
+   "musique": "arrangement ORIGINAL de « We Wish You a Merry Christmas » (chant traditionnel anglais, domaine public), partition MIDI (carol.py) jouée avec FluidR3_GM (FluidSynth), −9 dB sous la voix ; risque de réclamation Content ID abusive signalé à Nazik (contestable)",
+   "fichiers": "build/reindeer-eyes-turn-blue-for-winter.mp4 (YouTube, 28,4 s, écran de fin), build/reindeer-eyes-turn-blue-for-winter-youtube-thumbnail-vertical.jpg, build/reindeer-eyes-turn-blue-for-winter-tiktok-instagram.mp4 (26,4 s, sans écran de fin), build/short_cover.jpg",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
   }
  ],
  "chaine_stats": [
