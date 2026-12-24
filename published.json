@@ -2425,7 +2425,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; mise en ligne par Nazik)",
+   "status": "public (mis en ligne par Nazik le 2026-12-24, ≈ 76 min avant la capture de 16 h 02 (heure de son téléphone), donc vers 14 h 45 ≈ 8 h 45 à New York)",
    "theme": "animal_mysteries",
    "title_options": [
     "Reindeer Eyes Turn Blue for Winter 🦌",
@@ -2438,7 +2438,22 @@
    "musique": "arrangement ORIGINAL de « We Wish You a Merry Christmas » (chant traditionnel anglais, domaine public), partition MIDI (carol.py) jouée avec FluidR3_GM (FluidSynth), −9 dB sous la voix ; risque de réclamation Content ID abusive signalé à Nazik (contestable)",
    "fichiers": "build/reindeer-eyes-turn-blue-for-winter.mp4 (YouTube, 28,4 s, écran de fin), build/reindeer-eyes-turn-blue-for-winter-youtube-thumbnail-vertical.jpg, build/reindeer-eyes-turn-blue-for-winter-tiktok-instagram.mp4 (26,4 s, sans écran de fin), build/short_cover.jpg",
    "tiktok": "manuel (Nazik)",
-   "instagram": "manuel (Nazik)"
+   "instagram": "manuel (Nazik)",
+   "stats": {
+    "youtube_76-81min": {
+     "releve": "2026-12-24 16h02 et 16h08 (captures Studio envoyées par Nazik)",
+     "vues": 1000,
+     "vues_temps_reel_48h": 1029,
+     "vs_habitude": "+159 ; « Bravo ! Les vues sont supérieures de 18 % et les spectateurs ont moins balayé l'écran. » (Studio)",
+     "abonnes": 3,
+     "vues_engagees": "≈ 760 à 81 min (graphique)",
+     "ont_continue": 73.5,
+     "ont_balaye": 26.5,
+     "courbe": "montée régulière et presque linéaire jusqu'à 76–81 min, pas encore de palier (076 avait plafonné vers 1 250 vues après ≈ 80 min)",
+     "retention": "pas encore disponible (traitement jusqu'à 2 jours)",
+     "note": "meilleur « ont continué de regarder » relevé sur un Short diffusé dans le flux (078 : 59,1 % ; 082 : 54,4 % ; 050 : 63,8 % ; le 78,6 % de la 056 portait sur 23 vues engagées venues surtout de la recherche) ; hypothèse à tester : l'image 1 montre le fait lui-même (un œil doré, un œil bleu) avec 2 mots à l'écran, puis l'hiver balaie l'image avant 1 s"
+    }
+   }
   }
  ],
  "chaine_stats": [
