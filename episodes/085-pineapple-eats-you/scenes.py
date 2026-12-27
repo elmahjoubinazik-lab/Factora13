@@ -1998,18 +1998,21 @@ def face84(ctx, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None):
     ctx.new_path(); ell(ctx, 0.05, -0.55, 0.95, 0.30); rgba(ctx, SK_D, 0.28); ctx.fill()                  # ombre sous la frange
     ctx.new_path(); ell(ctx, 0.0, 0.98, 0.60, 0.16); rgba(ctx, SK_D, 0.35); ctx.fill(); ctx.restore()     # menton
     BR = {"calm": (-0.24, -0.29), "happy": (-0.27, -0.31), "worry": (-0.22, -0.41), "shock": (-0.37, -0.43),
-          "focus": (-0.32, -0.22), "brow": (-0.24, -0.29), "daze": (-0.25, -0.30)}
+          "focus": (-0.32, -0.22), "brow": (-0.24, -0.29), "daze": (-0.25, -0.30), "pain": (-0.16, -0.52)}
     for sgn in (-1, 1):                                                                       # sourcils
         yo, yi = BR.get(expr, BR["calm"])
         if expr == "brow" and sgn < 0: yo, yi = -0.42, -0.40
         ctx.new_path(); ctx.move_to(sgn * 0.54, yo); ctx.curve_to(sgn * 0.44, yo - 0.08, sgn * 0.28, yi - 0.03, sgn * 0.17, yi)
         ink(ctx, 0.075, 0.95, HR_D)
+    if expr == "pain":                                                                    # plis de douleur entre les sourcils
+        for sgn in (-1, 1):
+            ctx.new_path(); ctx.move_to(sgn * 0.075, -0.47); ctx.curve_to(sgn * 0.045, -0.41, sgn * 0.05, -0.36, sgn * 0.08, -0.31); ink(ctx, 0.028, 0.55, SK_D)
     lid = 0.10 if expr == "focus" else 0.0
     for sgn in (-1, 1):                                                                       # yeux en amande
         ex = sgn * 0.35
         if eyes == "squeeze":                                                             # yeux plissés (ça pique !)
             ctx.new_path(); ctx.move_to(sgn * 0.55, -0.02); ctx.curve_to(sgn * 0.40, 0.02, sgn * 0.28, 0.06, sgn * 0.18, 0.10)
-            ctx.curve_to(sgn * 0.28, 0.13, sgn * 0.40, 0.17, sgn * 0.54, 0.22); ink(ctx, 0.062)
+            ctx.curve_to(sgn * 0.28, 0.13, sgn * 0.40, 0.17, sgn * 0.54, 0.22); ink(ctx, 0.075 if expr == "pain" else 0.062)
             continue
         if expr == "daze":
             ctx.new_path(); ctx.move_to(sgn * 0.18, 0.12); ctx.curve_to(sgn * 0.26, 0.01, sgn * 0.44, 0.0, sgn * 0.54, 0.10); ink(ctx, 0.055)
@@ -2047,6 +2050,11 @@ def face84(ctx, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None):
         g = cairo.LinearGradient(0, 0.64, 0, 1.10); g.add_color_stop_rgb(0, 0.86, 0.32, 0.40); g.add_color_stop_rgb(1, 1.0, 0.56, 0.62)
         ctx.set_source(g); ctx.fill_preserve(); ink(ctx, 0.035, 1.0, (0.56, 0.16, 0.22))
         ctx.new_path(); ctx.move_to(0.0, 0.72); ctx.line_to(0.0, 0.96); ink(ctx, 0.022, 0.55, (0.66, 0.18, 0.26))
+        return
+    if mouth == "bigtongue":                                                              # grande bouche : la langue est dessinée par big_tongue()
+        ell(ctx, 0.0, 0.645, 0.34, 0.17); mp = ctx.copy_path(); rgba(ctx, (0.34, 0.06, 0.10), 1); ctx.fill()
+        ctx.save(); ctx.append_path(mp); ctx.clip(); ctx.rectangle(-0.30, 0.46, 0.60, 0.09); rgba(ctx, WHITE, 1); ctx.fill(); ctx.restore()
+        ctx.append_path(mp); ink(ctx, 0.045, 1.0, LIPC)
         return
     if mouth == "open":                                                                   # grande bouche (on croque)
         ell(ctx, 0.0, 0.66, 0.20, 0.15); rgba(ctx, (0.36, 0.08, 0.10), 1); ctx.fill_preserve(); ink(ctx, 0.04, 1.0, LIPC)
@@ -2466,11 +2474,12 @@ def snip(T, t0, per=0.30):
     if T < t0: return 0.8
     return 0.5 + 0.5 * math.cos(2 * math.pi * (T - t0) / per)
 
-def zaps(ctx, x, y, r, T, a=1.0, n=7, col=(1.0, 0.94, 0.36)):
-    """Éclairs de « ça pique » autour d'un point."""
+def zaps(ctx, x, y, r, T, a=1.0, n=7, col=(1.0, 0.94, 0.36), angs=None):
+    """Éclairs de « ça pique » autour d'un point (angs = directions imposées, en radians)."""
     if a <= 0.01: return
+    if angs: n = len(angs)
     for i in range(n):
-        an = i * 2 * math.pi / n + 0.35 * math.sin(T * 3 + i)
+        an = (angs[i] + 0.12 * math.sin(T * 3 + i)) if angs else i * 2 * math.pi / n + 0.35 * math.sin(T * 3 + i)
         fl = 0.5 + 0.5 * math.sin(T * 23 + i * 1.7)
         r0, r1 = r * (0.95 + 0.1 * fl), r * (1.50 + 0.15 * fl)
         pts = [(x + lerp(r0, r1, k_ / 3) * math.cos(an + (0.12 if k_ % 2 else -0.12)), y + lerp(r0, r1, k_ / 3) * math.sin(an + (0.12 if k_ % 2 else -0.12))) for k_ in range(4)]
@@ -2480,7 +2489,7 @@ def zaps(ctx, x, y, r, T, a=1.0, n=7, col=(1.0, 0.94, 0.36)):
             ctx.set_line_width(lw); ctx.set_line_cap(RCAP); ctx.set_line_join(RJOIN); rgba(ctx, c_, al * a * (0.55 + 0.45 * fl)); ctx.stroke()
 
 # ---------------------------------------------------------------- le personnage en gros plan (buste)
-def bust(ctx, x, y, s, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None, held=None, tilt=0.0, sting=0.0, scis=0.0):
+def bust(ctx, x, y, s, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None, held=None, tilt=0.0, sting=0.0, scis=0.0, wedge=0.0, tingle=0.0):
     """Gros plan du personnage (x, y = centre de la tête, s = rayon de tête en px).
     held = dict(pos=(u, v), r=…, grill=…, bites=…, rot=…) : tranche d'ananas tenue à la main (unités : rayon de tête)."""
     ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(s, s)
@@ -2500,6 +2509,8 @@ def bust(ctx, x, y, s, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None, h
             ctx.new_path(); ctx.move_to(sd * 0.22, 1.32); ctx.curve_to(sd * 0.24, 1.75, sd * 0.26 + sw, 2.05, sd * 0.28 + sw * 1.6, 2.32); ink(ctx, lw, 1.0, col)
         rrect(ctx, sd * 0.28 + sw * 1.6 - 0.05, 2.30, 0.10, 0.16, 0.03); rgba(ctx, (0.62, 0.64, 0.72), 1); ctx.fill()
     ears84(ctx); face84(ctx, T, expr, look, mouth=mouth, eyes=eyes); hair84(ctx, T, 0.25)
+    if mouth == "bigtongue": big_tongue(ctx, T, wedge, tingle)
+    if eyes == "squeeze" and tingle > 0: tears_sweat(ctx, T, tingle)
     if sting > 0: zaps(ctx, 0.0, 0.86 if mouth == "tongue" else 0.70, 0.42, T, sting)
     if held:
         u, v = held["pos"]; hr = held.get("r", 0.60)
@@ -2516,6 +2527,99 @@ def bust(ctx, x, y, s, T, expr="calm", look=(0.0, 0.0), mouth=None, eyes=None, h
             an = 2.2 + i * 0.9
             scissors(ctx, u + 0.62 * hr * math.cos(an), v + 0.62 * hr * math.sin(an), 0.26, an + 1.9, snip(T, 0.0, 0.34 + 0.05 * i), 1.0)
     ctx.restore()
+
+def pine_wedge(ctx, x, y, r, T, ang=math.pi / 2, half=0.45, a=1.0, grill=0.0):
+    """Morceau d'ananas en pointe, découpé dans une tranche (x, y = côté du cœur ; r = rayon de la tranche ; ang = direction de l'écorce)."""
+    if a <= 0.01: return
+    def sector():
+        ctx.new_path(); ctx.arc(x, y, r, ang - half, ang + half); ctx.arc_negative(x, y, 0.22 * r, ang + half, ang - half); ctx.close_path()
+    ctx.save(); ctx.translate(0.05 * r * math.cos(ang) + 0.03 * r, 0.06 * r); sector(); rgba(ctx, (0.25, 0.02, 0.06), 0.30 * a); ctx.fill(); ctx.restore()
+    ctx.save(); sector(); ctx.clip(); pine_slice(ctx, x, y, r, T, 0.0, grill, a=a)
+    ctx.new_path(); ctx.arc(x, y, 1.02 * r, 0, 2 * math.pi); ctx.arc_negative(x, y, 0.80 * r, 2 * math.pi, 0)      # écorce épaisse, bien visible
+    g = cairo.RadialGradient(x, y, 0.80 * r, x, y, r); g.add_color_stop_rgba(0, 0.86, 0.62, 0.20, a); g.add_color_stop_rgba(0.35, 0.62, 0.42, 0.12, a)
+    g.add_color_stop_rgba(1, 0.36, 0.30, 0.08, a); ctx.set_source(g); ctx.fill()
+    for i in range(-6, 7):                                                        # losanges de l'écorce
+        an = ang + i * 0.085
+        for rr in (0.86, 0.95):
+            off = 0.0425 if rr > 0.9 else 0.0
+            px, py = x + rr * r * math.cos(an + off), y + rr * r * math.sin(an + off)
+            ctx.new_path(); ell(ctx, px, py, 0.030 * r, 0.022 * r, an + off); rgba(ctx, (0.26, 0.16, 0.04), 0.85 * a); ctx.fill()
+            circle(ctx, px - 0.006 * r, py - 0.006 * r, 0.008 * r, (1.0, 0.86, 0.45), 0.7 * a)
+    ctx.new_path(); ctx.arc(x, y, 0.80 * r, ang - half, ang + half); ctx.set_line_width(0.018 * r); rgba(ctx, (1.0, 0.92, 0.55), 0.9 * a); ctx.stroke()
+    ctx.restore()
+    sector(); ctx.set_line_width(0.045 * r); ctx.set_line_join(RJOIN); rgba(ctx, INK, a); ctx.stroke()
+    mx, my = x + 0.58 * r * math.cos(ang - 0.3 * half), y + 0.58 * r * math.sin(ang - 0.3 * half)      # reflet humide
+    ctx.new_path(); ell(ctx, mx, my, 0.10 * r, 0.035 * r, ang + 1.2); rgba(ctx, WHITE, 0.55 * a); ctx.fill()
+
+def twinkle(ctx, x, y, r, a=1.0, col=(1.0, 0.98, 0.78), rot=0.0):
+    """Petite étincelle à 4 branches (le picotement)."""
+    if a <= 0.01 or r <= 0: return
+    glow(ctx, x, y, 2.2 * r, (1.0, 0.85, 0.35), 0.45 * a)
+    star_path(ctx, x, y, r, n=4, inner=0.26, rot=rot); rgba(ctx, col, a); ctx.fill()
+    circle(ctx, x, y, 0.22 * r, WHITE, a)
+
+_rq = _rnd.Random(8585)
+BT_PAPS = [(_rq.uniform(-0.55, 0.55), _rq.uniform(0.70, 1.84), _rq.uniform(0.012, 0.024)) for _ in range(220)]
+BT_SPOTS = [(-0.33, 1.02), (0.33, 1.08), (-0.22, 1.70), (0.24, 1.70), (-0.42, 1.36), (0.43, 1.38), (0.0, 1.78), (-0.12, 0.92), (0.14, 0.94)]
+BT_SPARKS = [(-0.42, 1.00), (0.43, 1.06), (-0.30, 1.62), (0.33, 1.64), (0.0, 1.80), (-0.50, 1.30), (0.51, 1.32),
+             (0.16, 0.92), (-0.14, 1.74), (0.58, 0.88), (-0.60, 0.92), (0.24, 1.84), (-0.22, 0.90), (0.40, 1.50)]
+ZAP_ANGS = [-0.40, 0.05, 0.55, 1.15, 1.99, 2.59, 3.09, 3.54]
+def big_tongue(ctx, T, wedge=1.0, tingle=1.0):
+    """Grande langue tirée (unités : rayon de tête), morceau d'ananas posé dessus, et le picotement : taches rouges qui pulsent,
+    étincelles qui crépitent, éclairs, langue qui tremble."""
+    ctx.save(); ctx.translate(0.022 * math.sin(T * 41) * tingle, 0)
+    def shape():
+        ctx.new_path(); ctx.move_to(-0.31, 0.60); ctx.curve_to(-0.60, 0.95, -0.58, 1.72, 0.0, 1.88)
+        ctx.curve_to(0.58, 1.72, 0.60, 0.95, 0.31, 0.60); ctx.close_path()
+    ctx.save(); ctx.translate(0.05, 0.07); shape(); rgba(ctx, (0, 0, 0), 0.22); ctx.fill(); ctx.restore()
+    shape(); tp = ctx.copy_path()
+    g = cairo.LinearGradient(0, 0.60, 0, 1.88); g.add_color_stop_rgb(0, 0.74, 0.20, 0.30); g.add_color_stop_rgb(0.30, *TG); g.add_color_stop_rgb(1, 1.0, 0.64, 0.70)
+    ctx.set_source(g); ctx.fill()
+    ctx.save(); ctx.append_path(tp); ctx.clip()
+    for (px, py, pr) in BT_PAPS: circle(ctx, px, py, pr, TG_L, 0.50)
+    ctx.new_path(); ctx.move_to(0.0, 0.70); ctx.curve_to(0.02, 1.05, -0.02, 1.35, 0.0, 1.55); ink(ctx, 0.034, 0.50, TG_D)
+    for i, (sx, sy) in enumerate(BT_SPOTS):                                       # irritation qui pulse
+        pu = (0.55 + 0.45 * math.sin(T * 13 + i * 1.7)) * tingle
+        if pu <= 0.02: continue
+        gr = cairo.RadialGradient(sx, sy, 0, sx, sy, 0.22); gr.add_color_stop_rgba(0, 0.95, 0.06, 0.14, 0.80 * pu); gr.add_color_stop_rgba(1, 0.95, 0.06, 0.14, 0)
+        ctx.set_source(gr); ctx.rectangle(sx - 0.25, sy - 0.25, 0.5, 0.5); ctx.fill()
+        circle(ctx, sx, sy, 0.038, (0.80, 0.06, 0.14), 0.9 * min(1.0, tingle * 1.5))
+    ctx.new_path(); ell(ctx, -0.24, 0.88, 0.08, 0.20, 0.25); rgba(ctx, WHITE, 0.22); ctx.fill()
+    ctx.restore()
+    ctx.append_path(tp); ink(ctx, 0.045, 1.0, (0.48, 0.10, 0.18))
+    if wedge > 0:
+        pine_wedge(ctx, 0.0, 0.76, 0.88, T, math.pi / 2 + 0.10, 0.48, wedge)
+        drop(ctx, -0.40, 1.52 + 0.08 * ((T * 0.7) % 1), 0.055, (1.0, 0.90, 0.50), wedge * 0.9)
+    if tingle > 0:
+        zaps(ctx, 0.0, 1.26, 0.66, T, tingle, col=(1.0, 0.94, 0.36), angs=ZAP_ANGS)
+        for i, (px, py) in enumerate(BT_SPARKS):                                  # étincelles qui crépitent
+            ph = (T * 2.4 + i * 0.383) % 1.0
+            twinkle(ctx, px, py, 0.10 * math.sin(math.pi * ph), tingle, rot=T * 3 + i)
+        for sgn in (-1, 1):                                                       # traits de vibration
+            for j in range(2):
+                al = tingle * (0.5 + 0.5 * math.sin(T * 30 + j * 2 + sgn))
+                ctx.new_path(); ctx.arc(0.0, 1.26, 0.72 + 0.10 * j, math.pi / 2 - sgn * 1.05 - 0.22, math.pi / 2 - sgn * 1.05 + 0.22)
+                ink(ctx, 0.028, 0.8 * al, WHITE)
+    ctx.restore()
+
+def tears_sweat(ctx, T, k):
+    """Larmes qui jaillissent en jet des yeux plissés et goutte de sueur : il est vraiment gêné."""
+    TEAR, TEAR_D = (0.60, 0.88, 1.0), (0.18, 0.44, 0.72)
+    for sgn in (-1, 1):
+        L = 1.0 + 0.12 * math.sin(T * 9 + sgn)
+        x0, y0 = sgn * 0.53, 0.12
+        x1, y1 = sgn * (0.53 + 0.46 * L), 0.12 + 0.42 * L * L
+        for lw, col in ((0.115, TEAR_D), (0.075, TEAR)):
+            ctx.new_path(); ctx.move_to(x0, y0); ctx.curve_to(sgn * 0.70, 0.0, sgn * (0.88 + 0.12 * (L - 1)), 0.02, x1, y1)
+            ctx.set_line_width(lw); ctx.set_line_cap(RCAP); rgba(ctx, col, k); ctx.stroke()
+        ctx.new_path(); ctx.move_to(sgn * 0.62, 0.05); ctx.curve_to(sgn * 0.70, 0.01, sgn * 0.78, 0.02, sgn * 0.84, 0.07); ink(ctx, 0.022, 0.8 * k, WHITE)
+        for j in range(3):                                                        # gouttes qui tombent du jet
+            ph = (T * 1.7 + j / 3.0 + (0.2 if sgn > 0 else 0)) % 1.0
+            tx, ty = x1 + sgn * 0.10 * ph, y1 + 0.10 + 0.55 * ph * ph
+            rr = 0.055 * (1 - 0.3 * ph)
+            circle(ctx, tx, ty, rr + 0.014, TEAR_D, k * (1 - ph)); circle(ctx, tx, ty, rr, TEAR, k * (1 - ph))
+            circle(ctx, tx - 0.3 * rr, ty - 0.3 * rr, 0.3 * rr, WHITE, k * (1 - ph))
+    drop(ctx, 0.70, -0.52 + 0.12 * ((T * 0.45) % 1.0), 0.085, (0.66, 0.90, 1.0), k)
 
 def bust_shot(ctx, T, lt, k, z0=1.0, z1=1.05, zc=(GCX, GCY + 0.06), bgc=(TEAL0, TEAL1), pine=True, s=0.20, **kw):
     trop_bg(ctx, T, *bgc)
@@ -2721,25 +2825,44 @@ def zoom(ctx, x, y, z):
 
 HELD_LOW = dict(pos=(1.32, 1.42), r=0.50, bites=1.0, rot=0.5, bite_ang=math.pi * 1.1)
 
-def sh_bite(ctx, T, lt, k):                 # « When you eat pineapple, » : il croque, ça pique (la caméra recule)
-    z = lerp(1.24, 1.0, ease(clamp(T / 1.3)))
-    bb = ease(clamp((T - (A(3) + 0.10)) / 0.22))
-    bust_shot(ctx, T, lt, k, z0=z, z1=z, expr="shock", look=(-0.3, 0.3), mouth="open",
-              held=dict(pos=(0.58, 0.76), r=0.58, bites=bb, rot=0.3, bite_ang=math.pi * 1.12), sting=0.55 + 0.45 * bb)
+def sting_face(ctx, T, x, y, s, wedge=1.0, tingle=1.0, expr="pain", eyes="squeeze", look=(0.0, 0.0), pine=True):
+    if pine:
+        whole_pine(ctx, W * 0.10, H * 0.60, W * 0.30, T, 0.95)
+        whole_pine(ctx, W * 0.92, H * 0.64, W * 0.24, T + 1.3, 0.80)
+    bust(ctx, x, y, s, T, expr, look, mouth="bigtongue", eyes=eyes, wedge=wedge, tingle=tingle, tilt=0.035 * math.sin(T * 26) * tingle)
 
-def sh_snip(ctx, T, lt, k):                 # « …it eats you back. » : sur la langue, l'enzyme coupe
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.46, lerp(1.0, 1.08, k))
-    mouth_bg(ctx, T)
-    tongue(ctx, W * 0.5, H * 0.50, W * 0.44, T, spots=clamp((T - A(5)) / 1.0))
-    pine_slice(ctx, W * 0.80, H * 0.325, W * 0.15, T, 0.4 + 0.1 * T)
-    for i, (sx, sy) in enumerate(SPOTS[:3]):
-        tx, ty = W * 0.5 + sx * W * 0.44, H * 0.50 + sy * W * 0.44
-        kk = ease(clamp((T - A(4) - i * 0.18) / 0.35))
-        scissors(ctx, lerp(W * 0.80, tx + 50 * U, kk), lerp(H * 0.325, ty - 60 * U, kk), 135 * U, 2.3, snip(T, A(4) + i * 0.1, 0.28), kk)
+def sh_bite(ctx, T, lt, k):                 # « When you eat pineapple, » : la langue pique, dès l'image 1 (la caméra recule)
+    trop_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.58, lerp(1.22, 1.0, ease(clamp(T / 1.2))))
+    sting_face(ctx, T, W * 0.5, H * 0.395 + 5 * U * math.sin(T * 1.6), W * 0.235)
     ctx.restore()
 
-def sh_wince(ctx, T, lt, k):                # « That sting? »
-    bust_shot(ctx, T, lt, k, 1.08, 1.13, expr="worry", mouth="tongue", eyes="squeeze", sting=1.0, held=HELD_LOW)
+def sh_snip(ctx, T, lt, k):                 # « …it eats you back. » : sur la langue, l'ananas pique et l'enzyme coupe
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.50, lerp(1.0, 1.08, k))
+    ctx.translate(5 * U * math.sin(T * 41), 0)
+    mouth_bg(ctx, T)
+    tongue(ctx, W * 0.5, H * 0.50, W * 0.44, T, spots=clamp(0.35 + (T - A(4)) / 1.0))
+    for i, (sx, sy) in enumerate(((-0.30, 0.10), (0.30, 0.14), (-0.20, 0.60), (0.22, 0.62), (0.0, 0.82))):
+        pu = 0.55 + 0.45 * math.sin(T * 13 + i * 1.7)
+        glow(ctx, W * 0.5 + sx * W * 0.44, H * 0.50 + sy * W * 0.44, 0.16 * W, (1.0, 0.08, 0.16), 0.55 * pu)
+    cx_, cy_ = W * 0.5, H * 0.385
+    pine_wedge(ctx, cx_, cy_, W * 0.36, T, math.pi / 2 + 0.08, 0.44)
+    zaps(ctx, W * 0.5, H * 0.50, W * 0.30, T, 1.0, angs=[0.0, 0.6, 1.2, 1.95, 2.55, 3.14, -0.5, -2.64])
+    for i in range(10):
+        ph = (T * 2.4 + i * 0.383) % 1.0
+        an = i * 2.4; rr = W * (0.20 + 0.18 * ((i * 0.37) % 1.0))
+        twinkle(ctx, W * 0.5 + rr * math.cos(an), H * 0.53 + 0.8 * rr * math.sin(an), 46 * U * math.sin(math.pi * ph), 1.0, rot=T * 3 + i)
+    for i, (sx, sy) in enumerate(SPOTS[:3]):
+        tx, ty = W * 0.5 + sx * W * 0.44, H * 0.50 + sy * W * 0.44
+        kk = ease(clamp((T - A(5) - i * 0.18) / 0.35))
+        scissors(ctx, lerp(cx_, tx + 50 * U, kk), lerp(H * 0.48, ty - 60 * U, kk), 135 * U, 2.3, snip(T, A(5) + i * 0.1, 0.28), kk)
+    ctx.restore()
+
+def sh_wince(ctx, T, lt, k):                # « That sting? » : tout près de la langue
+    trop_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.60, lerp(1.26, 1.34, k))
+    sting_face(ctx, T, W * 0.5, H * 0.395, W * 0.235, wedge=0.0)
+    ctx.restore()
 
 def allergy_badge(ctx, x, y, r, T, k, xk):
     if k <= 0: return
@@ -2816,7 +2939,10 @@ def sh_mush(ctx, T, lt, k):                 # « …turns the meat to mush. »
     ctx.restore()
 
 def sh_tongue_out(ctx, T, lt, k):           # « And your tongue? »
-    bust_shot(ctx, T, lt, k, 1.10, 1.16, zc=(0.5, 0.56), expr="focus", mouth="tongue", look=(0.0, 1.0), pine=False)
+    trop_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.58, lerp(1.08, 1.14, k))
+    sting_face(ctx, T, W * 0.5, H * 0.395, W * 0.235, wedge=0.0, tingle=0.0, expr="focus", eyes=None, look=(0.0, 1.0), pine=False)
+    ctx.restore()
 
 def sh_muscle(ctx, T, lt, k):               # « It's a muscle. » (schéma simplifié)
     _TAG[0] = SIMPL
@@ -2870,7 +2996,10 @@ def sh_acid(ctx, T, lt, k):                 # « Then the fruit's acid gets in, 
     ctx.restore()
 
 def sh_sting(ctx, T, lt, k):                # « …and it stings. »
-    bust_shot(ctx, T, lt, k, 1.20, 1.28, zc=(0.5, 0.52), expr="worry", mouth="tongue", eyes="squeeze", sting=1.0, pine=False)
+    trop_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.55, lerp(1.12, 1.20, k))
+    sting_face(ctx, T, W * 0.5, H * 0.395, W * 0.235, wedge=0.0, pine=False)
+    ctx.restore()
 
 def sh_heal(ctx, T, lt, k):                 # « Don't worry, your mouth repairs itself fast. »
     _TAG[0] = SIMPL
@@ -2988,20 +3117,19 @@ SHORT_SCENES = list(SCN)
 
 # ---------------------------------------------------------------- affiche 9:16 et miniature verticale (= l'image 1 + nos titres)
 def _cover(ctx, safe):
-    T = 0.40
+    T = 0.47
     trop_bg(ctx, T)
-    if not safe:
-        whole_pine(ctx, W * 0.13, H * 0.58, W * 0.34, T, 0.95)
-        bust(ctx, W * 0.5, H * 0.47, W * 0.21, T, "shock", (-0.3, 0.3), mouth="open", held=dict(pos=(0.58, 0.76), r=0.58, bites=1.0, rot=0.3, bite_ang=math.pi * 1.12), sting=1.0)
-        scrim(ctx, 0.30, 0.55)
-        stext(ctx, "PINEAPPLE", W * 0.5, H * 0.112, 165 * U, PF, 1.0, W * 0.90, halo=1.4)
-        stext(ctx, "EATS YOU BACK", W * 0.5, H * 0.185, 150 * U, WHITE, 1.0, W * 0.90, halo=1.4)
-    else:
-        whole_pine(ctx, W * 0.15, H * 0.62, W * 0.27, T, 0.95)
-        bust(ctx, W * 0.5, H * 0.535, W * 0.155, T, "shock", (-0.3, 0.3), mouth="open", held=dict(pos=(0.58, 0.76), r=0.58, bites=1.0, rot=0.3, bite_ang=math.pi * 1.12), sting=1.0)
+    if not safe:                    # TikTok / Instagram : titre et langue entre 14 % et 86 % de la hauteur
+        sting_face(ctx, T, W * 0.5, H * 0.495, W * 0.28)
         scrim(ctx, 0.36, 0.55)
-        stext(ctx, "PINEAPPLE", W * 0.5, H * 0.245, 150 * U, PF, 1.0, W * 0.90, halo=1.4)
-        stext(ctx, "EATS YOU BACK", W * 0.5, H * 0.310, 138 * U, WHITE, 1.0, W * 0.90, halo=1.4)
+        stext(ctx, "PINEAPPLE", W * 0.5, H * 0.170, 165 * U, PF, 1.0, W * 0.90, halo=1.4)
+        stext(ctx, "EATS YOU BACK", W * 0.5, H * 0.238, 150 * U, WHITE, 1.0, W * 0.90, halo=1.4)
+    else:                           # miniature YouTube verticale : tout dans le carré central (22–78 %)
+        whole_pine(ctx, W * 0.10, H * 0.62, W * 0.30, T, 0.95); whole_pine(ctx, W * 0.92, H * 0.66, W * 0.24, T + 1.3, 0.8)
+        bust(ctx, W * 0.5, H * 0.503, W * 0.235, T, "pain", (0, 0), mouth="bigtongue", eyes="squeeze", wedge=1.0, tingle=1.0, tilt=0.035 * math.sin(T * 26))
+        scrim(ctx, 0.40, 0.55)
+        stext(ctx, "PINEAPPLE", W * 0.5, H * 0.252, 150 * U, PF, 1.0, W * 0.90, halo=1.4)
+        stext(ctx, "EATS YOU BACK", W * 0.5, H * 0.314, 138 * U, WHITE, 1.0, W * 0.90, halo=1.4)
 
 def cover(ctx):
     """Affiche 9:16 (TikTok, Instagram, Facebook) : l'image 1 (il croque, ça pique) + « PINEAPPLE EATS YOU BACK »."""
@@ -3018,9 +3146,9 @@ def _f(name, t_, vol): SFX_EXTRA.append({"type": "file", "file": f"rw/sfx/{name}
 def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t_), "vol": vol, **kw})
 for (t_, fn) in SHOTS[1:]:
     _s("whoosh", t_ - 0.08, 0.12)
-_f("crunch", A(3) + 0.08, 0.55); _f("zap", A(3) + 0.25, 0.30)
+_f("fizz", 0.0, 0.42); _f("zap", A(3) + 0.10, 0.32)
 for i in range(3): _f("snip", A(4) + 0.30 + i * 0.28, 0.35)
-_f("zap", A(8) + 0.05, 0.38)
+_f("zap", A(8) + 0.05, 0.38); _f("fizz", A(8), 0.30)
 _f("stamp", A(11) + 0.05, 0.30)
 _s("shimmer", A(17), 0.25)
 for t_ in (A(21) + 0.05, A(21) + 0.36, A(22) + 0.20): _f("snip", t_, 0.40)

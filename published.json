@@ -2485,14 +2485,14 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (envoyée le 2026-12-27 ; Nazik publie elle-même)",
+   "status": "livre_a_nazik (v2 envoyée le 2026-12-27 ; Nazik publie elle-même)",
    "theme": "why",
    "title_options": [
     "Pineapple Eats You Back 😳",
     "Pineapple Is Eating Your Tongue 🍍",
     "Your Tongue Is Meat to a Pineapple 🍍"
    ],
-   "test": "accroche A « When you eat pineapple, it eats you back. » (choisie par Nazik) ; sujet tiré d'une vidéo TikTok qui a bien marché (26,4 K j'aime, 4 132 partages)",
+   "test": "accroche A « When you eat pineapple, it eats you back. » (choisie par Nazik) ; sujet tiré d'une vidéo TikTok qui a bien marché (26,4 K j'aime, 4 132 partages) ; v2 du 2026-12-27 : ouverture refaite à la demande de Nazik (« les premières images doivent être vraiment claires et permettre d'identifier le sujet ») : dès l'image 1, gros plan du personnage très gêné (yeux plissés, larmes en jet, sueur, tête qui tremble), grande langue tirée avec un morceau d'ananas dessus, picotement montré par des éclairs, des étincelles qui crépitent, des taches rouges qui pulsent et la langue qui tremble ; affiche et miniature = cette image ; la v1 n'est PAS à mettre en ligne",
    "voix": "Jessica (ElevenLabs via Runway eleven_v4, vitesse 1.12), une seule prise, accélérée ×1,10, découpée aux silences",
    "musique": "musique ORIGINALE générée par Runway (eleven-music-v2.5, marimba, ukulélé, pizzicati, 112 bpm, instrumentale) ; bruitages synthétisés (sfx85.py)",
    "fichiers": "build/pineapple-eats-you-back.mp4 (YouTube, écran de fin), build/pineapple-eats-you-back-youtube-thumbnail-vertical.jpg, build/pineapple-eats-you-back-tiktok-instagram.mp4 (sans écran de fin), build/pineapple-eats-you-back-tiktok-instagram-cover.jpg",

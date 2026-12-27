@@ -57,6 +57,14 @@ d = 0.20; t = t_(d)
 x = bp(rng.normal(0, 1, len(t)), 1500, 7000) * np.exp(-t / 0.018) + 0.4 * np.sin(2 * np.pi * 900 * t) * np.exp(-t / 0.03)
 sf.write(os.path.join(OUT, "crack.wav"), norm(x, -5), SR)
 
+# picotement : crépitement aigu (petits clics serrés) avec un léger tremolo, ≈ 1,3 s
+d = 1.3; t = t_(d); x = np.zeros_like(t)
+for k in range(520):
+    n0 = int(rng.uniform(0, d - 0.004) * SR); L = int(rng.uniform(0.0006, 0.002) * SR)
+    x[n0:n0 + L] += rng.normal(0, 1, L) * rng.uniform(0.3, 1.0)
+x = bp(x, 2500, 9500) * (0.75 + 0.25 * np.sin(2 * np.pi * 17 * t)) * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.45)
+sf.write(os.path.join(OUT, "fizz.wav"), norm(x, -7), SR)
+
 for f in ("pop.wav", "stamp.wav"):
     src = os.path.join(EP, "..", "084-no-parachute-fall", "build", "rw", "sfx", f)
     if os.path.exists(src): shutil.copy(src, os.path.join(OUT, f))
