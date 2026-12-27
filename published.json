@@ -2499,6 +2499,14 @@
      "commentaires": 7,
      "pourcentage_moyen_regarde": 72.7,
      "note": "72,7 % d'une vidéo de ≈ 78 s, soit ≈ 57 s regardées en moyenne : le format long calqué sur l'original viral retient"
+    },
+    "youtube_~12h": {
+     "releve": "2026-12-27 14h13 (capture Studio, onglet Aperçu)",
+     "vues": 2003,
+     "vs_habitude": "+903 ; « Bravo ! Le nombre de vues a augmenté de 82 % par rapport à vos autres Shorts, et vous avez reçu plus de \"J'aime\". » (Studio)",
+     "abonnes": 2,
+     "retention": "courbe pas encore disponible",
+     "rythme": "≈ 85 vues/h entre 2 h et 9 h, ≈ 115 vues/h entre 11 h 50 et 14 h 13 : la diffusion continue et accélère un peu"
     }
    }
   },
