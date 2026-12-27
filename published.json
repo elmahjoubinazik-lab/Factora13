@@ -2491,6 +2491,14 @@
      "ont_balaye": 32.3,
      "courbe_vues_engagees": "≈ 720 vues engagées vers 1 h 30–2 h, palier court, puis montée lente jusqu'à ≈ 1 000 à 9 h",
      "note": "2e meilleur « ont continué de regarder » relevé sur un Short diffusé dans le flux (083 : 73,5 % à 81 min ; 050 : 63,8 % ; 078 : 59,1 % ; 082 : 54,4 %), sur un échantillon plus grand (≈ 1 000 vues engagées) ; l'ouverture par la question (« How would you survive falling from a plane with no parachute? ») retient ; reste à voir la rétention d'un Short de ≈ 78 s"
+    },
+    "youtube_10h46": {
+     "releve": "2026-12-27 12h42 (tableau de bord Studio)",
+     "vues": 1800,
+     "likes": 34,
+     "commentaires": 7,
+     "pourcentage_moyen_regarde": 72.7,
+     "note": "72,7 % d'une vidéo de ≈ 78 s, soit ≈ 57 s regardées en moyenne : le format long calqué sur l'original viral retient"
     }
    }
   },
@@ -2502,7 +2510,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (v2 envoyée le 2026-12-27 ; Nazik publie elle-même)",
+   "status": "public (mis en ligne par Nazik ≈ 59 min avant sa capture Studio de 12 h 42 le 2026-12-27, heure de son téléphone, donc vers 11 h 43 ≈ 5 h 43 à New York ; titre choisi à la publication : « Pineapple Eats You Back 🍍👅 »)",
    "theme": "why",
    "title_options": [
     "Pineapple Eats You Back 😳",
@@ -2514,7 +2522,22 @@
    "musique": "musique ORIGINALE générée par Runway (eleven-music-v2.5, marimba, ukulélé, pizzicati, 112 bpm, instrumentale) ; bruitages synthétisés (sfx85.py)",
    "fichiers": "build/pineapple-eats-you-back.mp4 (YouTube, écran de fin), build/pineapple-eats-you-back-youtube-thumbnail-vertical.jpg, build/pineapple-eats-you-back-tiktok-instagram.mp4 (sans écran de fin), build/pineapple-eats-you-back-tiktok-instagram-cover.jpg",
    "tiktok": "manuel (Nazik)",
-   "instagram": "manuel (Nazik)"
+   "instagram": "manuel (Nazik)",
+   "stats": {
+    "youtube_59min": {
+     "releve": "2026-12-27 12h42 (captures Studio envoyées par Nazik : tableau de bord + onglet Engagement)",
+     "vues": 971,
+     "likes": 18,
+     "commentaires": 0,
+     "classement": "1 sur 10 (vues des 59 premières minutes, parmi les 10 derniers contenus)",
+     "vues_engagees": 636,
+     "ont_continue": 68.7,
+     "ont_balaye": 31.3,
+     "courbe": "montée régulière, presque linéaire jusqu'à 58 min, pas encore de palier",
+     "retention": "pas encore disponible",
+     "note": "3e Short d'affilée au-dessus de 67 % (083 : 73,5 % ; 084 : 67,7 % ; 085 : 68,7 %) ; nouvelle ouverture v2 (gros plan du visage piqué, langue tirée avec l'ananas, picotement visible) ; publié tôt le matin à New York, contrairement à l'heure habituelle (18 h 30 NY)"
+    }
+   }
   }
  ],
  "chaine_stats": [
@@ -2575,6 +2598,13 @@
    },
    "hors_calcul": "079 (IA, 2 vues, trop récente) et 080 (dessins, 90 vues, trop récente)",
    "conclusion": "corrélation forte et répétée, cause non prouvée ; décision de Nazik : plus d'images ni de clips IA dans les Shorts (voir CLAUDE.md)"
+  },
+  {
+   "date": "2026-12-27",
+   "abonnes": 57,
+   "vues_28_jours": 27500,
+   "heures_visionnage_28_jours": 138,
+   "source": "tableau de bord Studio (capture de Nazik, 12 h 42)"
   }
  ]
 }
