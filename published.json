@@ -2478,15 +2478,19 @@
    "instagram": "manuel (Nazik)",
    "stats": {
     "youtube_~9h": {
-     "releve": "2026-12-27 11h50 (capture Studio envoyée par Nazik, onglet Aperçu)",
+     "releve": "2026-12-27 11h50 (capture Studio envoyée par Nazik, onglet Aperçu) ; 11h54 (onglet Engagement)",
      "vues": 1700,
      "vues_temps_reel_48h": 1729,
      "vs_habitude": "+629 ; « Bravo ! Le nombre de vues a augmenté de 57 % par rapport à vos autres Shorts, et vous avez reçu plus de \"J'aime\". » (Studio)",
      "abonnes": 2,
      "courbe": "montée rapide jusqu'à ≈ 1 100 vues vers 1 h 30–2 h (au-dessus de la fourchette habituelle de la chaîne), puis pente plus faible mais continue jusqu'à ≈ 1 700 à 9 h (pas d'arrêt net, contrairement au palier de ≈ 1 000 vues de la 022)",
      "retention": "pas encore disponible (traitement jusqu'à 2 jours)",
-     "ont_continue": null,
-     "commentaires": "dont « Fake / Go to water » + GIF Minecraft (seau d'eau) : blague de joueur, réponse humoristique proposée à Nazik"
+     "ont_continue": 67.7,
+     "commentaires": "dont « Fake / Go to water » + GIF Minecraft (seau d'eau) : blague de joueur, réponse humoristique proposée à Nazik",
+     "vues_engagees": 1000,
+     "ont_balaye": 32.3,
+     "courbe_vues_engagees": "≈ 720 vues engagées vers 1 h 30–2 h, palier court, puis montée lente jusqu'à ≈ 1 000 à 9 h",
+     "note": "2e meilleur « ont continué de regarder » relevé sur un Short diffusé dans le flux (083 : 73,5 % à 81 min ; 050 : 63,8 % ; 078 : 59,1 % ; 082 : 54,4 %), sur un échantillon plus grand (≈ 1 000 vues engagées) ; l'ouverture par la question (« How would you survive falling from a plane with no parachute? ») retient ; reste à voir la rétention d'un Short de ≈ 78 s"
     }
    }
   },
