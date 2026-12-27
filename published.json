@@ -2514,6 +2514,20 @@
      "vs_habitude": "+1,1 k ; « Bravo ! Le nombre de vues a augmenté de 96 % par rapport à vos autres Shorts, et vous avez reçu plus de \"J'aime\". » (Studio)",
      "abonnes": 3,
      "courbe": "montée régulière et continue jusqu'à 16 h, sans palier"
+    },
+    "youtube_~17h45": {
+     "releve": "2026-12-27 19h44 (capture Studio, Vues depuis la publication)",
+     "vues": 2526,
+     "vs_habitude": "+1,3 k ; performances habituelles de la chaîne : 870–1 200 vues",
+     "sources": {
+      "flux_shorts": "2 400 (95,2 %)",
+      "recherche_youtube": "111 (4,4 %)",
+      "autres_fonctionnalites": "6 (0,2 %)",
+      "pages_chaine": "2 (0,1 %)",
+      "navigation": "1"
+     },
+     "courbe": "palier court vers 1 h 30–2 h (≈ 1 150 vues), puis montée continue ; la pente augmente vers 13–14 h après la publication (≈ 9 h du matin à New York, publication à 19 h 56 NY la veille) — hypothèse : réveil du public américain",
+     "note": "111 vues venues de la recherche : le titre « How to Survive Falling From a Plane » correspond à ce que les gens tapent ; trafic de recherche durable"
     }
    },
    "x_teaser": "build/how-to-survive-falling-from-a-plane-x-teaser.mp4 (25 s : la vidéo coupée juste avant le plan + carton « Watch the full video on YouTube », pour X et Facebook, lien en réponse)"
