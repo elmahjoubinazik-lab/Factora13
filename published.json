@@ -2424,7 +2424,7 @@
    "date": "2026-12-24",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "rmynrQkxe1g",
    "status": "public (mis en ligne par Nazik le 2026-12-24, ≈ 76 min avant la capture de 16 h 02 (heure de son téléphone), donc vers 14 h 45 ≈ 8 h 45 à New York)",
    "theme": "animal_mysteries",
    "title_options": [
@@ -2462,7 +2462,7 @@
    "date": "2026-12-27",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "eF-ma0NSTYQ",
    "status": "public (mis en ligne par Nazik ≈ 9 h avant sa capture Studio de 11 h 50 le 2026-12-27, heure de son téléphone)",
    "theme": "how",
    "title_options": [
@@ -2507,8 +2507,16 @@
      "abonnes": 2,
      "retention": "courbe pas encore disponible",
      "rythme": "≈ 85 vues/h entre 2 h et 9 h, ≈ 115 vues/h entre 11 h 50 et 14 h 13 : la diffusion continue et accélère un peu"
+    },
+    "youtube_~16h": {
+     "releve": "2026-12-27 18h21 (capture Studio, onglet Aperçu)",
+     "vues": 2357,
+     "vs_habitude": "+1,1 k ; « Bravo ! Le nombre de vues a augmenté de 96 % par rapport à vos autres Shorts, et vous avez reçu plus de \"J'aime\". » (Studio)",
+     "abonnes": 3,
+     "courbe": "montée régulière et continue jusqu'à 16 h, sans palier"
     }
-   }
+   },
+   "x_teaser": "build/how-to-survive-falling-from-a-plane-x-teaser.mp4 (25 s : la vidéo coupée juste avant le plan + carton « Watch the full video on YouTube », pour X et Facebook, lien en réponse)"
   },
   {
    "episode": "085",
@@ -2517,7 +2525,7 @@
    "date": "2026-12-27",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
+   "short_id": "BBjDnUzDiDg",
    "status": "public (mis en ligne par Nazik ≈ 59 min avant sa capture Studio de 12 h 42 le 2026-12-27, heure de son téléphone, donc vers 11 h 43 ≈ 5 h 43 à New York ; titre choisi à la publication : « Pineapple Eats You Back 🍍👅 »)",
    "theme": "why",
    "title_options": [
