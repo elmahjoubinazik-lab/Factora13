@@ -112,7 +112,7 @@ def chip(ctx, label, t, a=1.0):
 _OWL = []
 def mascot(ctx, cx, cy, size, a=1.0, t=0.0):
     """Mascotte Factora (chouette constellation, logo de la chaîne depuis le 2026-11-10) : engine/assets/owl.png."""
-    if a <= 0: return
+    if a <= 0 or size < 2: return   # taille quasi nulle (1re image de l'écran de fin) : cairo échoue (« out of memory »), ép. 086
     if not _OWL:
         try: _OWL.append(cairo.ImageSurface.create_from_png(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "owl.png")))
         except Exception: _OWL.append(None)
