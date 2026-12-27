@@ -2463,7 +2463,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (v2 envoyée le 2026-12-27 ; Nazik publie elle-même)",
+   "status": "public (mis en ligne par Nazik ≈ 9 h avant sa capture Studio de 11 h 50 le 2026-12-27, heure de son téléphone)",
    "theme": "how",
    "title_options": [
     "How to Survive Falling From a Plane 😱",
@@ -2475,7 +2475,20 @@
    "musique": "arrangement ORIGINAL du « Lacrimosa » de Mozart (Requiem K. 626, domaine public) : seules les notes de Mozart (mes. 1–8) sont reprises, orchestration maison en MIDI (lacrimosa.py) jouée avec FluidR3_GM (FluidSynth) ; aucun enregistrement existant",
    "fichiers": "build/how-to-survive-falling-from-a-plane.mp4 (YouTube, ≈ 79,8 s, écran de fin), build/how-to-survive-falling-from-a-plane-youtube-thumbnail-vertical.jpg, build/how-to-survive-falling-from-a-plane-tiktok-instagram.mp4 (≈ 77,8 s, sans écran de fin), build/how-to-survive-falling-from-a-plane-tiktok-instagram-cover.jpg",
    "tiktok": "manuel (Nazik)",
-   "instagram": "manuel (Nazik)"
+   "instagram": "manuel (Nazik)",
+   "stats": {
+    "youtube_~9h": {
+     "releve": "2026-12-27 11h50 (capture Studio envoyée par Nazik, onglet Aperçu)",
+     "vues": 1700,
+     "vues_temps_reel_48h": 1729,
+     "vs_habitude": "+629 ; « Bravo ! Le nombre de vues a augmenté de 57 % par rapport à vos autres Shorts, et vous avez reçu plus de \"J'aime\". » (Studio)",
+     "abonnes": 2,
+     "courbe": "montée rapide jusqu'à ≈ 1 100 vues vers 1 h 30–2 h (au-dessus de la fourchette habituelle de la chaîne), puis pente plus faible mais continue jusqu'à ≈ 1 700 à 9 h (pas d'arrêt net, contrairement au palier de ≈ 1 000 vues de la 022)",
+     "retention": "pas encore disponible (traitement jusqu'à 2 jours)",
+     "ont_continue": null,
+     "commentaires": "dont « Fake / Go to water » + GIF Minecraft (seau d'eau) : blague de joueur, réponse humoristique proposée à Nazik"
+    }
+   }
   },
   {
    "episode": "085",
