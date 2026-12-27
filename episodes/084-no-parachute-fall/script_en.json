@@ -1,0 +1,71 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "You just fell out of a plane at thirty-five thousand feet, with no parachute. You have about three minutes. Here's the plan."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "lake",
+  "text": [
+   "Your first instinct is to aim for a lake. Bad idea! At that speed, the water can't get out of the way, so it hits you almost like concrete."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "stop",
+  "text": [
+   "Because it's not the fall that kills you. It's the sudden stop. So the plan is to stop slowly, in stages."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "star",
+  "text": [
+   "Step one: belly down, arms and legs wide, like a star. Head first, you'd fall at up to a hundred and eighty miles an hour. Spread out, the air slows you to about one twenty."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "zone",
+  "text": [
+   "Step two: pick your spot. No water, no roads, no roofs. You want a steep slope, thick pine trees, and deep snow."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "slope",
+  "text": [
+   "Why a slope? Hit flat ground, and you stop dead. Hit a slope at an angle, and you slide, so the stop is spread out."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "glide",
+  "text": [
+   "Then steer: arms back along your body, legs straight, and you glide forward like a wing. To turn, just drop one shoulder."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "feet",
+  "text": [
+   "Just before the trees, get upright: feet first, feet together, arms around your head. Every branch you snap slows you down, and the snow absorbs the rest."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "proof",
+  "text": [
+   "Sounds crazy? In 1944, RAF gunner Nicholas Alkemade fell eighteen thousand feet into snowy pine trees, and survived with a sprained leg."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "Your odds are still tiny. But remember: slope, trees, snow."
+  ]
+ }
+]

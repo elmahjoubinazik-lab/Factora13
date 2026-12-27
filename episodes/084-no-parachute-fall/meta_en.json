@@ -1,0 +1,101 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration)",
+  "max_pause": 0.24
+ },
+ "music_file": "rw/music.wav",
+ "music_gain_db": -9,
+ "theme": "how",
+ "runway_tasks": {
+  "voice": [
+   "382423c3-c7cf-47b2-856d-f2c0da976470 (one take for the whole narration)"
+  ]
+ },
+ "title": "How to Survive Falling From a Plane 😱",
+ "short_title": "How to Survive Falling From a Plane 😱",
+ "title_options": [
+  "How to Survive Falling From a Plane 😱",
+  "No Parachute? You Have 3 Minutes 😱",
+  "He Fell 18,000 Feet and Survived 😳"
+ ],
+ "seo_intro": "How to survive falling from a plane without a parachute? From 35,000 feet you have about three minutes, and the right moves can turn a sudden stop into a slow one.\nSpread out like a star to slow down to about 120 mph, avoid water, roads and roofs, glide toward a steep slope with thick pine trees and deep snow, then land feet first. In 1944, RAF gunner Nicholas Alkemade survived an 18,000-foot fall into snowy pines.",
+ "lesson": "Slope, trees, snow.",
+ "comment": "Be honest: would you still aim for the lake? Slope, trees, snow 🌲❄️👇",
+ "hashtags": [
+  "#survival",
+  "#skydiving",
+  "#physics",
+  "#history"
+ ],
+ "tags": [
+  "how to survive falling from a plane",
+  "falling from a plane without a parachute",
+  "how to survive a fall without a parachute",
+  "survive falling 35000 feet",
+  "fall from plane survival",
+  "no parachute fall",
+  "freefall survival",
+  "terminal velocity",
+  "terminal velocity human",
+  "skydiving belly to earth",
+  "skydiving facts",
+  "what happens if you fall from a plane",
+  "nicholas alkemade",
+  "nicholas alkemade 1944",
+  "raf gunner fell 18000 feet",
+  "lancaster rear gunner no parachute",
+  "survived fall without parachute",
+  "it's not the fall that kills you",
+  "sudden stop physics",
+  "landing in water from height",
+  "water like concrete",
+  "survival tips",
+  "physics of falling",
+  "aviation history",
+  "world war 2 survival story",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "related": [
+  "kD1qUpYu944",
+  "IRl4HGDMvr0",
+  "dMBbX5HNxbE"
+ ],
+ "sources_text": "Popular Mechanics (2010), \"How to Fall 35,000 Feet—And Survive\" (about three minutes of fall from cruising altitude; spread-eagle position; avoid water; aim for a slope, trees and snow; land feet first).\nBelly-to-earth terminal velocity of about 120 mph and head-down speeds of about 150–180 mph: FAI / skydiving training material (e.g. United States Parachute Association).\nNicholas Alkemade: RAF Museum and Wikipedia, \"Nicholas Alkemade\" (24 March 1944, rear gunner of an Avro Lancaster of No. 115 Squadron RAF, jumped without a parachute from about 18,000 ft; pine trees and deep snow broke his fall; a sprained leg).\nBonus fact: in January 1942, Soviet airman Ivan Chisov survived a fall of more than 20,000 ft without an open parachute, onto a snowy ravine slope (Wikipedia, \"Ivan Chisov\").\nLive Science: surviving such a fall is \"medically improbable, but not impossible\".",
+ "disclaimer": "Educational content: survival odds in a fall like this remain tiny. Original illustrations (simplified diagrams, not to scale). Synthetic voice. Music: original arrangement of Wolfgang Amadeus Mozart's \"Lacrimosa\" (Requiem in D minor, K. 626, 1791; public domain), written as MIDI and played with the FluidR3_GM soundfont (MIT license); no existing recording is used.",
+ "music_note": "Original arrangement of Mozart's 'Lacrimosa' (Requiem K. 626, public domain): only Mozart's surviving notes (bars 1–8: SATB + bassi, strings of bars 1–2) are used, the rest of the orchestration is our own (lacrimosa.py: strings, choir aahs, cellos, basses, pizzicato, trombones, timpani; D minor, about 75 bpm, two passes ending on 'snow'); played with the FluidR3_GM soundfont (MIT license) via FluidSynth; no existing recording is used.",
+ "tiktok_text": "No parachute at 35,000 feet? You have about 3 minutes 😱 Here's the plan: don't aim for a lake (at that speed water hits like concrete). Spread out like a star to slow from up to 180 mph to about 120, pick a steep slope with thick pine trees and deep snow, glide toward it, then go feet first and protect your head. In 1944, RAF gunner Nicholas Alkemade fell 18,000 feet into snowy pines and survived with a sprained leg. Your odds are still tiny. But remember: slope, trees, snow.\n\nSend this to someone who's scared of flying ✈️\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #survival #skydiving",
+ "instagram_text": "No parachute at 35,000 feet? You have about 3 minutes 😱 Here's the plan: don't aim for a lake (at that speed water hits like concrete). Spread out like a star to slow from up to 180 mph to about 120, pick a steep slope with thick pine trees and deep snow, glide toward it, then go feet first and protect your head. In 1944, RAF gunner Nicholas Alkemade fell 18,000 feet into snowy pines and survived with a sprained leg. Your odds are still tiny. But remember: slope, trees, snow.\n\nSend this to someone who's scared of flying ✈️\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #factora #survival #skydiving",
+ "facebook_text": "No parachute at 35,000 feet? You have about 3 minutes 😱 Here's the plan: don't aim for a lake (at that speed water hits like concrete). Spread out like a star to slow from up to 180 mph to about 120, pick a steep slope with thick pine trees and deep snow, glide toward it, then go feet first and protect your head. In 1944, RAF gunner Nicholas Alkemade fell 18,000 feet into snowy pines and survived with a sprained leg. Your odds are still tiny. But remember: slope, trees, snow.\n\nSend this to someone who's scared of flying ✈️\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#survival #skydiving #history",
+ "x_text": "Falling from a plane with no parachute? You'd have about 3 minutes 😱\n\nDon't aim for water. Spread out like a star, then look for a steep slope, pine trees and deep snow.\n\nIn 1944, an RAF gunner survived 18,000 ft that way. #survival #history",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>"
+}
