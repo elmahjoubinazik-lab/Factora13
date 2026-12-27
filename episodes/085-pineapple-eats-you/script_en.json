@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "When you eat pineapple, it eats you back. That sting? Probably not an allergy."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "enzyme",
+  "text": [
+   "Its juice contains bromelain, an enzyme that digests protein."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "steak",
+  "text": [
+   "It's so strong that a slice left on a steak overnight turns the meat to mush."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "tongue",
+  "text": [
+   "And your tongue? It's a muscle. Basically, meat."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "sting",
+  "text": [
+   "So scientists think the enzyme eats away its thin protective layer. Then the fruit's acid gets in, and it stings."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "heal",
+  "text": [
+   "Don't worry, your mouth repairs itself fast."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "fix",
+  "text": [
+   "To stop the sting, grill your pineapple: heat destroys the enzyme. That's why canned pineapple doesn't sting."
+  ],
+  "pause": -0.05
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: cook it, and this time, you eat it."
+  ],
+  "pause": -0.05
+ }
+]

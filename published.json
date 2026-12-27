@@ -2476,6 +2476,28 @@
    "fichiers": "build/how-to-survive-falling-from-a-plane.mp4 (YouTube, ≈ 79,8 s, écran de fin), build/how-to-survive-falling-from-a-plane-youtube-thumbnail-vertical.jpg, build/how-to-survive-falling-from-a-plane-tiktok-instagram.mp4 (≈ 77,8 s, sans écran de fin), build/how-to-survive-falling-from-a-plane-tiktok-instagram-cover.jpg",
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)"
+  },
+  {
+   "episode": "085",
+   "topic": "Pineapple Eats You Back (d'après une vidéo TikTok française envoyée par Nazik, « Le fruit qui te mange la langue » : même sujet, texte en anglais et dessins 100 % maison ; la bromélaïne de l'ananas frais coupe les protéines ; une tranche laissée une nuit sur un steak le rend pâteux ; la langue est un muscle ; selon l'hypothèse admise, l'enzyme attaque la couche protectrice de la bouche puis l'acidité du fruit pique ; la bouche se répare vite ; la chaleur détruit l'enzyme : ananas grillé ou en conserve ; Live Science, McGill OSS, HowStuffWorks, Britannica) — Short seul ≈ 37 s, dessins maison",
+   "dir": "episodes/085-pineapple-eats-you",
+   "date": "2026-12-27",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (envoyée le 2026-12-27 ; Nazik publie elle-même)",
+   "theme": "why",
+   "title_options": [
+    "Pineapple Eats You Back 😳",
+    "Pineapple Is Eating Your Tongue 🍍",
+    "Your Tongue Is Meat to a Pineapple 🍍"
+   ],
+   "test": "accroche A « When you eat pineapple, it eats you back. » (choisie par Nazik) ; sujet tiré d'une vidéo TikTok qui a bien marché (26,4 K j'aime, 4 132 partages)",
+   "voix": "Jessica (ElevenLabs via Runway eleven_v4, vitesse 1.12), une seule prise, accélérée ×1,10, découpée aux silences",
+   "musique": "musique ORIGINALE générée par Runway (eleven-music-v2.5, marimba, ukulélé, pizzicati, 112 bpm, instrumentale) ; bruitages synthétisés (sfx85.py)",
+   "fichiers": "build/pineapple-eats-you-back.mp4 (YouTube, écran de fin), build/pineapple-eats-you-back-youtube-thumbnail-vertical.jpg, build/pineapple-eats-you-back-tiktok-instagram.mp4 (sans écran de fin), build/pineapple-eats-you-back-tiktok-instagram-cover.jpg",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
   }
  ],
  "chaine_stats": [
