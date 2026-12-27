@@ -2463,17 +2463,17 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes envoyés le 2026-12-27 ; Nazik publie elle-même)",
+   "status": "livre_a_nazik (v2 envoyée le 2026-12-27 ; Nazik publie elle-même)",
    "theme": "how",
    "title_options": [
     "How to Survive Falling From a Plane 😱",
     "No Parachute? You Have 3 Minutes 😱",
     "He Fell 18,000 Feet and Survived 😳"
    ],
-   "test": "format-long-78s (Short de 78 s, calqué sur une vidéo virale fournie par Nazik ; accroche A « You just fell out of a plane at thirty-five thousand feet, with no parachute. », titre 1)",
-   "voix": "Jessica (ElevenLabs via Runway eleven_v4, vitesse 1.12), une seule prise, accélérée ×1,05, découpée aux silences",
+   "test": "format-long-78s (Short de 78 s, calqué sur une vidéo virale fournie par Nazik) ; v2 du 2026-12-27 : accroche A « How would you survive falling from a plane with no parachute? » (Nazik : « il faut vraiment que tu lances la question, le challenge, dès la première phrase ») ; la v1 (« You just fell out of a plane… ») est remplacée et n'est PAS à mettre en ligne",
+   "voix": "Jessica (ElevenLabs via Runway eleven_v4, vitesse 1.12), une seule prise (v2), accélérée ×1,05, découpée aux silences",
    "musique": "arrangement ORIGINAL du « Lacrimosa » de Mozart (Requiem K. 626, domaine public) : seules les notes de Mozart (mes. 1–8) sont reprises, orchestration maison en MIDI (lacrimosa.py) jouée avec FluidR3_GM (FluidSynth) ; aucun enregistrement existant",
-   "fichiers": "build/how-to-survive-falling-from-a-plane.mp4 (YouTube, 80,4 s, écran de fin), build/how-to-survive-falling-from-a-plane-youtube-thumbnail-vertical.jpg, build/how-to-survive-falling-from-a-plane-tiktok-instagram.mp4 (78,4 s, sans écran de fin), build/how-to-survive-falling-from-a-plane-tiktok-instagram-cover.jpg",
+   "fichiers": "build/how-to-survive-falling-from-a-plane.mp4 (YouTube, ≈ 79,8 s, écran de fin), build/how-to-survive-falling-from-a-plane-youtube-thumbnail-vertical.jpg, build/how-to-survive-falling-from-a-plane-tiktok-instagram.mp4 (≈ 77,8 s, sans écran de fin), build/how-to-survive-falling-from-a-plane-tiktok-instagram-cover.jpg",
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)"
   }

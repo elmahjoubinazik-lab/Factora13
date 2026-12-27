@@ -5,7 +5,7 @@ mesures 1 à 8, et les cordes des mesures 1 et 2 (ce qui survit de sa main). Tou
 mesures 3 à 8 (soupirs, pizzicati, doublures), l'orchestration, les nuances, l'accord final. Aucun enregistrement existant.
 Joué avec FluidSynth + banque libre FluidR3_GM (licence MIT ; apt install fluidsynth fluid-soundfont-gm).
 12/8, deux passages des 8 mesures (le 2e plus fort, crescendo final pendant l'histoire d'Alkemade), puis un accord de
-ré mineur calé sur « snow » (76,9 s) et tenu sous l'écran de fin.
+ré mineur calé sur « snow » (76,3 s depuis l’accroche v2) et tenu sous l'écran de fin.
 Usage : python3 episodes/084-no-parachute-fall/lacrimosa.py <sortie.wav>"""
 import os
 import re
@@ -15,7 +15,7 @@ import tempfile
 
 import mido
 
-T_FINAL = 76.9                       # « …slope, trees, snow » : l'accord final tombe sur « snow »
+T_FINAL = 76.34                      # « …slope, trees, snow » : l'accord final tombe sur « snow »
 NBARS = 16                           # 2 × 8 mesures avant l'accord final
 BAR_Q = 6.0                          # une mesure de 12/8 = 6 noires
 QBPM = 60.0 * NBARS * BAR_Q / T_FINAL

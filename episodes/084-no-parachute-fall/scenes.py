@@ -2765,7 +2765,7 @@ def fall_shot(ctx, T, z, s, P, rot=0.0, expr="calm", look=(0, 0), cx=GCX, cy=GCY
 def sh_hook(ctx, T, lt, k):                 # « You just fell out of a plane… » : la caméra recule, l'avion s'éloigne
     z = lerp(1.25, 1.0, ease(clamp(T / 1.4)))
     kp = ease(clamp(T / 1.5))
-    pl = (W * lerp(0.76, 0.84, kp), H * lerp(0.225, 0.200, kp), W * lerp(0.32, 0.24, kp), 1.0, -0.05)
+    pl = (W * lerp(0.78, 0.84, kp), H * lerp(0.285, 0.265, kp), W * lerp(0.30, 0.24, kp), 1.0, -0.05)
     fall_shot(ctx, T, z, 0.092 * W, wig(pose("flail", la=(136, 158), ra=(136, 158)), T, 1.6), expr="shock", look=(0.0, -0.6), cy=0.53, zc=(0.50, 0.46), plane=pl)
 
 def sh_alt(ctx, T, lt, k):                  # « …at thirty-five thousand feet, » : très haut au-dessus des nuages
@@ -2792,15 +2792,15 @@ def sh_alt(ctx, T, lt, k):                  # « …at thirty-five thousand feet
 _ALT = [0]
 
 def sh_back(ctx, T, lt, k):                 # « …with no parachute. » : de dos, le sac de parachute… n'existe pas
-    xk = ease(clamp((T - (A(13) + 0.15)) / 0.40))
+    xk = ease(clamp((T - (A(10) + 0.15)) / 0.40))
     fall_shot(ctx, T, lerp(1.0, 1.08, k), 0.098 * W, wig(pose("relax"), T, 1.2), view="back", ghost=ease(clamp(lt / 0.35)), xk=xk, cy=0.46)
 
 def sh_timer(ctx, T, lt, k):                # « You have about three minutes. »
     sky84(ctx, T, sp=0.30, streaks=1.4)
-    sc_ = popk(T, A(14), 0.30)
+    sc_ = popk(T, A(15), 0.30)
     if sc_ > 0:
         ctx.save(); zoom(ctx, W * 0.5, H * 0.42, sc_)
-        stopwatch(ctx, W * 0.5, H * 0.42, W * 0.32, T, max(0.0, 180 - max(0.0, T - A(17)) * 1.0))
+        stopwatch(ctx, W * 0.5, H * 0.42, W * 0.32, T, max(0.0, 180 - max(0.0, T - A(18)) * 1.0))
         ctx.restore()
     sky_front(ctx, T)
 
@@ -2810,7 +2810,7 @@ def sh_plan(ctx, T, lt, k):                 # « Here's the plan. » : le trajet
     kk = ease(clamp(lt / 0.9))
     ctx.set_dash([26 * U, 20 * U]); polyline_k(ctx, pts, kk); ctx.set_line_width(10 * U); rgba(ctx, WARM, 1); ctx.stroke(); ctx.set_dash([])
     for i, (px, py) in enumerate(pts[1:4]):
-        kq = popk(T, A(19) + 0.25 + i * 0.22, 0.25)
+        kq = popk(T, A(20) + 0.25 + i * 0.22, 0.25)
         if kq > 0:
             circle(ctx, px, py, 52 * U * kq, WARM, 1); stext(ctx, str(i + 1), px, py, 62 * U * kq, INK, 1.0, halo=0.0)
     glow(ctx, W * 0.72, H * 0.60, W * 0.34, (0.6, 0.8, 1.0), 0.25)
@@ -2823,7 +2823,7 @@ def sh_lake(ctx, T, lt, k):                 # « Your first instinct is to aim f
     map_shot(ctx, T, z, 0.40, 0.42)
     lx, ly = map_xy(z, 0.40, 0.42, LAKE[0], LAKE[1])
     gx, gy = W * 0.62, H * 0.24
-    ka = ease(clamp((T - A(27)) / 0.5))
+    ka = ease(clamp((T - A(28)) / 0.5))
     if ka > 0:
         ctx.set_dash([24 * U, 18 * U]); polyline_k(ctx, [(gx, gy + 120 * U), (lx + 40 * U, ly - 30 * U)], ka); ctx.set_line_width(9 * U); rgba(ctx, WHITE, 0.95); ctx.stroke(); ctx.set_dash([])
         reticle(ctx, lx, ly, 90 * U * (0.8 + 0.2 * ka), T, WHITE, ka)
@@ -2841,8 +2841,8 @@ def sh_water(ctx, T, lt, k):                # « At that speed, the water can't 
     side_sky(ctx, T)
     ys = H * 0.50
     ctx.rectangle(0, ys, W, H - ys); lgrad(ctx, 0, ys, 0, H, [(0, (0.20, 0.56, 0.96)), (1, (0.04, 0.18, 0.52))]); ctx.fill()
-    tc = A(43) - 0.15                                  # contact
-    kb = clamp((T - (A(33))) / max(0.1, tc - A(33)))
+    tc = A(44) - 0.15                                  # contact
+    kb = clamp((T - (A(34))) / max(0.1, tc - A(34)))
     by = lerp(H * 0.10, ys - 70 * U, kb ** 2) if T < tc else ys - 70 * U + 18 * U * math.sin(min(1.0, (T - tc) / 0.15) * math.pi)
     d = 92 * U
     for (i, j) in MOL:
@@ -2867,10 +2867,10 @@ def sh_water(ctx, T, lt, k):                # « At that speed, the water can't 
 
 def sh_concrete(ctx, T, lt, k):             # « …so it hits you almost like concrete. »
     z = lerp(2.05, 2.25, k)
-    kc = ease(clamp((T - A(48)) / 0.6))
+    kc = ease(clamp((T - A(49)) / 0.6))
     map_shot(ctx, T, z, LAKE[0], LAKE[1], concrete=kc)
     lx, ly = map_xy(z, LAKE[0], LAKE[1], *LAKE[:2])
-    kr = ease(clamp((T - A(50)) / 0.25))
+    kr = ease(clamp((T - A(51)) / 0.25))
     if kr > 0:
         _rk = _rnd.Random(3)
         for i in range(9):
@@ -2896,10 +2896,10 @@ def sh_sudden(ctx, T, lt, k):               # « It's the sudden stop. »
 def sh_stages(ctx, T, lt, k):               # « So the plan is to stop slowly, in stages. »
     blue_bg(ctx, T)
     graph(ctx, T, W * GX, H * GY, W * GWD, H * GHT, SUDDEN, 1.0, NOC, a=0.25)
-    kk = ease(clamp((T - A(68)) / 1.6))
+    kk = ease(clamp((T - A(69)) / 1.6))
     graph(ctx, T, W * GX, H * GY, W * GWD, H * GHT, STAGES, kk, OKG)
     for i, (u, v, fn) in enumerate(((0.31, 0.68, "slope"), (0.56, 0.43, "pine"), (0.83, 0.15, "snow"))):
-        kq = popk(T, A(68) + 0.45 + i * 0.45, 0.28)
+        kq = popk(T, A(69) + 0.45 + i * 0.45, 0.28)
         if kq <= 0: continue
         ix, iy = W * (GX + GWD * u) + 70 * U, H * (GY - GHT * v) - 80 * U
         ctx.save(); ctx.translate(ix, iy); ctx.scale(kq, kq); ctx.translate(-ix, -iy)
@@ -2911,12 +2911,12 @@ def sh_stages(ctx, T, lt, k):               # « So the plan is to stop slowly, 
 
 def sh_step1(ctx, T, lt, k):                # « Step one: »
     fall_shot(ctx, T, 1.0, 0.060 * W, wig(pose("relax"), T, 0.8), expr="focus", cy=0.56)
-    step_badge(ctx, 1, W * 0.5, H * 0.30, 120 * U, T, A(72))
+    step_badge(ctx, 1, W * 0.5, H * 0.30, 120 * U, T, A(73))
 
 def sh_star(ctx, T, lt, k):                 # « belly down, arms and legs wide, like a star. »
-    kp = ease(clamp((T - A(76)) / 0.55))
+    kp = ease(clamp((T - A(77)) / 0.55))
     P = wig(pmix(pose("relax"), pose("star"), kp), T, 0.6)
-    ks = ease(clamp((T - A(80)) / 0.45))
+    ks = ease(clamp((T - A(81)) / 0.45))
     sky84(ctx, T)
     if ks > 0:
         glow(ctx, W * 0.5, H * 0.47, W * 0.62, (1.0, 0.92, 0.55), 0.35 * ks)
@@ -2943,7 +2943,7 @@ def sh_spread(ctx, T, lt, k):               # « Spread out, the air slows you�
     kr = ease(clamp(lt / 0.55))
     P = wig(pmix(pose("dive"), pose("star"), kr), T, 0.6)
     sky84(ctx, T, sp=lerp(0.42, 0.16, kr), streaks=1.0)
-    ka = ease(clamp((T - A(99)) / 0.4))
+    ka = ease(clamp((T - A(100)) / 0.4))
     for i in range(5):
         xx = W * (0.18 + 0.16 * i); ph = (T * 1.4 + i * 0.29) % 1.0; yy = H * (0.86 - 0.16 * ph)
         arrow(ctx, xx, yy, xx, yy - 190 * U, (0.62, 0.88, 1.0), 16, ka * (1 - ph * 0.6))
@@ -2952,13 +2952,13 @@ def sh_spread(ctx, T, lt, k):               # « Spread out, the air slows you�
 
 def sh_g120(ctx, T, lt, k):                 # « …to about one twenty. »
     blue_bg(ctx, T)
-    v = 180 - 60 * ease(clamp((T - A(101)) / 1.2))
+    v = 180 - 60 * ease(clamp((T - A(102)) / 1.2))
     speedo(ctx, W * 0.5, H * 0.42, W * 0.36, T, v)
 
 def sh_step2(ctx, T, lt, k):                # « Step two: »
     z = lerp(0.70, 0.76, k)
     map_shot(ctx, T, z, 0.50, 0.55)
-    step_badge(ctx, 2, W * 0.5, H * 0.30, 120 * U, T, A(107))
+    step_badge(ctx, 2, W * 0.5, H * 0.30, 120 * U, T, A(108))
 
 def sh_pick(ctx, T, lt, k):                 # « …pick your spot. » : la mire parcourt la carte
     z = lerp(0.78, 0.86, k)
@@ -2982,10 +2982,10 @@ def sh_noroads(ctx, T, lt, k): target_shot(ctx, T, lt, k, "road", 2.2, 2.35)
 def sh_noroofs(ctx, T, lt, k): target_shot(ctx, T, lt, k, "roofs", 2.3, 2.45)
 
 def sh_want(ctx, T, lt, k):                 # « You want a steep slope, thick pine trees, and deep snow. »
-    t1, t2, t3 = A(122), A(124), A(128)
+    t1, t2, t3 = A(123), A(125), A(129)
     keys = [(1.05, 0.60, 0.92), (2.2, 0.40, 0.86), (2.6, 0.64, 0.95)]
     j = 0 if T < t2 - 0.15 else (1 if T < t3 - 0.15 else 2)
-    tj = (A(118), t2 - 0.15, t3 - 0.15)[j]
+    tj = (A(119), t2 - 0.15, t3 - 0.15)[j]
     zz, fx, fy = keys[j]; z = zz * (1 + 0.05 * clamp((T - tj) / 1.2))
     map_shot(ctx, T, z, fx, fy)
     if j == 0:
@@ -2993,10 +2993,10 @@ def sh_want(ctx, T, lt, k):                 # « You want a steep slope, thick p
         reticle(ctx, x_, y_ + 60 * U, 120 * U, T, OKG)
         check_mark(ctx, x_ + 170 * U, y_ - 60 * U, 80 * U, ease(clamp((T - t1) / 0.3)))
     elif j == 1:
-        check_mark(ctx, W * 0.5, H * 0.46, 100 * U, ease(clamp((T - A(124)) / 0.3)))
+        check_mark(ctx, W * 0.5, H * 0.46, 100 * U, ease(clamp((T - A(125)) / 0.3)))
     else:
         snow(ctx, T, 0.9, 0.05)
-        check_mark(ctx, W * 0.5, H * 0.46, 100 * U, ease(clamp((T - A(128)) / 0.3)))
+        check_mark(ctx, W * 0.5, H * 0.46, 100 * U, ease(clamp((T - A(129)) / 0.3)))
 
 def slope_scene(ctx, T, pines=True):
     side_sky(ctx, T)
@@ -3014,8 +3014,8 @@ def sh_flat(ctx, T, lt, k):                 # « Hit flat ground, and you stop d
     _TAG[0] = SIMPL
     side_sky(ctx, T); ground_side(ctx, T, "flat")
     yg = H * 0.60 - 70 * U
-    tc = A(135)
-    if T < tc: by = lerp(H * 0.16, yg, clamp((T - A(132)) / max(0.1, tc - A(132))) ** 2); v = 1.0
+    tc = A(136)
+    if T < tc: by = lerp(H * 0.16, yg, clamp((T - A(133)) / max(0.1, tc - A(133))) ** 2); v = 1.0
     else: by = yg; v = 0.0
     sq = 1.0 if T < tc else 1.0 - 0.35 * math.exp(-(T - tc) * 8)
     ctx.save(); ctx.translate(W * 0.42, by + 70 * U * (1 - sq)); ctx.scale(1 / sq, sq); ball(ctx, 0, 0, 70 * U, T); ctx.restore()
@@ -3027,11 +3027,11 @@ def sh_flat(ctx, T, lt, k):                 # « Hit flat ground, and you stop d
 def sh_angle(ctx, T, lt, k):                # « Hit a slope at an angle, and you slide, » (schéma simplifié)
     _TAG[0] = SIMPL
     slope_scene(ctx, T, pines=False)
-    tc = A(145)
+    tc = A(146)
     x0, y0 = W * 0.18, H * 0.12
     xc = W * 0.30; yc = slope_y(xc) - 66 * U
     if T < tc:
-        u = clamp((T - A(139)) / max(0.1, tc - A(139))); bx, by = lerp(x0, xc, u), lerp(y0, yc, u ** 1.6); v = 1.0
+        u = clamp((T - A(140)) / max(0.1, tc - A(140))); bx, by = lerp(x0, xc, u), lerp(y0, yc, u ** 1.6); v = 1.0
     else:
         u = T - tc; dist = 900 * U * (1 - math.exp(-u * 1.1))
         ang = math.atan2(slope_y(W) - slope_y(0), W); bx = xc + dist * math.cos(ang); by = slope_y(bx) - 66 * U; v = max(0.0, 1 - u / 1.6)
@@ -3058,7 +3058,7 @@ def sh_steer(ctx, T, lt, k):                # « Then steer: »
     fall_shot(ctx, T, lerp(1.0, 1.12, ease(k)), 0.080 * W, wig(pose("relax"), T, 0.8), expr="focus", look=(0.6, 0.0), cy=0.47)
 
 def sh_armsback(ctx, T, lt, k):             # « arms back along your body, legs straight, »
-    ka = ease(clamp((T - A(156)) / 0.6)); kl = ease(clamp((T - A(161)) / 0.5))
+    ka = ease(clamp((T - A(157)) / 0.6)); kl = ease(clamp((T - A(162)) / 0.5))
     P0 = pose("relax"); P1 = pose("track", ll=P0["ll"], rl=P0["rl"])
     P = pmix(pmix(P0, P1, ka), pose("track"), kl)
     fall_shot(ctx, T, 1.0, 0.085 * W, wig(P, T, 0.4), expr="focus", cy=0.45)
@@ -3069,7 +3069,7 @@ def sh_wing(ctx, T, lt, k):                 # « …and you glide forward like a
         x_ = ((ph - T * 1.6) % 1.3) - 0.15
         ctx.new_path(); ctx.move_to(W * x_, H * (0.15 + fx * 0.7)); ctx.line_to(W * (x_ + L), H * (0.15 + fx * 0.7) + 40 * U)
         ctx.set_line_width(5 * U); ctx.set_line_cap(RCAP); rgba(ctx, WHITE, 0.35); ctx.stroke()
-    kw = ease(clamp((T - A(167)) / 0.45))
+    kw = ease(clamp((T - A(168)) / 0.45))
     if kw > 0:
         ctx.save(); ctx.translate(W * 0.5, H * 0.47); ctx.rotate(0.22); ctx.scale(-1, 1)
         ctx.new_path(); ctx.move_to(-W * 0.44, 30 * U); ctx.curve_to(-W * 0.30, -150 * U, W * 0.20, -120 * U, W * 0.46, 10 * U)
@@ -3078,12 +3078,12 @@ def sh_wing(ctx, T, lt, k):                 # « …and you glide forward like a
         ctx.restore()
     glide = 40 * U * math.sin(T * 1.2)
     guy(ctx, W * 0.52, H * 0.47 + glide, 0.060 * W, T, wig(pose("track"), T, 0.3), math.pi / 2 - 0.22, "focus", (0.4, 0.0))
-    arrow(ctx, W * 0.76, H * 0.52 + glide, W * 0.95, H * 0.565 + glide, OKG, 20, ease(clamp((T - A(165)) / 0.5)))
+    arrow(ctx, W * 0.76, H * 0.52 + glide, W * 0.95, H * 0.565 + glide, OKG, 20, ease(clamp((T - A(166)) / 0.5)))
 
 def sh_turn(ctx, T, lt, k):                 # « To turn, just drop one shoulder. »
     sky84(ctx, T, sp=0.08, streaks=0.6)
-    kt = ease(clamp((T - A(173)) / 0.6))
-    ka = ease(clamp((T - A(173) - 0.2) / 0.9))
+    kt = ease(clamp((T - A(174)) / 0.6))
+    ka = ease(clamp((T - A(174) - 0.2) / 0.9))
     rot = math.pi / 2 - 0.22 + 0.42 * kt
     hx, hy = W * 0.50 + math.sin(rot) * 2.75 * 0.060 * W, H * 0.46 - math.cos(rot) * 2.75 * 0.060 * W
     if ka > 0:
@@ -3101,7 +3101,7 @@ def sh_trees(ctx, T, lt, k):                # « Just before the trees, » : la 
     guy(ctx, W * 0.5, H * 0.42, 0.060 * W, T, wig(pose("star"), T, 0.5), 0.0, view="back")
 
 def sh_upright(ctx, T, lt, k):              # « …get upright: feet first, feet together, »
-    kr = ease(clamp(lt / 0.55)); kf = ease(clamp((T - A(184)) / 0.4))
+    kr = ease(clamp(lt / 0.55)); kf = ease(clamp((T - A(185)) / 0.4))
     P0 = pose("star"); P1 = pose("down", ll=(14, 10), rl=(14, 10)); P2 = pose("down")
     P = pmix(pmix(P0, P1, kr), P2, kf)
     sky84(ctx, T, sp=0.22, streaks=1.2)
@@ -3122,7 +3122,7 @@ def sh_protect(ctx, T, lt, k):              # « …arms around your head. »
 SNAPS = None
 def sh_branches(ctx, T, lt, k):             # « Every branch you snap slows you down, »
     side_sky(ctx, T)
-    snaps_t = [A(191), A(193), A(194) + 0.35, A(196) + 0.15]
+    snaps_t = [A(192), A(194), A(195) + 0.35, A(197) + 0.15]
     cam = lt * 900 * U
     ctx.save(); ctx.translate(0, -cam)
     for (fx, hh, night) in ((0.16, 1.9, False), (0.86, 1.7, False)):
@@ -3145,8 +3145,8 @@ def sh_snow(ctx, T, lt, k):                 # « …and the snow absorbs the res
     side_sky(ctx, T)
     for (fx, hh) in ((0.08, 1.0), (0.94, 1.1)): side_pine(ctx, W * fx, H * 0.76, H * 0.62 * hh, T, wf=0.55)
     yb = H * 0.60
-    tc = A(199) - 0.10
-    if T < tc: gy = lerp(H * 0.20, yb, clamp((T - A(197)) / max(0.1, tc - A(197))) ** 2)
+    tc = A(200) - 0.10
+    if T < tc: gy = lerp(H * 0.20, yb, clamp((T - A(198)) / max(0.1, tc - A(198))) ** 2)
     else: gy = yb + 120 * U * ease(clamp((T - tc) / 0.35))
     guy(ctx, W * 0.5, gy, 0.065 * W, T, pose("upright"), 0.0, "focus" if T < tc else "daze", (0, 0.2))
     snow_ground(ctx, yb + 40 * U, T)
@@ -3191,7 +3191,7 @@ def sh_npines(ctx, T, lt, k):               # « …into snowy pine trees, »
     night44(ctx, T, beams=0.2, moon_=True)
     cam = lt * 700 * U
     ctx.save(); ctx.translate(0, -cam)
-    snt = [A(216) + 0.15, A(217) + 0.20, A(218) + 0.30]
+    snt = [A(217) + 0.15, A(218) + 0.20, A(219) + 0.30]
     for (fx, hh) in ((0.20, 1.6), (0.80, 1.5)):
         sn = [(-1 if fx < 0.5 else 1, 5 - i, ease(clamp((T - ts) / 0.18))) for i, ts in enumerate(snt)]
         side_pine(ctx, W * fx, H * 1.85, H * hh, T, sn, night=True, wf=0.45)
@@ -3205,7 +3205,7 @@ def sh_survived(ctx, T, lt, k):             # « …and survived with a sprained
     for (fx, hh) in ((0.10, 0.9), (0.26, 0.7), (0.80, 0.8), (0.95, 1.0)):
         side_pine(ctx, W * fx, H * 0.62, H * 0.40 * hh, T, night=True, wf=0.6)
     snow_ground(ctx, H * 0.58, T, night=True)
-    kb = ease(clamp((T - A(223)) / 0.4))
+    kb = ease(clamp((T - A(224)) / 0.4))
     ctx.save(); zoom(ctx, W * 0.5, H * 0.52, lerp(1.0, 1.10, k))
     sil_sit(ctx, W * 0.34, H * 0.590, 0.135 * W, T, bandage=kb)
     ctx.restore()
@@ -3215,10 +3215,10 @@ def sh_odds(ctx, T, lt, k):                 # « Your odds are still tiny. »
     fall_shot(ctx, T, 1.0, 0.070 * W, wig(pose("relax"), T, 0.8), expr="worry", cy=0.50)
     x0, y0, w_, h_ = W * 0.14, H * 0.24, W * 0.72, 60 * U
     rrect(ctx, x0 - 8 * U, y0 - 8 * U, w_ + 16 * U, h_ + 16 * U, h_ / 2 + 8 * U); rgba(ctx, (0.02, 0.03, 0.10), 0.7); ctx.fill()
-    fk = 0.035 * ease(clamp((T - A(229)) / 0.5)) + 0.004 * math.sin(T * 8)
+    fk = 0.035 * ease(clamp((T - A(230)) / 0.5)) + 0.004 * math.sin(T * 8)
     rrect(ctx, x0, y0, max(h_, w_ * fk), h_, h_ / 2); rgba(ctx, NOC, 1); ctx.fill()
 
-LESSON = (("SLOPE", 232, WARM), ("TREES", 233, (0.52, 0.94, 0.62)), ("SNOW", 234, ICE))
+LESSON = (("SLOPE", 233, WARM), ("TREES", 234, (0.52, 0.94, 0.62)), ("SNOW", 235, ICE))
 def sh_lesson(ctx, T, lt, k):               # « But remember: slope, trees, snow. » (+ fin)
     fall_shot(ctx, T, 1.0, 0.068 * W, wig(pose("star"), T, 0.6), expr="calm", cy=0.665)
     g = cairo.RadialGradient(W * 0.5, H * 0.36, 0, W * 0.5, H * 0.36, W * 0.70)
@@ -3241,16 +3241,16 @@ def sh_lesson(ctx, T, lt, k):               # « But remember: slope, trees, sno
     ctx.pop_group_to_source(); ctx.paint_with_alpha(af)
 
 SHOTS = [
-    (0.0, sh_hook), (A(8), sh_alt), (A(11), sh_back), (A(14), sh_timer), (A(19), sh_plan),
-    (A(22), sh_lake), (A(31), sh_bad), (A(33), sh_water), (A(44), sh_concrete),
-    (A(51), sh_notfall), (A(59), sh_sudden), (A(63), sh_stages),
-    (A(72), sh_step1), (A(74), sh_star), (A(83), sh_head), (A(91), sh_g180), (A(97), sh_spread), (A(101), sh_g120),
-    (A(107), sh_step2), (A(109), sh_pick), (A(112), sh_nowater), (A(114), sh_noroads), (A(116), sh_noroofs), (A(118), sh_want),
-    (A(129), sh_why), (A(132), sh_flat), (A(139), sh_angle), (A(148), sh_cmp),
-    (A(154), sh_steer), (A(156), sh_armsback), (A(163), sh_wing), (A(170), sh_turn),
-    (A(176), sh_trees), (A(180), sh_upright), (A(186), sh_protect), (A(190), sh_branches), (A(197), sh_snow), (A(203), sh_crazy),
-    (A(205), sh_1944), (A(207), sh_gunner), (A(211), sh_18000), (A(215), sh_npines), (A(219), sh_survived),
-    (A(225), sh_odds), (A(230), sh_lesson),
+    (0.0, sh_hook), (A(9), sh_back), (A(11), sh_alt), (A(15), sh_timer), (A(20), sh_plan),
+    (A(23), sh_lake), (A(32), sh_bad), (A(34), sh_water), (A(45), sh_concrete),
+    (A(52), sh_notfall), (A(60), sh_sudden), (A(64), sh_stages),
+    (A(73), sh_step1), (A(75), sh_star), (A(84), sh_head), (A(92), sh_g180), (A(98), sh_spread), (A(102), sh_g120),
+    (A(108), sh_step2), (A(110), sh_pick), (A(113), sh_nowater), (A(115), sh_noroads), (A(117), sh_noroofs), (A(119), sh_want),
+    (A(130), sh_why), (A(133), sh_flat), (A(140), sh_angle), (A(149), sh_cmp),
+    (A(155), sh_steer), (A(157), sh_armsback), (A(164), sh_wing), (A(171), sh_turn),
+    (A(177), sh_trees), (A(181), sh_upright), (A(187), sh_protect), (A(191), sh_branches), (A(198), sh_snow), (A(204), sh_crazy),
+    (A(206), sh_1944), (A(208), sh_gunner), (A(212), sh_18000), (A(216), sh_npines), (A(220), sh_survived),
+    (A(226), sh_odds), (A(231), sh_lesson),
 ]
 
 def draw_shot(ctx, T):
@@ -3269,58 +3269,61 @@ def titles(ctx, T):
         al, kin = vis(a, b)
         if al > 0: stext(ctx, s, W * 0.5, H * y + (1 - kin) * 24 * U, size * U, col, al, maxw or W * 0.88)
     end_t = globals().get("TOTAL", TEND)
-    ttl("NO PARACHUTE", -1, A(8) - 0.02, 160, WHITE)
-    if A(8) <= T < A(11):
+    al, kin = vis(-1, A(11) - 0.02)                     # la question, dès la 1re image (accroche A choisie par Nazik)
+    if al > 0:
+        stext(ctx, "HOW WOULD YOU", W * 0.5, H * (P1 - 0.004), 140 * U, WHITE, al, W * 0.90)
+        stext(ctx, "SURVIVE?", W * 0.5, H * (P1 + 0.060), 190 * U, WARM, al, W * 0.90)
+    if A(11) <= T < A(15):
         stext(ctx, f"{_ALT[0]:,} FT", W * 0.5, H * (P1 + 0.012), 170 * U, WARM, 1.0, W * 0.86)
-    ttl("THE PLAN", A(20), A(22) - 0.02, 170, WARM)
-    ttl("AIM FOR A LAKE?", A(27), A(31) - 0.02, 140, (0.62, 0.86, 1.0))
-    ttl("BAD IDEA!", A(31), A(33) - 0.02, 180, NOC)
-    ttl("NO TIME TO MOVE", A(36), A(44) - 0.02, 130, WHITE)
-    ttl("LIKE CONCRETE", A(48), A(51) - 0.02, 150, (0.82, 0.84, 0.90))
-    ttl("NOT THE FALL", A(53), A(59) - 0.02, 160, WHITE)
-    ttl("THE SUDDEN STOP", A(60), A(63) - 0.02, 135, NOC)
-    ttl("STOP SLOWLY", A(68), A(70) - 0.02, 150, OKG)
-    ttl("IN STAGES", A(70), A(72) - 0.02, 170, OKG)
-    ttl("BELLY DOWN", A(74), A(76) - 0.02, 160, WHITE)
-    ttl("ARMS AND LEGS WIDE", A(76), A(80) - 0.02, 120, WHITE)
-    ttl("LIKE A STAR", A(80), A(83) - 0.02, 160, WARM)
-    ttl("HEAD FIRST", A(83), A(91) - 0.02, 160, NOC)
-    ttl("SPREAD OUT", A(97), A(101) - 0.02, 160, (0.62, 0.88, 1.0))
-    ttl("PICK YOUR SPOT", A(109), A(112) - 0.02, 140, WARM)
-    ttl("NO WATER", A(112), A(114) - 0.02, 170, NOC)
-    ttl("NO ROADS", A(114), A(116) - 0.02, 170, NOC)
-    ttl("NO ROOFS", A(116), A(118) - 0.02, 170, NOC)
-    ttl("STEEP SLOPE", A(121), A(123) - 0.02, 160, OKG)
-    ttl("PINE TREES", A(123), A(127) - 0.02, 160, OKG)
-    ttl("DEEP SNOW", A(127), A(129) - 0.02, 170, OKG)
-    ttl("WHY A SLOPE?", A(129), A(132) - 0.02, 150, WARM)
-    ttl("FLAT = SUDDEN STOP", A(132), A(139) - 0.02, 120, NOC)
-    ttl("SLOPE = YOU SLIDE", A(139), A(148) - 0.02, 120, OKG)
-    ttl("A SLOWER STOP", A(148), A(154) - 0.02, 140, OKG)
-    ttl("STEER", A(154), A(156) - 0.02, 190, WARM)
-    ttl("ARMS BACK", A(156), A(161) - 0.02, 170, WHITE)
-    ttl("LEGS STRAIGHT", A(161), A(163) - 0.02, 150, WHITE)
-    ttl("LIKE A WING", A(165), A(170) - 0.02, 160, (0.62, 0.88, 1.0))
-    ttl("DROP ONE SHOULDER", A(172), A(176) - 0.02, 125, WARM)
-    ttl("BEFORE THE TREES", A(176), A(180) - 0.02, 130, OKG)
-    ttl("FEET FIRST", A(182), A(184) - 0.02, 170, WARM)
-    ttl("FEET TOGETHER", A(184), A(186) - 0.02, 150, WARM)
-    ttl("PROTECT YOUR HEAD", A(186), A(190) - 0.02, 125, WARM)
-    ttl("EVERY BRANCH BRAKES", A(190), A(197) - 0.02, 115, OKG)
-    ttl("SNOW DOES THE REST", A(197), A(203) - 0.02, 120, ICE)
-    ttl("SOUNDS CRAZY?", A(203), A(205) - 0.02, 150, WARM)
-    if A(205) <= T < A(207):
-        yr = int(round(lerp(2026, 1944, ease(clamp((T - A(205)) / 0.45)))))
-        stext(ctx, str(yr), W * 0.5, H * (P1 + 0.030), 230 * U, WARM, ease(clamp((T - A(205)) / 0.15)), W * 0.86)
-    ttl("RAF REAR GUNNER", A(207), A(209) - 0.02, 135, ICE)
-    ttl("NICHOLAS ALKEMADE", A(209), A(211) - 0.02, 125, WHITE)
-    ttl("18,000 FEET", A(212), A(215) - 0.02, 170, WARM)
-    ttl("SNOWY PINE TREES", A(215), A(219) - 0.02, 130, ICE)
-    ttl("HE SURVIVED", A(220), A(223) - 0.02, 160, OKG)
-    ttl("A SPRAINED LEG", A(223), A(225) - 0.02, 145, WHITE)
-    ttl("TINY ODDS", A(226), A(230) - 0.02, 170, NOC)
+    ttl("THE PLAN", A(21), A(23) - 0.02, 170, WARM)
+    ttl("AIM FOR A LAKE?", A(28), A(32) - 0.02, 140, (0.62, 0.86, 1.0))
+    ttl("BAD IDEA!", A(32), A(34) - 0.02, 180, NOC)
+    ttl("NO TIME TO MOVE", A(37), A(45) - 0.02, 130, WHITE)
+    ttl("LIKE CONCRETE", A(49), A(52) - 0.02, 150, (0.82, 0.84, 0.90))
+    ttl("NOT THE FALL", A(54), A(60) - 0.02, 160, WHITE)
+    ttl("THE SUDDEN STOP", A(61), A(64) - 0.02, 135, NOC)
+    ttl("STOP SLOWLY", A(69), A(71) - 0.02, 150, OKG)
+    ttl("IN STAGES", A(71), A(73) - 0.02, 170, OKG)
+    ttl("BELLY DOWN", A(75), A(77) - 0.02, 160, WHITE)
+    ttl("ARMS AND LEGS WIDE", A(77), A(81) - 0.02, 120, WHITE)
+    ttl("LIKE A STAR", A(81), A(84) - 0.02, 160, WARM)
+    ttl("HEAD FIRST", A(84), A(92) - 0.02, 160, NOC)
+    ttl("SPREAD OUT", A(98), A(102) - 0.02, 160, (0.62, 0.88, 1.0))
+    ttl("PICK YOUR SPOT", A(110), A(113) - 0.02, 140, WARM)
+    ttl("NO WATER", A(113), A(115) - 0.02, 170, NOC)
+    ttl("NO ROADS", A(115), A(117) - 0.02, 170, NOC)
+    ttl("NO ROOFS", A(117), A(119) - 0.02, 170, NOC)
+    ttl("STEEP SLOPE", A(122), A(124) - 0.02, 160, OKG)
+    ttl("PINE TREES", A(124), A(128) - 0.02, 160, OKG)
+    ttl("DEEP SNOW", A(128), A(130) - 0.02, 170, OKG)
+    ttl("WHY A SLOPE?", A(130), A(133) - 0.02, 150, WARM)
+    ttl("FLAT = SUDDEN STOP", A(133), A(140) - 0.02, 120, NOC)
+    ttl("SLOPE = YOU SLIDE", A(140), A(149) - 0.02, 120, OKG)
+    ttl("A SLOWER STOP", A(149), A(155) - 0.02, 140, OKG)
+    ttl("STEER", A(155), A(157) - 0.02, 190, WARM)
+    ttl("ARMS BACK", A(157), A(162) - 0.02, 170, WHITE)
+    ttl("LEGS STRAIGHT", A(162), A(164) - 0.02, 150, WHITE)
+    ttl("LIKE A WING", A(166), A(171) - 0.02, 160, (0.62, 0.88, 1.0))
+    ttl("DROP ONE SHOULDER", A(173), A(177) - 0.02, 125, WARM)
+    ttl("BEFORE THE TREES", A(177), A(181) - 0.02, 130, OKG)
+    ttl("FEET FIRST", A(183), A(185) - 0.02, 170, WARM)
+    ttl("FEET TOGETHER", A(185), A(187) - 0.02, 150, WARM)
+    ttl("PROTECT YOUR HEAD", A(187), A(191) - 0.02, 125, WARM)
+    ttl("EVERY BRANCH BRAKES", A(191), A(198) - 0.02, 115, OKG)
+    ttl("SNOW DOES THE REST", A(198), A(204) - 0.02, 120, ICE)
+    ttl("SOUNDS CRAZY?", A(204), A(206) - 0.02, 150, WARM)
+    if A(206) <= T < A(208):
+        yr = int(round(lerp(2026, 1944, ease(clamp((T - A(206)) / 0.45)))))
+        stext(ctx, str(yr), W * 0.5, H * (P1 + 0.030), 230 * U, WARM, ease(clamp((T - A(206)) / 0.15)), W * 0.86)
+    ttl("RAF REAR GUNNER", A(208), A(210) - 0.02, 135, ICE)
+    ttl("NICHOLAS ALKEMADE", A(210), A(212) - 0.02, 125, WHITE)
+    ttl("18,000 FEET", A(213), A(216) - 0.02, 170, WARM)
+    ttl("SNOWY PINE TREES", A(216), A(220) - 0.02, 130, ICE)
+    ttl("HE SURVIVED", A(221), A(224) - 0.02, 160, OKG)
+    ttl("A SPRAINED LEG", A(224), A(226) - 0.02, 145, WHITE)
+    ttl("TINY ODDS", A(227), A(231) - 0.02, 170, NOC)
     _lend = EC_T0 + 0.22 if EC_T0 else end_t
-    ttl("REMEMBER", A(231), _lend, 120, WHITE, y=P1 + 0.020)
+    ttl("REMEMBER", A(232), _lend, 120, WHITE, y=P1 + 0.020)
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
@@ -3342,24 +3345,31 @@ SCENES = {sc: _mk(sc) for sc in SCN}
 SHORT_SCENES = list(SCN)
 
 # ---------------------------------------------------------------- affiche 9:16 et miniature verticale (= l'image 1 + nos titres)
+def _pill(ctx, s, x, y, size):
+    font(ctx, size); tw = ctx.text_extents(s).width; pw, ph = tw + size * 1.3, size * 1.55
+    rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, ph / 2); rgba(ctx, NOC, 1); ctx.fill()
+    text(ctx, s, x, y, size, WHITE, 1.0)
+
 def _cover(ctx, safe):
     T = 0.40
     if not safe:
         sky84(ctx, T)
-        airliner(ctx, W * 0.80, H * 0.245, W * 0.26, 1.0, -0.05)
+        airliner(ctx, W * 0.80, H * 0.300, W * 0.24, 1.0, -0.05)
         guy(ctx, W * 0.50, H * 0.54, 0.105 * W, T, pose("flail"), 0.0, "shock", (0, -0.6))
         sky_front(ctx, T)
         scrim(ctx, 0.30, 0.55)
-        stext(ctx, "NO PARACHUTE", W * 0.5, H * 0.115, 165 * U, WHITE, 1.0, W * 0.90, halo=1.4)
-        stext(ctx, "3 MINUTES", W * 0.5, H * 0.185, 175 * U, WARM, 1.0, W * 0.86, halo=1.4)
+        stext(ctx, "HOW WOULD YOU", W * 0.5, H * 0.110, 150 * U, WHITE, 1.0, W * 0.90, halo=1.4)
+        stext(ctx, "SURVIVE?", W * 0.5, H * 0.178, 200 * U, WARM, 1.0, W * 0.90, halo=1.4)
+        _pill(ctx, "NO PARACHUTE", W * 0.5, H * 0.256, 66 * U)
     else:
         sky84(ctx, T)
-        airliner(ctx, W * 0.80, H * 0.378, W * 0.21, 1.0, -0.05)
-        guy(ctx, W * 0.50, H * 0.585, 0.082 * W, T, pose("flail"), 0.0, "shock", (0, -0.6))
+        airliner(ctx, W * 0.81, H * 0.410, W * 0.19, 1.0, -0.05)
+        guy(ctx, W * 0.50, H * 0.610, 0.078 * W, T, pose("flail"), 0.0, "shock", (0, -0.6))
         sky_front(ctx, T)
         scrim(ctx, 0.36, 0.55)
-        stext(ctx, "NO PARACHUTE", W * 0.5, H * 0.245, 160 * U, WHITE, 1.0, W * 0.90, halo=1.4)
-        stext(ctx, "3 MINUTES", W * 0.5, H * 0.305, 170 * U, WARM, 1.0, W * 0.86, halo=1.4)
+        stext(ctx, "HOW WOULD YOU", W * 0.5, H * 0.240, 140 * U, WHITE, 1.0, W * 0.90, halo=1.4)
+        stext(ctx, "SURVIVE?", W * 0.5, H * 0.302, 185 * U, WARM, 1.0, W * 0.90, halo=1.4)
+        _pill(ctx, "NO PARACHUTE", W * 0.5, H * 0.372, 60 * U)
 
 def cover(ctx):
     """Affiche 9:16 (TikTok, Instagram, Facebook) : l'image 1 (la chute, l'avion qui s'éloigne) + « NO PARACHUTE · 3 MINUTES »."""
@@ -3377,21 +3387,21 @@ def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t
 _f("wind", 0.0, 0.55)
 for (t_, fn) in SHOTS[1:]:
     _s("whoosh", t_ - 0.08, 0.13)
-for i in range(3): _s("tick", A(17) + i * 1.0, 0.30)
-_f("thud", A(43) - 0.15, 0.55)
-_f("crack", A(50), 0.40)
-_f("thud", A(62) + 0.30, 0.40)
-for i in range(3): _s("ding", A(68) + 0.45 + i * 0.45, 0.14)
-_f("pop", A(72), 0.30); _f("pop", A(107), 0.30)
-_s("shimmer", A(80), 0.30)
-_s("riser", A(83), 0.22)
-for t_ in (A(112), A(114), A(116)): _f("stamp", t_ + 0.05, 0.30)
-for t_ in (A(122), A(124), A(128)): _s("ding", t_, 0.22)
-_f("thud", A(135), 0.55)
-for t_ in (A(191), A(193), A(194) + 0.35, A(196) + 0.15): _f("crack", t_, 0.42)
-_f("poof", A(199) - 0.10, 0.55)
-for t_ in (A(216) + 0.15, A(217) + 0.20, A(218) + 0.30): _f("crack", t_, 0.32)
-_f("stamp", A(220), 0.30)
-for t_ in (A(232), A(233), A(234)): _f("pop", t_, 0.30)
+for i in range(3): _s("tick", A(18) + i * 1.0, 0.30)
+_f("thud", A(44) - 0.15, 0.55)
+_f("crack", A(51), 0.40)
+_f("thud", A(63) + 0.30, 0.40)
+for i in range(3): _s("ding", A(69) + 0.45 + i * 0.45, 0.14)
+_f("pop", A(73), 0.30); _f("pop", A(108), 0.30)
+_s("shimmer", A(81), 0.30)
+_s("riser", A(84), 0.22)
+for t_ in (A(113), A(115), A(117)): _f("stamp", t_ + 0.05, 0.30)
+for t_ in (A(123), A(125), A(129)): _s("ding", t_, 0.22)
+_f("thud", A(136), 0.55)
+for t_ in (A(192), A(194), A(195) + 0.35, A(197) + 0.15): _f("crack", t_, 0.42)
+_f("poof", A(200) - 0.10, 0.55)
+for t_ in (A(217) + 0.15, A(218) + 0.20, A(219) + 0.30): _f("crack", t_, 0.32)
+_f("stamp", A(221), 0.30)
+for t_ in (A(233), A(234), A(235)): _f("pop", t_, 0.30)
 if EC_T0:
     _s("whoosh", EC_T0 - 0.05, 0.14); _f("pop", EC_T0 + 0.36, 0.24); _s("ding", EC_T0 + 0.72, 0.30)

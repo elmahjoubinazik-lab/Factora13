@@ -14,10 +14,10 @@ def lp(x, f): return sosfilt(butter(2, f, btype="low", fs=SR, output="sos"), x)
 def norm(x, db): return x / (np.abs(x).max() + 1e-9) * 10 ** (db / 20)
 
 # vent : bruit filtré, rafales lentes ; enveloppe = plans dans le ciel (fort), autres plans (faible)
-dur = A(234) + 8.0; n = int(dur * SR); t = np.arange(n) / SR
+dur = A(235) + 8.0; n = int(dur * SR); t = np.arange(n) / SR
 wind = bp(rng.standard_normal(n), 180, 1400) * 0.7 + bp(rng.standard_normal(n), 1800, 4200) * 0.25
 gust = 0.65 + 0.35 * np.sin(2 * np.pi * 0.23 * t) * np.sin(2 * np.pi * 0.071 * t + 1.0)
-sky = [(0.0, A(22)), (A(51), A(59)), (A(72), A(91)), (A(97), A(101)), (A(154), A(190)), (A(211), A(219)), (A(225), dur)]
+sky = [(0.0, A(23)), (A(52), A(60)), (A(73), A(92)), (A(98), A(102)), (A(155), A(191)), (A(212), A(220)), (A(226), dur)]
 env = np.full(n, 0.18)
 for a, b in sky: env[(t >= a) & (t < b)] = 1.0
 env = np.convolve(env, np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
