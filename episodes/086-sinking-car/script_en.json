@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "Your car just went off a bridge. You have about one minute."
+  ]
+ },
+ {
+  "scene": "door",
+  "text": [
+   "Your first instinct is the door. But it won't budge: the water outside is pushing it shut."
+  ]
+ },
+ {
+  "scene": "myth",
+  "text": [
+   "That's why some videos tell you: wait until the car fills up, then open the door. Safety experts call that deadly advice, because by then, you're underwater."
+  ]
+ },
+ {
+  "scene": "plan",
+  "text": [
+   "Instead, a scientist who has studied over a hundred sinking cars says: remember four words."
+  ]
+ },
+ {
+  "scene": "seatbelt",
+  "text": [
+   "First, seatbelt off. And don't call nine-one-one yet: every second counts."
+  ]
+ },
+ {
+  "scene": "window",
+  "text": [
+   "Then, open your window. Power windows usually keep working for up to a minute. If it won't open, break it with an escape tool."
+  ]
+ },
+ {
+  "scene": "children",
+  "text": [
+   "Next, children: push them out before you, because once you're out, it's very hard to get back in."
+  ]
+ },
+ {
+  "scene": "out",
+  "text": [
+   "Finally, you get out, and swim to the surface."
+  ]
+ },
+ {
+  "scene": "glass",
+  "text": [
+   "One more thing: about a third of twenty-eighteen cars have laminated side windows, and escape tools can't break them. So check the little label in the corner of your windows today."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "Remember: seatbelt, window, children, out. And send this to someone who drives."
+  ]
+ }
+]

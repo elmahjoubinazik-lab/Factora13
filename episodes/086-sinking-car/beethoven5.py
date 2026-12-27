@@ -37,7 +37,7 @@ UNITS = [
 
 def build(t_final):
     # nombre de mesures : intro de Beethoven (6 mesures, points d'orgue écrits en valeurs longues) + k demi-boucles de 8
-    k = max(1, round((t_final / 1.2 - 6) / 8))
+    k = max(1, round((t_final / 1.0 - 6) / 8))     # mesure ≈ 1 s : croches ≈ 0,24 s, comme un tic-tac
     nbars = 6 + 8 * k
     qbpm = 60.0 * nbars * BAR_Q / t_final
     ev = []

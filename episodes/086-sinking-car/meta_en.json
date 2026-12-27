@@ -1,0 +1,91 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.05)",
+  "max_pause": 0.24
+ },
+ "music_file": "rw/music.wav",
+ "music_gain_db": -9,
+ "theme": "how",
+ "title": "How to Escape a Sinking Car 🚗",
+ "short_title": "How to Escape a Sinking Car 🚗",
+ "title_options": [
+  "How to Escape a Sinking Car 🚗",
+  "You Have 60 Seconds in a Sinking Car 😱",
+  "Don't Open the Door in a Sinking Car 😳"
+ ],
+ "lesson": "Seatbelt. Window. Children. Out.",
+ "runway_tasks": {
+  "voice": "ee47bce1-e1b9-48dc-bbed-2b05d0d1d153 (une seule prise pour toute la narration)"
+ },
+ "source_video": "deux vidéos envoyées par Nazik le 2026-12-27 (dessin animé TikTok « 60 seconds to get out » et démonstration de plongeurs) : même sujet, notre texte (le mythe « attendre que la voiture se remplisse » y est corrigé), nos dessins",
+ "music_credit": "Background music: an original arrangement based on the opening of Beethoven's Symphony No. 5 in C minor, Op. 67 (1808, public domain).",
+ "seo_intro": "How do you escape a sinking car? Remember four words: seatbelt, window, children, out.\nWater pressure holds the doors shut, so don't wait for the car to fill up. Get out through the window in the first minute, while power windows usually still work, or break the glass with an escape tool.",
+ "comment": "Did you know about the window label? Check yours and tell us: laminated or tempered? 🚗👇",
+ "hashtags": [
+  "#carsafety",
+  "#sinkingcar",
+  "#survivaltips"
+ ],
+ "tags": [
+  "how to escape a sinking car",
+  "how to get out of a sinking car",
+  "sinking car escape",
+  "car underwater escape",
+  "car in water what to do",
+  "car went off a bridge",
+  "car falls into water",
+  "seatbelt window children out",
+  "car escape tool",
+  "car window breaker",
+  "laminated side windows",
+  "laminated vs tempered glass",
+  "can you open a car door underwater",
+  "power windows underwater",
+  "car safety tips",
+  "survival tips",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "related": [
+  "kD1qUpYu944",
+  "eF-ma0NSTYQ",
+  "IRl4HGDMvr0"
+ ],
+ "sources_text": "University of Manitoba, Prof. Gordon Giesbrecht's research on more than 100 vehicle submersions and his protocol \"Seatbelts, Windows, Children, Out\" (also on KUOW and NPR, 2024). AAA newsroom, escape-tool tests (2019): about one third of 2018 model-year vehicles had laminated side windows, which the tools could not break; check the label in the corner of the window. AAA Club Alliance and Cars.com on what to do in a sinking car (power windows may work for a short time; waiting for the car to fill up is dangerous).",
+ "disclaimer": "Educational content, not a substitute for official safety training. Original illustrations (simplified diagrams, not to scale). Synthetic voice. Music: original arrangement based on the opening of Ludwig van Beethoven's Symphony No. 5 in C minor, Op. 67 (1808; public domain), written as MIDI and played with the FluidR3_GM soundfont (MIT license); no existing recording is used.",
+ "tiktok_text": "How to escape a sinking car 🚗 Your car just went off a bridge. You have about one minute. The door won't budge: the water outside is pushing it shut. And waiting for the car to fill up before opening the door? Safety experts call that deadly advice. Instead, remember four words: seatbelt, window, children, out. Seatbelt off, and don't call 911 yet. Open the window while power windows still work, or break it with an escape tool. Push the children out first, then get out and swim to the surface. One more thing: about a third of 2018 cars have laminated side windows, and escape tools can't break them. So check the little label in the corner of your windows today.\n\nSend this to someone who drives 🚗\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #carsafety #sinkingcar",
+ "instagram_text": "How to escape a sinking car 🚗 Your car just went off a bridge. You have about one minute. The door won't budge: the water outside is pushing it shut. And waiting for the car to fill up before opening the door? Safety experts call that deadly advice. Instead, remember four words: seatbelt, window, children, out. Seatbelt off, and don't call 911 yet. Open the window while power windows still work, or break it with an escape tool. Push the children out first, then get out and swim to the surface. One more thing: about a third of 2018 cars have laminated side windows, and escape tools can't break them. So check the little label in the corner of your windows today.\n\nSend this to someone who drives 🚗\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #factora #carsafety #sinkingcar",
+ "facebook_text": "How to escape a sinking car 🚗 Your car just went off a bridge. You have about one minute. The door won't budge: the water outside is pushing it shut. And waiting for the car to fill up before opening the door? Safety experts call that deadly advice. Instead, remember four words: seatbelt, window, children, out. Seatbelt off, and don't call 911 yet. Open the window while power windows still work, or break it with an escape tool. Push the children out first, then get out and swim to the surface. One more thing: about a third of 2018 cars have laminated side windows, and escape tools can't break them. So check the little label in the corner of your windows today.\n\nSend this to someone who drives 🚗\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#carsafety #sinkingcar #survivaltips",
+ "x_text": "Your car goes off a bridge. You have about a minute. 🚗\n\nDon't wait for it to fill up. Remember 4 words: seatbelt, window, children, out.\n\nAnd check the label in your window corner: escape tools can't break laminated glass. #carsafety",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "description_youtube_geo": "description_youtube_geo.txt (version GEO/SEO : réponse directe, bloc QUICK ANSWER, FAQ, sources citées ; à utiliser à la place de build/description_short.txt)"
+}
