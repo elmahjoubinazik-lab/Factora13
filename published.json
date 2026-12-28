@@ -2620,6 +2620,16 @@
      "likes": 8,
      "commentaires": 0,
      "pourcentage_moyen_regarde": "pas encore disponible"
+    },
+    "youtube_32min": {
+     "releve": "2026-12-28 23h46 (tableau de bord Studio, capture de Nazik)",
+     "vues": 314,
+     "likes": 9,
+     "commentaires": 1,
+     "classement": "7 sur 10 (vues des 32 premières minutes, parmi les 10 derniers contenus)",
+     "vs_habitude": "coche verte (dans la fourchette habituelle)",
+     "rythme": "+63 vues en 3 min depuis le relevé de 23 h 43 (≈ 20 vues/min)",
+     "commentaires_sans_reponse": 0
     }
    }
   }
