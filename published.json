@@ -2528,6 +2528,20 @@
      },
      "courbe": "palier court vers 1 h 30–2 h (≈ 1 150 vues), puis montée continue ; la pente augmente vers 13–14 h après la publication (≈ 9 h du matin à New York, publication à 19 h 56 NY la veille) — hypothèse : réveil du public américain",
      "note": "111 vues venues de la recherche : le titre « How to Survive Falling From a Plane » correspond à ce que les gens tapent ; trafic de recherche durable"
+    },
+    "youtube_48h": {
+     "releve": "2026-12-28 14h17 (capture Studio envoyée par Nazik, onglet Aperçu : rétention + temps réel)",
+     "vues_temps_reel_48h": 3881,
+     "sources": {
+      "flux_shorts": 3600,
+      "recherche_youtube": 181,
+      "autres_fonctionnalites": 25,
+      "pages_chaine": 3,
+      "navigation": 1
+     },
+     "retention": "77 % regardent encore à ≈ 0:30 (« dans la moyenne », Studio) ; courbe ≈ 105 % à 0:00 (revisionnages du début), ≈ 81 % à 0:08, ≈ 70 % à 1:00, puis chute forte à partir de ≈ 1:10 (leçon à 72,8 s + écran de fin) jusqu'à ≈ 20 % à 1:20",
+     "courbe": "pic au lancement puis flux régulier pendant 48 h, barres un peu plus hautes sur les dernières heures (diffusion qui continue, pas de palier net)",
+     "note": "≈ 4,7 % des vues viennent de la recherche YouTube : le titre « How to… » correspond à une requête tapée ; hypothèse à vérifier sur la 086 (« How to Escape a Sinking Car »)"
     }
    },
    "x_teaser": "build/how-to-survive-falling-from-a-plane-x-teaser.mp4 (25 s : la vidéo coupée juste avant le plan + carton « Watch the full video on YouTube », pour X et Facebook, lien en réponse)"
