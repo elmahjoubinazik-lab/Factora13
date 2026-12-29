@@ -2542,6 +2542,16 @@
      "retention": "77 % regardent encore à ≈ 0:30 (« dans la moyenne », Studio) ; courbe ≈ 105 % à 0:00 (revisionnages du début), ≈ 81 % à 0:08, ≈ 70 % à 1:00, puis chute forte à partir de ≈ 1:10 (leçon à 72,8 s + écran de fin) jusqu'à ≈ 20 % à 1:20",
      "courbe": "pic au lancement puis flux régulier pendant 48 h, barres un peu plus hautes sur les dernières heures (diffusion qui continue, pas de palier net)",
      "note": "≈ 4,7 % des vues viennent de la recherche YouTube : le titre « How to… » correspond à une requête tapée ; hypothèse à vérifier sur la 086 (« How to Escape a Sinking Car »)"
+    },
+    "youtube_2j17h": {
+     "releve": "2026-12-29 19h11 (capture Studio de Nazik, fiche de la vidéo) ; API 2026-12-29 : 4 095 vues, 53 j'aime, 9 commentaires",
+     "vues": 4100,
+     "likes": 53,
+     "commentaires": 9,
+     "classement": "1 sur 10",
+     "pourcentage_moyen_regarde": 78.5,
+     "vs_habitude": "vues, pourcentage regardé et j'aime en hausse (3 flèches vertes)",
+     "note": "diffusion qui ralentit : 3 881 à 48 h → 4 095 à ≈ 65 h (+214 en 17 h) ; taux de j'aime ≈ 1,3 % (genre viral de référence ≈ 2,5–4 %)"
     }
    },
    "x_teaser": "build/how-to-survive-falling-from-a-plane-x-teaser.mp4 (25 s : la vidéo coupée juste avant le plan + carton « Watch the full video on YouTube », pour X et Facebook, lien en réponse)"
@@ -2599,8 +2609,8 @@
    "date": "2026-12-28",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "public (mis en ligne par Nazik ≈ 29 min avant sa capture Studio de 23 h 43 le 2026-12-28, heure de son téléphone, donc vers 23 h 14 ≈ 17 h 14 à New York) ; id YouTube pas encore relevé",
+   "short_id": "CUY9lw_jENo",
+   "status": "public (mis en ligne par Nazik ≈ 29 min avant sa capture Studio de 23 h 43 le 2026-12-28, heure de son téléphone, donc vers 23 h 14 ≈ 17 h 14 à New York)",
    "theme": "how",
    "title_options": [
     "How to Escape a Sinking Car 🚗",
@@ -2630,6 +2640,13 @@
      "vs_habitude": "coche verte (dans la fourchette habituelle)",
      "rythme": "+63 vues en 3 min depuis le relevé de 23 h 43 (≈ 20 vues/min)",
      "commentaires_sans_reponse": 0
+    },
+    "youtube_~20h": {
+     "releve": "2026-12-29 (API, lecture des statistiques)",
+     "vues": 1067,
+     "likes": 19,
+     "commentaires": 1,
+     "note": "plus lente que la 084 au même âge (084 : ≈ 1 800 à 11 h) ; hypothèse non prouvée : ouverture en mise en situation (« Your car just went off a bridge… ») au lieu de la question en 1re phrase ; à vérifier avec « ont continué de regarder » (onglet Engagement)"
     }
    }
   }
