@@ -2687,6 +2687,28 @@
      "hypotheses_non_prouvees": "heure (11 h New York, matinée) ; image 0 = personnage debout sur la glace (chute à 1,3 s) au lieu du sujet en action ; 3e Short « survie » en 4 jours (086, 087 après 084) ; sujet moins universel et vidéo de référence en prise de vue réelle (preuve) que le dessin ne remplace pas ; à départager avec « ont continué de regarder » (Studio)"
     }
    }
+  },
+  {
+   "episode": "088",
+   "topic": "How a Chicken Makes an Egg in 25 Hours (sujet donné par Nazik le 2026-12-30 avec une vidéo TikTok française de référence : formation de l'œuf en ≈ 25 h, sans coq)",
+   "dir": "episodes/088-chicken-egg",
+   "date": "2026-12-30",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (fichiers + textes ; Nazik publie elle-même)",
+   "theme": "how",
+   "title": "How a Chicken Makes an Egg in 25 Hours 🥚",
+   "title_options": [
+    "How a Chicken Makes an Egg in 25 Hours 🥚",
+    "A Chicken Needs 25 Hours to Make an Egg 🥚",
+    "Your Egg's Shell Took 20 Hours to Build 🥚"
+   ],
+   "hook": "How does a chicken make an egg without a rooster? Let's go inside.",
+   "voix": "Jessica (Runway eleven_v4), une seule prise",
+   "musique": "composition originale (Runway eleven-music v2.5), −13 dB",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
   }
  ],
  "chaine_stats": [

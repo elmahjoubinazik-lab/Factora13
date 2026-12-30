@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "How does a chicken make an egg without a rooster? Let's go inside."
+  ]
+ },
+ {
+  "scene": "yolk",
+  "text": [
+   "It all starts with the yolks: they grow in a cluster, and only one drops at a time."
+  ]
+ },
+ {
+  "scene": "rooster",
+  "text": [
+   "And no rooster needed: without one, the egg just isn't fertilized, like the eggs we buy."
+  ]
+ },
+ {
+  "scene": "white",
+  "text": [
+   "Then it slides into a long tube. For about three hours, the white wraps around it, and two twisted cords keep it centered."
+  ]
+ },
+ {
+  "scene": "membr",
+  "text": [
+   "Next, two thin membranes seal it in."
+  ]
+ },
+ {
+  "scene": "shell",
+  "text": [
+   "And now, the longest part: the shell. Twenty hours of calcium, with thousands of tiny holes to let air in."
+  ]
+ },
+ {
+  "scene": "color",
+  "text": [
+   "For brown eggs, the color comes last."
+  ]
+ },
+ {
+  "scene": "lay",
+  "text": [
+   "Finally, most eggs turn around, and come out big end first. Twenty-five hours in all!"
+  ]
+ },
+ {
+  "scene": "again",
+  "text": [
+   "Within an hour, the next yolk drops, and it all starts again."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: no rooster, no chick, but still an egg. Scrambled or fried?"
+  ]
+ }
+]
