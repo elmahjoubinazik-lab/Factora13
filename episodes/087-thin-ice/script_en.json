@@ -1,0 +1,56 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "How would you get out if you fell through the ice? And no, you shouldn't climb out right away."
+  ]
+ },
+ {
+  "scene": "gasp",
+  "text": [
+   "First, the freezing water makes you gasp, so take one minute to control your breathing."
+  ]
+ },
+ {
+  "scene": "ten",
+  "text": [
+   "Then, you have about ten minutes before your arms get too weak."
+  ]
+ },
+ {
+  "scene": "turn",
+  "text": [
+   "So turn around, toward the way you came: that ice already held your weight."
+  ]
+ },
+ {
+  "scene": "kick",
+  "text": [
+   "Spread your arms wide on the ice, and kick your legs hard, until your body is level."
+  ]
+ },
+ {
+  "scene": "pull",
+  "text": [
+   "Then, pull yourself out, little by little."
+  ]
+ },
+ {
+  "scene": "roll",
+  "text": [
+   "And don't stand up! Roll away from the hole, to spread your weight."
+  ]
+ },
+ {
+  "scene": "proof",
+  "text": [
+   "A scientist nicknamed Professor Popsicle has jumped into frozen lakes on purpose, to show it works."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: breathe, turn back, kick, roll. And send this to someone who goes out on the ice."
+  ]
+ }
+]

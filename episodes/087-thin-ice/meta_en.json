@@ -1,0 +1,93 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.05)",
+  "max_pause": 0.24
+ },
+ "music_file": "rw/music.wav",
+ "music_gain_db": -10,
+ "theme": "how",
+ "title": "How to Survive Falling Through Ice 🧊",
+ "short_title": "How to Survive Falling Through Ice 🧊",
+ "title_options": [
+  "How to Survive Falling Through Ice 🧊",
+  "You Have 10 Minutes in Icy Water 🥶",
+  "Never Stand Up on Broken Ice 😱"
+ ],
+ "lesson": "Breathe. Turn back. Kick. Roll.",
+ "runway_tasks": {
+  "voice": "697875af-7c3d-4bcd-bc2e-0feb0991f943 (une seule prise pour toute la narration)"
+ },
+ "source_video": "vidéo TikTok envoyée par Nazik le 2026-12-30 (The Reel Alaska, « How to get out of ice after falling through », ≈ 1,9 M j'aime) : même sujet, notre texte et nos dessins",
+ "music_credit": "Background music: an original arrangement based on the opening of Vivaldi's \"Winter\" (L'inverno), Concerto Op. 8 No. 4, RV 297 (1725, public domain).",
+ "seo_intro": "How do you survive falling through ice? Remember: breathe, turn back, kick, roll.\nControl your breathing for about a minute, turn toward the way you came, spread your arms on the ice, kick until your body is level, pull yourself out, then roll away from the hole instead of standing up.",
+ "comment": "Would you have known to turn back toward the way you came? 🧊👇",
+ "hashtags": [
+  "#icesafety",
+  "#thinice",
+  "#survivaltips"
+ ],
+ "tags": [
+  "how to survive falling through ice",
+  "what to do if you fall through ice",
+  "falling through ice",
+  "fell through the ice",
+  "how to get out of ice water",
+  "how to get out of a frozen lake",
+  "ice safety",
+  "thin ice",
+  "ice safety tips",
+  "1-10-1 rule",
+  "cold water shock",
+  "cold shock response",
+  "ice self rescue",
+  "professor popsicle",
+  "frozen lake safety",
+  "ice fishing safety",
+  "winter safety tips",
+  "survival tips",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "related": [
+  "CUY9lw_jENo",
+  "eF-ma0NSTYQ",
+  "IRl4HGDMvr0"
+ ],
+ "sources_text": "Minnesota DNR, ice safety: what to do if you fall through the ice (turn toward the direction you came from, kick, pull yourself out, roll away from the hole, don't stand up) and ice safety gear. Wisconsin DNR, ice safety. Colorado Parks and Wildlife, ice fishing safety and self-rescue. Prof. Gordon Giesbrecht (University of Manitoba), the \"1-10-1\" principle: about 1 minute to get your breathing under control, about 10 minutes of meaningful movement (SIRIUSMEDx; CBC). Outside magazine and McGill University's Office for Science and Society on \"Professor Popsicle\", who jumped into icy lakes on purpose to demonstrate it.",
+ "disclaimer": "Educational content, not a substitute for official ice-safety training. Original illustrations (simplified diagrams, not to scale). Synthetic voice. Music: original arrangement based on the opening of Antonio Vivaldi's \"Winter\" (L'inverno), Concerto in F minor, Op. 8 No. 4, RV 297 (1725; public domain), written as MIDI and played with the FluidR3_GM soundfont (MIT license); no existing recording is used.",
+ "tiktok_text": "How to survive falling through ice 🧊 How would you get out if you fell through the ice? And no, you shouldn't climb out right away. First, the freezing water makes you gasp, so take one minute to control your breathing. Then, you have about ten minutes before your arms get too weak. So turn around, toward the way you came: that ice already held your weight. Spread your arms wide on the ice, and kick your legs hard, until your body is level. Then, pull yourself out, little by little. And don't stand up! Roll away from the hole, to spread your weight.\n\nRemember: breathe, turn back, kick, roll.\n\nSend this to someone who goes out on the ice 🧊\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #icesafety #thinice",
+ "instagram_text": "How to survive falling through ice 🧊 How would you get out if you fell through the ice? And no, you shouldn't climb out right away. First, the freezing water makes you gasp, so take one minute to control your breathing. Then, you have about ten minutes before your arms get too weak. So turn around, toward the way you came: that ice already held your weight. Spread your arms wide on the ice, and kick your legs hard, until your body is level. Then, pull yourself out, little by little. And don't stand up! Roll away from the hole, to spread your weight.\n\nRemember: breathe, turn back, kick, roll.\n\nSend this to someone who goes out on the ice 🧊\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #factora #icesafety #thinice",
+ "facebook_text": "How to survive falling through ice 🧊 How would you get out if you fell through the ice? And no, you shouldn't climb out right away. First, the freezing water makes you gasp, so take one minute to control your breathing. Then, you have about ten minutes before your arms get too weak. So turn around, toward the way you came: that ice already held your weight. Spread your arms wide on the ice, and kick your legs hard, until your body is level. Then, pull yourself out, little by little. And don't stand up! Roll away from the hole, to spread your weight.\n\nRemember: breathe, turn back, kick, roll.\n\nSend this to someone who goes out on the ice 🧊\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#icesafety #thinice #survivaltips",
+ "x_text": "You fall through the ice. 🧊 Don't climb out right away.\n\nTake a minute to control your breathing. Then turn back toward the way you came, kick until you're level, pull yourself out, and roll away. Don't stand up.\n\n#icesafety",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "description_youtube_geo": "description_youtube_geo.txt (version GEO/SEO : réponse directe, bloc QUICK ANSWER, FAQ, sources citées ; à utiliser à la place de build/description_short.txt)"
+}
