@@ -2649,6 +2649,36 @@
      "note": "plus lente que la 084 au même âge (084 : ≈ 1 800 à 11 h) ; hypothèse non prouvée : ouverture en mise en situation (« Your car just went off a bridge… ») au lieu de la question en 1re phrase ; à vérifier avec « ont continué de regarder » (onglet Engagement)"
     }
    }
+  },
+  {
+   "episode": "087",
+   "topic": "How to Survive Falling Through Ice (sujet validé par la vidéo TikTok de référence envoyée par Nazik, The Reel Alaska ; texte et dessins 100 % maison ; principe 1-10-1 de Gordon Giesbrecht : 1 min pour calmer le souffle, ≈ 10 min de force dans les bras ; se retourner vers la glace d'où l'on vient, bras à plat, battre des jambes jusqu'à l'horizontale, se hisser petit à petit, ne pas se lever, rouler ; « Professor Popsicle ») — Short seul ≈ 44 s, dessins maison",
+   "dir": "episodes/087-thin-ice",
+   "date": "2026-12-30",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "TikTok publié par Nazik vers 17 h 30 (heure de son téléphone) le 2026-12-30 ; YouTube : pas encore indiqué",
+   "theme": "how",
+   "title_options": [
+    "How to Survive Falling Through Ice 🧊",
+    "You Have 10 Minutes in Icy Water 🥶",
+    "Never Stand Up on Broken Ice 😱"
+   ],
+   "test": "durée ≈ 44 s (contre 79 s pour la 084), même type d'accroche (la question dès la 1re phrase : « How would you get out if you fell through the ice? »)",
+   "voix": "Jessica (Runway eleven_v4), une seule prise",
+   "musique": "arrangement original du début de « L'Hiver » de Vivaldi (domaine public), vivaldi_winter.py, FluidSynth + FluidR3_GM",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)",
+   "stats": {
+    "tiktok_~1h": {
+     "releve": "2026-12-30 18h34 (heure du téléphone de Nazik, capture TikTok)",
+     "vues": 107,
+     "likes": 3,
+     "commentaires": 1,
+     "note": "1er commentaire (dinn) : « you guys should just climb out dont lidten to this bullshit. youll freeze » ; il a compris « ne sortez pas » au lieu de « pas tout de suite : 1 min pour calmer le souffle, puis sortir » ; réponse courte (≤ 150 caractères) proposée à Nazik"
+    }
+   }
   }
  ],
  "chaine_stats": [
