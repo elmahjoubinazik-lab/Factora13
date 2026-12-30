@@ -2657,8 +2657,8 @@
    "date": "2026-12-30",
    "format": "short_seul",
    "long_id": null,
-   "short_id": null,
-   "status": "TikTok publié par Nazik vers 17 h 30 (heure de son téléphone) le 2026-12-30 ; YouTube : pas encore indiqué",
+   "short_id": "jMXTGhcOhbY",
+   "status": "public : YouTube mis en ligne par Nazik le 2026-12-30 à 16:00 UTC (17 h en Suisse, 11 h à New York, et non 18 h 30 New York) ; TikTok vers 17 h 30 (heure de son téléphone)",
    "theme": "how",
    "title_options": [
     "How to Survive Falling Through Ice 🧊",
@@ -2677,6 +2677,14 @@
      "likes": 3,
      "commentaires": 1,
      "note": "1er commentaire (dinn) : « you guys should just climb out dont lidten to this bullshit. youll freeze » ; il a compris « ne sortez pas » au lieu de « pas tout de suite : 1 min pour calmer le souffle, puis sortir » ; réponse courte (≤ 150 caractères) proposée à Nazik"
+    },
+    "youtube_~5h": {
+     "releve": "2026-12-30 21:04 UTC (API)",
+     "vues": 216,
+     "likes": 3,
+     "commentaires": 0,
+     "comparaison": "086 : 251 vues à 29 min ; 085 : 971 à 59 min ; 083 : 1 000 à 76 min ; 084 : 1 700 à 9 h → départ nettement plus lent",
+     "hypotheses_non_prouvees": "heure (11 h New York, matinée) ; image 0 = personnage debout sur la glace (chute à 1,3 s) au lieu du sujet en action ; 3e Short « survie » en 4 jours (086, 087 après 084) ; sujet moins universel et vidéo de référence en prise de vue réelle (preuve) que le dessin ne remplace pas ; à départager avec « ont continué de regarder » (Studio)"
     }
    }
   }
