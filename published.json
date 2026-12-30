@@ -2706,9 +2706,10 @@
    ],
    "hook": "How does a chicken make an egg without a rooster? Let's go inside.",
    "voix": "Jessica (Runway eleven_v4), une seule prise",
-   "musique": "composition originale (Runway eleven-music v2.5), −13 dB",
+   "musique": "Vivaldi, « Le Printemps » (Les Quatre Saisons, 1725, domaine public), arrangement neuf MIDI (vivaldi_spring.py, FluidSynth + FluidR3_GM), −9 dB ; demandé par Nazik le 2026-12-30",
    "tiktok": "manuel (Nazik)",
-   "instagram": "manuel (Nazik)"
+   "instagram": "manuel (Nazik)",
+   "version": "v2 (2026-12-30) : formation complète de l'œuf (jaune = ovule nourri par le foie, rôle du coq, blanc = eau + protéines, calcium de la nourriture et des os), ≈ 60 s ; la v1 (≈ 51 s) n'est pas à mettre en ligne"
   }
  ],
  "chaine_stats": [

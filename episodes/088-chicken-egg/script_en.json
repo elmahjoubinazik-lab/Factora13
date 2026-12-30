@@ -8,19 +8,25 @@
  {
   "scene": "yolk",
   "text": [
-   "It all starts with the yolks: they grow in a cluster, and only one drops at a time."
+   "It all starts with the yolk: it's the hen's own egg cell, packed with fat and protein from her liver."
+  ]
+ },
+ {
+  "scene": "ovary",
+  "text": [
+   "Her ovary grows a cluster of them, and almost every day, one drops into a long tube."
   ]
  },
  {
   "scene": "rooster",
   "text": [
-   "And no rooster needed: without one, the egg just isn't fertilized, like the eggs we buy."
+   "And the rooster? He only fertilizes it, right here. Without him, it's the same egg, just no chick, like the eggs we buy."
   ]
  },
  {
   "scene": "white",
   "text": [
-   "Then it slides into a long tube. For about three hours, the white wraps around it, and two twisted cords keep it centered."
+   "Then, for about three hours, the white wraps around it, mostly water and protein, and two twisted cords keep it centered."
   ]
  },
  {
@@ -32,7 +38,7 @@
  {
   "scene": "shell",
   "text": [
-   "And now, the longest part: the shell. Twenty hours of calcium, with thousands of tiny holes to let air in."
+   "And now, the longest part: the shell. Twenty hours of calcium, from her food and even her bones, with thousands of tiny holes to let air in."
   ]
  },
  {

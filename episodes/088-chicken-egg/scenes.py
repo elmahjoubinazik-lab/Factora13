@@ -1,5 +1,5 @@
 exec(open("engine/photo.py", encoding="utf-8").read())   # poster_text, scrim (aucune image extérieure n'est chargée)
-# Épisode 088 (Short seul, 9:16, ≈ 51 s) — « How a Chicken Makes an Egg in 25 Hours 🥚 », en DESSINS MAISON (aucune image d'IA), style des ép. 080 / 084 – 087.
+# Épisode 088 (Short seul, 9:16, ≈ 60 s ; v2 du 2026-12-30 : formation complète de l'œuf, à la demande de Nazik) — « How a Chicken Makes an Egg in 25 Hours 🥚 », en DESSINS MAISON (aucune image d'IA), style des ép. 080 / 084 – 087.
 # Sujet donné par Nazik (2026-12-30, vidéo de référence) : même sujet, notre texte, nos dessins ; accroche et titre choisis par Nazik.
 # Voix Jessica (Runway eleven_v4) en une seule prise ; mots horodatés = build/words.json (faster-whisper ; add_words.py).
 # Musique : composition originale (Runway eleven-music), build/rw/music.wav. Bibliothèque de dessin reprise des ép. 076–087 ; dessins de l'épisode : fin du fichier.
@@ -2378,6 +2378,15 @@ CLUS = [(-0.05, 0.10, 0.36), (0.42, -0.08, 0.26), (-0.46, -0.14, 0.24), (0.20, -
         (0.30, 0.46, 0.09), (-0.30, 0.50, 0.08), (0.74, 0.08, 0.06), (-0.12, -0.92, 0.06)]
 PORES = [0.14, 0.34, 0.55, 0.76]
 
+import re
+def AW(phrase, n=0):
+    """Début (un peu avant) de la n-ième occurrence d'une suite de mots dans build/words.json."""
+    q = [re.sub(r"[^a-z0-9']", "", x.lower()) for x in phrase.split()]
+    ws = [w_[0] for w_ in _W]
+    hits = [i for i in range(len(ws) - len(q) + 1) if ws[i:i + len(q)] == q]
+    if n >= len(hits): raise KeyError(f"AW: {phrase!r} n={n} ({len(hits)} occurrences)")
+    return _W[hits[n]][1] - 0.05
+
 def no_sign(ctx, x, y, r, k, a=1.0):
     """Panneau d'interdiction rouge (cercle barré) qui se dessine."""
     if k <= 0: return
@@ -2658,7 +2667,8 @@ def hour_badge(ctx, x, y, r, h, a=1.0, big=0.0):
     ctx.restore()
 
 def hours_at(T):
-    keys = [(A(54), 0.3), (A(63), 3.4), (A(70), 3.4), (A(76), 4.7), (A(84), 4.7), (A(88), 24.0), (A(104), 24.2), (A(115), 25.0)]
+    keys = [(AW("three hours"), 0.3), (AW("twisted"), 3.4), (AW("next two"), 3.4), (AW("now"), 4.7), (AW("twenty hours"), 4.7), (AW("thousands"), 24.0),
+            (AW("finally"), 24.2), (AW("twentyfive"), 25.0)]
     if T <= keys[0][0]: return keys[0][1]
     for (t0, v0), (t1, v1) in zip(keys, keys[1:]):
         if T <= t1: return lerp(v0, v1, ease(clamp((T - t0) / max(t1 - t0, 0.01))))
@@ -2686,7 +2696,7 @@ def sh_rooster(ctx, T, lt, k):               # « …without a rooster? » : le 
     ctx.save(); zoom(ctx, W * 0.5, H * 0.45, lerp(1.0, 1.06, ease(k)))
     hen(ctx, W * 0.5, H * 0.56, W * 0.25, T, "calm", (0.0, 0.0), rooster=True)
     ctx.restore()
-    no_sign(ctx, W * 0.5, H * 0.50, W * 0.40, clamp((T - A(9)) / 0.45), 0.92)
+    no_sign(ctx, W * 0.5, H * 0.50, W * 0.40, clamp((T - AW("rooster")) / 0.45), 0.92)
 
 def sh_inside(ctx, T, lt, k):                # « Let's go inside. » : la caméra plonge dans la fenêtre
     farm_bg(ctx, T)
@@ -2694,7 +2704,7 @@ def sh_inside(ctx, T, lt, k):                # « Let's go inside. » : la camé
     z = 1.0 + 5.0 * ease(clamp((lt - 0.25) / 1.0)) ** 2
     ctx.save(); zoom(ctx, cx, cy + 0.12 * s, z)
     def inner(ctx_):
-        ctx_.save(); ctx_.scale(0.42, 0.42); ctx_.translate(0, 0.30); cluster(ctx_, 0, 0, 0.9, T); ctx_.restore()
+        glow(ctx_, 0, 0.14, 0.40, (1.0, 0.92, 0.55), 0.5); yolk(ctx_, 0, 0.14, 0.22, T, veins=0.5)
     hen(ctx, cx, cy, s, T, "happy" if lt < 0.4 else "calm", (0.0, 0.3), 1.0, inner, bob=False)
     ctx.restore()
 
@@ -2747,7 +2757,7 @@ def drop_scene(ctx, T, t_drop, big_i=0):
         circle(ctx, cx + dx * R + ww * W, cy + dy * R, 1, WHITE, 0)
 
 def sh_drop(ctx, T, lt, k):                  # « …and only one drops at a time. »
-    drop_scene(ctx, T, A(27))
+    drop_scene(ctx, T, AW("drops"))
 
 def sh_norooster(ctx, T, lt, k):             # « And no rooster needed: »
     farm_bg(ctx, T)
@@ -2809,7 +2819,7 @@ def sh_carton(ctx, T, lt, k):                # « …like the eggs we buy. »
     ctx.save(); zoom(ctx, W * 0.5, H * 0.50, lerp(1.08, 1.0, ease(clamp(lt / 0.6))))
     carton(ctx, W * 0.5, H * 0.56, W * 0.84, T)
     ctx.restore()
-    check_mark(ctx, W * 0.80, H * 0.33, W * 0.085, clamp((T - A(46)) / 0.3))
+    check_mark(ctx, W * 0.80, H * 0.33, W * 0.085, clamp((T - AW("buy")) / 0.3))
 
 TUBE = [(-0.05, -0.40), (0.30, -0.30), (0.34, -0.05), (0.0, 0.05), (-0.34, 0.12), (-0.30, 0.36), (0.05, 0.42), (0.26, 0.56), (0.05, 0.72)]
 def tube_pt(u):
@@ -2835,6 +2845,193 @@ def tube_diagram(ctx, T, u):
     yolk(ctx, px, py, 0.052, T)
     ctx.restore()
 
+
+def liver(ctx, x, y, r, T):
+    """Foie (simplifié) : deux lobes rouge sombre, luisants."""
+    ctx.new_path(); ctx.move_to(x - r * 1.05, y - r * 0.10)
+    ctx.curve_to(x - r * 1.05, y - r * 0.75, x - r * 0.15, y - r * 0.85, x + r * 0.05, y - r * 0.45)
+    ctx.curve_to(x + r * 0.35, y - r * 0.85, x + r * 1.10, y - r * 0.60, x + r * 1.0, y + r * 0.05)
+    ctx.curve_to(x + r * 0.90, y + r * 0.60, x + r * 0.30, y + r * 0.70, x, y + r * 0.40)
+    ctx.curve_to(x - r * 0.40, y + r * 0.75, x - r * 1.05, y + r * 0.55, x - r * 1.05, y - r * 0.10); ctx.close_path()
+    p_ = ctx.copy_path()
+    g = cairo.RadialGradient(x - r * 0.4, y - r * 0.4, r * 0.05, x, y, r * 1.2); g.add_color_stop_rgb(0, 0.86, 0.30, 0.30); g.add_color_stop_rgb(0.6, 0.62, 0.12, 0.16); g.add_color_stop_rgb(1, 0.40, 0.05, 0.10)
+    ctx.set_source(g); ctx.fill()
+    ctx.new_path(); ell(ctx, x - r * 0.45, y - r * 0.35, r * 0.22, r * 0.10, -0.4); rgba(ctx, WHITE, 0.35); ctx.fill()
+    ctx.append_path(p_); ink(ctx, 6 * U, 0.85, (0.30, 0.04, 0.08))
+    ctx.new_path(); ctx.move_to(x + r * 0.05, y - r * 0.45); ctx.curve_to(x + r * 0.02, y - r * 0.10, x - r * 0.02, y + r * 0.15, x, y + r * 0.40); ink(ctx, 5 * U, 0.5, (0.30, 0.04, 0.08))
+
+def sh_yolk1(ctx, T, lt, k):                 # « It all starts with the yolk: » : le jaune en grand
+    flesh_bg(ctx, T, 0.5, 0.50, 0.7)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.52, lerp(0.78, 0.96, ease(k)))
+    glow(ctx, W * 0.5, H * 0.52, W * 0.62, (1.0, 0.90, 0.50), 0.45)
+    yolk(ctx, W * 0.5, H * 0.52, W * 0.36, T, veins=0.4)
+    ctx.restore()
+    sparkles(ctx, W * 0.5, H * 0.52, W * 0.42, W * 0.42, T, 6)
+
+def lens(ctx, x, y, r, a=1.0):
+    """Cadre « microscope » : tout l'extérieur du cercle assombri, anneau clair."""
+    ctx.save(); ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+    ctx.new_path(); ctx.rectangle(0, 0, W, H); ctx.arc(x, y, r, 0, 2 * math.pi)
+    rgba(ctx, (0.03, 0.03, 0.10), 0.62 * a); ctx.fill(); ctx.restore()
+    ctx.new_path(); ctx.arc(x, y, r, 0, 2 * math.pi); ink(ctx, 16 * U, 0.85 * a, (0.80, 0.86, 1.0))
+    ctx.new_path(); ctx.arc(x, y, r + 14 * U, 0, 2 * math.pi); ink(ctx, 6 * U, 0.45 * a, (0.80, 0.86, 1.0))
+
+def sh_cell(ctx, T, lt, k):                  # « …it's the hen's own egg cell, » (schéma simplifié)
+    flesh_bg(ctx, T, 0.5, 0.46, 0.5)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.47, lerp(1.0, 1.10, ease(k)))
+    glow(ctx, W * 0.5, H * 0.47, W * 0.52, (1.0, 0.92, 0.55), 0.40)
+    yr = W * 0.30
+    yolk(ctx, W * 0.5, H * 0.47, yr, T, veins=0.5, disc=1.0)
+    dk = ease(clamp((T - AW("cell") + 0.15) / 0.35))
+    if dk > 0:
+        dx_, dy_ = W * 0.5 - 0.05 * yr, H * 0.47 - 0.52 * yr
+        ctx.new_path(); ctx.arc(W * 0.5, H * 0.47, yr * (1.10 + 0.04 * math.sin(T * 5)), 0, 2 * math.pi); ctx.set_line_width(10 * U); ctx.set_dash([22 * U, 14 * U], -T * 40 * U)
+        rgba(ctx, WHITE, 0.9 * dk); ctx.stroke(); ctx.set_dash([])
+    ctx.restore()
+    lens(ctx, W * 0.5, H * 0.47, W * 0.47, ease(clamp(lt / 0.25)))
+    _TAG[0] = SIMPL
+
+def sh_liver(ctx, T, lt, k):                 # « …packed with fat and protein from her liver. » (schéma simplifié)
+    flesh_bg(ctx, T, 0.5, 0.46, 0.4)
+    lx, ly, yx, yy = W * 0.29, H * 0.34, W * 0.67, H * 0.555
+    lk = ease(clamp(lt / 0.35))
+    pts = [(lx + W * 0.12, ly + W * 0.06), (W * 0.52, H * 0.36), (W * 0.40, H * 0.52), (yx - W * 0.17, yy - W * 0.02)]
+    ctx.new_path(); ctx.move_to(*pts[0]); ctx.curve_to(*pts[1], *pts[2], *pts[3])
+    vp = ctx.copy_path(); ctx.set_line_cap(RCAP)
+    ctx.set_line_width(46 * U); rgba(ctx, (0.56, 0.08, 0.14), lk); ctx.stroke()
+    ctx.append_path(vp); ctx.set_line_width(32 * U); rgba(ctx, (0.86, 0.24, 0.28), lk); ctx.stroke()
+    def bez(u):
+        (x0, y0), (x1, y1), (x2, y2), (x3, y3) = pts
+        m_ = 1 - u
+        return (m_ ** 3 * x0 + 3 * m_ * m_ * u * x1 + 3 * m_ * u * u * x2 + u ** 3 * x3, m_ ** 3 * y0 + 3 * m_ * m_ * u * y1 + 3 * m_ * u * u * y2 + u ** 3 * y3)
+    for q in range(9):                                                         # gouttelettes de graisse et de protéines qui voyagent
+        u = (T * 0.55 + q / 9) % 1.0
+        px, py = bez(u); al = lk * math.sin(math.pi * u)
+        circle(ctx, px, py, 13 * U, (1.0, 0.86, 0.30) if q % 2 else (1.0, 0.97, 0.80), al)
+    liver(ctx, lx, ly, W * 0.21 * (0.6 + 0.4 * lk), T)
+    gr = 0.78 + 0.22 * ease(clamp(lt / 1.6))
+    glow(ctx, yx, yy, W * 0.30, (1.0, 0.92, 0.55), 0.40)
+    yolk(ctx, yx, yy, W * 0.17 * gr, T, veins=0.6)
+    _TAG[0] = SIMPL
+
+def sh_here(ctx, T, lt, k):                  # « He only fertilizes it, right here. » : tout en haut du tube (schéma simplifié)
+    flesh_bg(ctx, T, 0.5, 0.48, 0.4)
+    zc = (W * 0.45, H * 0.05); zs = lerp(1.55, 1.65, ease(k))
+    ctx.save(); zoom(ctx, zc[0], zc[1], zs)
+    tube_diagram(ctx, T, 0.03)
+    ctx.restore()
+    px, py = tube_pt(0.03); px, py = W * 0.5 + W * 0.95 * px, H * 0.535 + W * 0.95 * py
+    hx, hy = zc[0] + (px - zc[0]) * zs, zc[1] + (py - zc[1]) * zs                # le jaune, à l'entrée du tube
+    hk = ease(clamp((T - AW("here") + 0.1) / 0.3))
+    if hk > 0:
+        for j in range(2):
+            ph_ = (T * 1.4 + j * 0.5) % 1.0
+            ctx.new_path(); ctx.arc(hx, hy, W * (0.13 + 0.05 * ph_), 0, 2 * math.pi); ink(ctx, 10 * U, hk * (1 - ph_), WARM)
+        ctx.new_path(); ctx.arc(hx, hy, W * 0.125, 0, 2 * math.pi); ink(ctx, 12 * U, hk, WARM)
+    bk = ease(clamp((T - AW("he only") + 0.05) / 0.35))
+    if bk > 0:
+        bx, by, br = W * 0.20, H * 0.61, W * 0.11
+        ctx.save(); ctx.translate(bx, by); ctx.scale(0.5 + 0.5 * bk, 0.5 + 0.5 * bk)
+        circle(ctx, 0, 0, br, (0.04, 0.05, 0.14), 0.82); rooster_icon(ctx, 0, 0.05 * br, br * 0.62, 0.95)
+        ctx.restore()
+        ak = ease(clamp((T - AW("here")) / 0.35))
+        if ak > 0:
+            p0 = (bx + br * 0.75, by - br * 0.75); p1 = (hx - W * 0.10, hy + W * 0.08)
+            polyline_k(ctx, [p0, ((p0[0] + p1[0]) / 2 - W * 0.02, (p0[1] + p1[1]) / 2 - W * 0.03), p1], ak); ink(ctx, 12 * U, 0.95, WHITE)
+    _TAG[0] = SIMPL
+
+def sh_nochick(ctx, T, lt, k):               # « Without him, it's the same egg, just no chick, »
+    kitchen_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.48, lerp(1.0, 1.06, ease(k)))
+    glow(ctx, W * 0.5, H * 0.47, W * 0.48, WARM, 0.35)
+    egg(ctx, W * 0.5, H * 0.47, W * 0.27, 0.0, BROWN, BROWN_D, 1.0, 1.0)
+    ck = ease(clamp((T - AW("chick") + 0.25) / 0.3))
+    if ck > 0:
+        ctx.save(); egg_path(ctx, W * 0.5, H * 0.47, W * 0.25); ctx.clip()
+        egg_path(ctx, W * 0.5, H * 0.47, W * 0.25); rgba(ctx, (1.0, 0.97, 0.90), 0.55 * ck); ctx.fill()
+        chick_icon(ctx, W * 0.5, H * 0.49, W * 0.12, 0.85 * ck)
+        ctx.restore()
+        no_sign(ctx, W * 0.5, H * 0.48, W * 0.17, ck, 1.0)
+    ctx.restore()
+
+def protein_chain(ctx, x, y, r, T, a=1.0):
+    pts = [(x + r * (i - 3) * 0.32, y + r * 0.35 * math.sin(i * 1.3 + T * 2)) for i in range(7)]
+    ctx.new_path(); ctx.move_to(*pts[0])
+    for q in pts[1:]: ctx.line_to(*q)
+    ink(ctx, 0.10 * r, a, (0.86, 0.90, 1.0))
+    for i, (px, py) in enumerate(pts): circle(ctx, px, py, 0.16 * r, (0.62, 0.86, 0.50) if i % 2 else (0.96, 0.70, 0.40), a)
+
+def water_drop(ctx, x, y, r, a=1.0):
+    ctx.new_path(); ctx.move_to(x, y - r); ctx.curve_to(x + r * 0.15, y - r * 0.55, x + r * 0.72, y - r * 0.05, x + r * 0.72, y + r * 0.30)
+    ctx.curve_to(x + r * 0.72, y + r * 0.72, x + r * 0.38, y + r * 0.98, x, y + r * 0.98)
+    ctx.curve_to(x - r * 0.38, y + r * 0.98, x - r * 0.72, y + r * 0.72, x - r * 0.72, y + r * 0.30)
+    ctx.curve_to(x - r * 0.72, y - r * 0.05, x - r * 0.15, y - r * 0.55, x, y - r); ctx.close_path()
+    lgrad(ctx, 0, y - r, 0, y + r, [(0, (0.66, 0.92, 1.0)), (1, (0.20, 0.58, 0.98))]); ctx.fill_preserve(); ink(ctx, 5 * U, 0.6 * a, (0.06, 0.30, 0.66))
+    ctx.new_path(); ell(ctx, x - r * 0.28, y + r * 0.20, r * 0.12, r * 0.22, 0.3); rgba(ctx, WHITE, 0.7 * a); ctx.fill()
+
+def bone_shape(ctx, x, y, L, ang, a=1.0):
+    ctx.save(); ctx.translate(x, y); ctx.rotate(ang)
+    w_ = L * 0.16; ctx.new_path(); ctx.rectangle(-L * 0.36, -w_ / 2, L * 0.72, w_)
+    for sx in (-1, 1):
+        for sy in (-1, 1): ctx.arc(sx * L * 0.40, sy * w_ * 0.62, w_ * 0.62, 0, 2 * math.pi); ctx.new_sub_path()
+    p_ = ctx.copy_path()
+    lgrad(ctx, 0, -w_, 0, w_, [(0, (1.0, 0.99, 0.94)), (1, (0.86, 0.82, 0.72))]); ctx.fill()
+    ctx.append_path(p_); ink(ctx, 5 * U, 0.7 * a)
+    ctx.restore()
+
+def sh_food(ctx, T, lt, k):                  # « …from her food and even her bones, » : le calcium arrive de la mangeoire et des os (schéma simplifié)
+    tube_bg(ctx, T, speed=0.3)
+    ex, ey, er = W * 0.5, H * 0.415, W * 0.21
+    fk = ease(clamp(lt / 0.3)); bk = ease(clamp((T - AW("even")) / 0.35))
+    bx, by = W * 0.20, H * 0.615                                                # mangeoire : grains + coquilles d'huîtres broyées
+    if fk > 0:
+        ctx.save(); ctx.translate(bx, by); ctx.scale(fk, fk)
+        ctx.new_path(); ctx.move_to(-W * 0.15, -W * 0.02); ctx.line_to(W * 0.15, -W * 0.02); ctx.line_to(W * 0.11, W * 0.08); ctx.line_to(-W * 0.11, W * 0.08); ctx.close_path()
+        lgrad(ctx, 0, -W * 0.02, 0, W * 0.08, [(0, (0.36, 0.62, 0.96)), (1, (0.16, 0.36, 0.76))]); ctx.fill_preserve(); ink(ctx, 5 * U, 0.7)
+        rq = _rnd.Random(5)
+        for i in range(26):
+            px, py = rq.uniform(-0.13, 0.13) * W, rq.uniform(-0.055, -0.015) * W
+            if i % 3: ctx.new_path(); ell(ctx, px, py, 9 * U, 6 * U, rq.uniform(0, 3)); rgba(ctx, (0.96, 0.80, 0.36), 1); ctx.fill()
+            else: ctx.new_path(); ell(ctx, px, py, 11 * U, 7 * U, rq.uniform(0, 3)); rgba(ctx, (0.98, 0.97, 0.94), 1); ctx.fill_preserve(); ink(ctx, 2 * U, 0.4, SHELL_D)
+        ctx.restore()
+    ox, oy = W * 0.81, H * 0.605                                                # os
+    if bk > 0:
+        ctx.save(); ctx.translate(ox, oy); ctx.scale(bk, bk); bone_shape(ctx, 0, 0, W * 0.28, -0.5); ctx.restore()
+    for (sx, sy, kk) in ((bx, by - W * 0.05, fk), (ox, oy - W * 0.03, bk)):   # flux de calcium (points blancs) vers l'œuf
+        if kk <= 0: continue
+        for q in range(8):
+            u = (T * 0.7 + q / 8) % 1.0
+            px = lerp(sx, ex, u) + 20 * U * math.sin(u * 7 + q); py = lerp(sy, ey + er * 0.6, u) - H * 0.06 * math.sin(math.pi * u)
+            circle(ctx, px, py, 12 * U, WHITE, kk * math.sin(math.pi * u)); circle(ctx, px, py, 5 * U, (0.80, 0.90, 1.0), kk * math.sin(math.pi * u))
+    cov = 0.60 + 0.40 * ease(k)
+    shell_egg(ctx, ex, ey, er, T, cov)
+    hour_badge(ctx, W * 0.80, H * 0.285, W * 0.085, hours_at(T))
+    _TAG[0] = SIMPL
+
+def sh_water(ctx, T, lt, k):                 # « …mostly water and protein, » (schéma simplifié)
+    tube_bg(ctx, T, speed=0.4)
+    cx, cy = W * 0.5, H * 0.43
+    ctx.save(); zoom(ctx, cx, cy, lerp(1.0, 1.06, ease(k)))
+    glow(ctx, cx, cy, W * 0.42, (0.80, 0.95, 1.0), 0.30)
+    egg_path(ctx, cx, cy, W * 0.25); rgba(ctx, ALB, 0.55); ctx.fill_preserve(); ink(ctx, 3 * U, 0.4, WHITE)
+    yolk(ctx, cx, cy + 0.02 * W * math.sin(T * 3), W * 0.12, T)
+    ctx.restore()
+    wk = ease(clamp((T - AW("water")) / 0.3)); pk = ease(clamp((T - AW("and protein", 1) - 0.15) / 0.3))
+    if wk > 0:
+        ctx.save(); ctx.translate(W * 0.155, H * 0.555); ctx.scale(wk, wk); water_drop(ctx, 0, 0, W * 0.105 * (1 + 0.04 * math.sin(T * 5))); ctx.restore()
+    if pk > 0:
+        ctx.save(); ctx.translate(W * 0.835, H * 0.555); ctx.scale(pk, pk); protein_chain(ctx, 0, 0, W * 0.12, T); ctx.restore()
+    _TAG[0] = SIMPL
+
+def sh_rooster2(ctx, T, lt, k):              # « And the rooster? »
+    farm_bg(ctx, T)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.50, lerp(1.0, 1.08, ease(k)))
+    hen(ctx, W * 0.5, H * 0.56, W * 0.25, T, "calm", (0.3, -0.2), rooster=True, tilt=0.06 * math.sin(T * 3))
+    ctx.restore()
+    for j in range(3):
+        qk = ease(clamp((lt - 0.1 - j * 0.12) / 0.25))
+        if qk > 0: stext(ctx, "?", W * (0.76 + 0.06 * j), H * (0.31 - 0.03 * j), (110 + 20 * j) * U, WARM, qk, None, 0.0)
+
 def sh_tube(ctx, T, lt, k):                  # « Then it slides into a long tube. » (schéma simplifié)
     flesh_bg(ctx, T, 0.5, 0.48, 0.5)
     ctx.save(); zoom(ctx, W * 0.5, H * 0.50, lerp(1.08, 1.0, ease(k)))
@@ -2854,7 +3051,7 @@ def sh_white(ctx, T, lt, k):                 # « For about three hours, the whi
         ctx.new_path(); ell(ctx, 0, 0, W * (0.14 + 0.12 * wr) * (1 + 0.08 * i), W * (0.05 + 0.04 * wr), 0)
         ctx.set_line_width((10 + 8 * wr) * U); rgba(ctx, WHITE, 0.30 + 0.10 * math.sin(ph)); ctx.stroke(); ctx.restore()
     yolk(ctx, cx, cy + 0.02 * W * math.sin(T * 3), W * 0.13, T)
-    hour_badge(ctx, W * 0.80, H * 0.285, W * 0.085, hours_at(T), 1.0, 0.3 * math.sin(math.pi * clamp((T - A(56)) / 0.6)))
+    hour_badge(ctx, W * 0.80, H * 0.285, W * 0.085, hours_at(T), 1.0, 0.3 * math.sin(math.pi * clamp((T - AW("three hours")) / 0.6)))
 
 def chalaza(ctx, x0, y0, x1, y1, T, a=1.0):
     n = 18
@@ -2869,8 +3066,8 @@ def sh_cords(ctx, T, lt, k):                 # « …and two twisted cords keep 
     tube_bg(ctx, T, speed=0.5)
     cx, cy, r = W * 0.5, H * 0.46, W * 0.34
     egg_path(ctx, cx, cy, r); rgba(ctx, ALB, 0.55); ctx.fill_preserve(); ink(ctx, 3 * U, 0.4, WHITE)
-    off = W * 0.10 * math.sin(T * 5.0) * math.exp(-max(0.0, T - A(67)) * 3.0) if T > A(64) else 0.0
-    ck = ease(clamp((T - A(65)) / 0.4))
+    off = W * 0.10 * math.sin(T * 5.0) * math.exp(-max(0.0, T - AW("keep it")) * 3.0) if T > AW("two twisted") else 0.0
+    ck = ease(clamp((T - AW("twisted")) / 0.4))
     if ck > 0:
         chalaza(ctx, cx + off, cy - W * 0.11, cx, cy - r * 0.86, T, ck)
         chalaza(ctx, cx + off, cy + W * 0.11, cx, cy + r * 0.86, T, ck)
@@ -2883,7 +3080,7 @@ def sh_membr(ctx, T, lt, k):                 # « Next, two thin membranes seal 
     egg_path(ctx, cx, cy, r); rgba(ctx, ALB, 0.55); ctx.fill()
     chalaza(ctx, cx, cy - W * 0.11, cx, cy - r * 0.86, T); chalaza(ctx, cx, cy + W * 0.11, cx, cy + r * 0.86, T)
     yolk(ctx, cx, cy, W * 0.12, T)
-    for j, (t0, rr, col) in enumerate(((A(71), 1.03, (1.0, 0.96, 0.90)), (A(73), 1.08, (0.96, 0.92, 0.86)))):
+    for j, (t0, rr, col) in enumerate(((AW("two thin"), 1.03, (1.0, 0.96, 0.90)), (AW("membranes"), 1.08, (0.96, 0.92, 0.86)))):
         u = clamp((T - t0) / 0.55)
         if u > 0:
             pts = []
@@ -2941,7 +3138,7 @@ def sh_shell(ctx, T, lt, k):                 # « …the shell. »
 
 def sh_calcium(ctx, T, lt, k):               # « Twenty hours of calcium, »
     tube_bg(ctx, T, speed=0.3)
-    cov = 0.35 + 0.65 * ease(clamp((T - A(84)) / (A(88) - A(84) - 0.1)))
+    cov = 0.35 + 0.25 * ease(clamp((T - AW("twenty hours")) / (AW("from her food") - AW("twenty hours") - 0.1)))
     ctx.save(); zoom(ctx, W * 0.5, H * 0.47, lerp(1.0, 1.06, ease(k)))
     shell_egg(ctx, W * 0.5, H * 0.48, W * 0.33, T, cov)
     ctx.restore()
@@ -2996,7 +3193,7 @@ def sh_pores(ctx, T, lt, k):                 # « …with thousands of tiny hole
 def sh_color(ctx, T, lt, k):                 # « For brown eggs, the color comes last. »
     tube_bg(ctx, T, speed=0.3)
     cx, cy, r = W * 0.5, H * 0.48, W * 0.33
-    ck = ease(clamp((T - A(100)) / (A(104) - A(100) - 0.1)))
+    ck = ease(clamp((T - AW("the color")) / (AW("finally") - AW("the color") - 0.1)))
     egg(ctx, cx, cy, r, 0.0, mix(SHELL, BROWN, ck), mix(SHELL_D, BROWN_D, ck), 1.0, ck)
     if 0 < ck < 1:
         rq = _rnd.Random(int(T * 30))
@@ -3008,9 +3205,9 @@ def sh_color(ctx, T, lt, k):                 # « For brown eggs, the color come
 def sh_turn(ctx, T, lt, k):                  # « Finally, most eggs turn around, » (schéma simplifié)
     tube_bg(ctx, T, speed=0.5)
     cx, cy, r = W * 0.5, H * 0.47, W * 0.28
-    u = ease(clamp((T - A(107)) / 0.55))
+    u = ease(clamp((T - AW("turn")) / 0.55))
     egg(ctx, cx, cy, r, math.pi * (1 - u), BROWN, BROWN_D, 1.0, 1.0)
-    if 0.0 < u < 1.0 or (T > A(106) and T < A(109)):
+    if 0.0 < u < 1.0 or (T > AW("eggs turn") and T < AW("and come")):
         for sgn in (-1, 1):
             ctx.new_path(); ctx.arc(cx, cy, r * 1.25, math.pi * (0.75 if sgn > 0 else -0.25), math.pi * (1.25 if sgn > 0 else 0.25))
             ink(ctx, 14 * U, 0.9, WARM)
@@ -3026,9 +3223,9 @@ def sh_lay(ctx, T, lt, k):                   # « …and come out big end first.
     cx, ny = W * 0.5, H * 0.66
     ctx.save(); zoom(ctx, W * 0.5, H * 0.62, lerp(1.0, 1.05, ease(k)))
     nest(ctx, cx, ny, W * 0.74, front=False)
-    u = ease(clamp((T - A(111)) / 0.9))
+    u = ease(clamp((T - AW("out big")) / 0.9))
     er = W * 0.10; lift = W * 0.10 * u
-    push = A(110) < T < A(112) + 0.1
+    push = AW("come out") < T < AW("big end") + 0.1
     sq = 0.6 * (math.sin(T * 9) * 0.5 + 0.5) if push else 0.0
     s_ = W * 0.23; yh = ny - 0.96 * s_ - lift
     hen(ctx, cx, yh, s_, T, "push" if push else ("happy" if u >= 0.95 else "calm"), (0.0, 0.3), legs=lift > W * 0.03, sq=sq, bob=False)
@@ -3037,12 +3234,12 @@ def sh_lay(ctx, T, lt, k):                   # « …and come out big end first.
         ex, ey = cx, ny - er * 0.82
         ctx.save(); ctx.rectangle(0, bb, W, H); ctx.clip()
         egg(ctx, ex, ey, er, 0.0, BROWN, BROWN_D, 1.0, 1.0)
-        al = ease(clamp((T - A(112)) / 0.3))
+        al = ease(clamp((T - AW("big end")) / 0.3))
         ctx.save(); egg_path(ctx, ex, ey, er); ctx.clip(); glow(ctx, ex, ey + er * 0.85, er * 0.9, WARM, 0.75 * al); ctx.restore()
         ctx.restore()
     nest(ctx, cx, ny, W * 0.74, front=True)
     if u > 0:
-        al = ease(clamp((T - A(112)) / 0.3)); ex, ey = cx, ny - er * 0.82
+        al = ease(clamp((T - AW("big end")) / 0.3)); ex, ey = cx, ny - er * 0.82
         glow(ctx, ex, ey + er * 1.0, er * 0.8, WARM, 0.55 * al)
         ctx.new_path(); ctx.arc(ex, ey + er * 0.35, er * 0.95, 0.12 * math.pi, 0.88 * math.pi); ink(ctx, 14 * U, al, WARM)
     ctx.restore()
@@ -3071,7 +3268,7 @@ def sh_hour(ctx, T, lt, k):                  # « Within an hour, »
     ctx.restore()
 
 def sh_next(ctx, T, lt, k):                  # « …the next yolk drops, »
-    drop_scene(ctx, T, A(124) + 0.05, big_i=1)
+    drop_scene(ctx, T, AW("yolk drops") + 0.05, big_i=1)
 
 def cycle_icon(ctx, i, x, y, r, T):
     if i == 0: yolk(ctx, x, y, r * 0.62, T)
@@ -3108,7 +3305,7 @@ def chick_icon(ctx, x, y, r, a=1.0):
 def sh_lesson(ctx, T, lt, k):                # « So remember: no rooster, no chick, but still an egg. »
     farm_bg(ctx, T, 0.62)
     ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.14), 0.62); ctx.fill()
-    rows = [(A(133), "NO ROOSTER", DANGER, 0), (A(135), "NO CHICK", DANGER, 1), (A(137), "BUT STILL AN EGG", OKG, 2)]
+    rows = [(AW("no rooster"), "NO ROOSTER", DANGER, 0), (AW("no chick", 1), "NO CHICK", DANGER, 1), (AW("but still"), "BUT STILL AN EGG", OKG, 2)]
     for j, (t0, lab, col, kind) in enumerate(rows):
         kk = ease(clamp((T - t0) / 0.30))
         if kk <= 0: continue
@@ -3157,16 +3354,17 @@ def sh_fried(ctx, T, lt, k):                 # « Scrambled or fried? »
     pan_and_plate(ctx, T, lt)
 
 SHOTS = [
-    (0.0, sh_hook), (A(7), sh_rooster), (A(10), sh_inside),
-    (A(13), sh_yolks), (A(19), sh_grow), (A(24), sh_drop),
-    (A(31), sh_norooster), (A(35), sh_fert), (A(42), sh_carton),
-    (A(47), sh_tube), (A(54), sh_white), (A(63), sh_cords),
-    (A(70), sh_membr),
-    (A(77), sh_longest), (A(82), sh_shell), (A(84), sh_calcium), (A(88), sh_pores),
-    (A(97), sh_color),
-    (A(104), sh_turn), (A(109), sh_lay), (A(115), sh_25),
-    (A(119), sh_hour), (A(122), sh_next), (A(126), sh_cycle),
-    (A(131), sh_lesson), (A(141), sh_fried),
+    (0.0, sh_hook), (AW("without"), sh_rooster), (AW("let's"), sh_inside),
+    (AW("it all starts"), sh_yolk1), (AW("it's the"), sh_cell), (AW("packed"), sh_liver),
+    (AW("her ovary"), sh_yolks), (AW("a cluster"), sh_grow), (AW("almost every"), sh_drop), (AW("into a long"), sh_tube),
+    (AW("and the rooster"), sh_rooster2), (AW("he only"), sh_here), (AW("without him"), sh_nochick), (AW("like the eggs"), sh_carton),
+    (AW("then for"), sh_white), (AW("mostly"), sh_water), (AW("and two twisted"), sh_cords),
+    (AW("next two"), sh_membr),
+    (AW("and now"), sh_longest), (AW("the shell"), sh_shell), (AW("twenty hours"), sh_calcium), (AW("from her food"), sh_food), (AW("with thousands"), sh_pores),
+    (AW("for brown"), sh_color),
+    (AW("finally"), sh_turn), (AW("and come"), sh_lay), (AW("twentyfive"), sh_25),
+    (AW("within"), sh_hour), (AW("the next yolk"), sh_next), (AW("and it all starts"), sh_cycle),
+    (AW("so remember"), sh_lesson), (AW("scrambled"), sh_fried),
 ]
 
 def draw_shot(ctx, T):
@@ -3189,33 +3387,39 @@ def titles(ctx, T):
         if al > 0:
             stext(ctx, s1, W * 0.5, H * (P1 - 0.004) + (1 - kin) * 24 * U, z1 * U, c1, al, W * 0.90)
             stext(ctx, s2, W * 0.5, H * (P1 - 0.004) + 0.39 * (z1 + z2) * U + 6 * U + (1 - kin) * 24 * U, z2 * U, c2, al, W * 0.90)
-    ttl2("HOW DOES A CHICKEN", "MAKE AN EGG?", -1, A(7) - 0.02, 118, 185, WHITE, WARM)
-    ttl2("WITHOUT A", "ROOSTER?", A(7), A(10) - 0.02, 140, 190, WHITE, DANGER)
-    ttl("LET'S GO INSIDE", A(10), A(12) + 0.45, 140, WHITE)
-    ttl("THE YOLKS", A(13), A(19) - 0.02, 180, YOLKT)
-    ttl2("THEY GROW", "IN A CLUSTER", A(19), A(24) - 0.02, 135, 160, WHITE, YOLKT)
-    ttl("ONE AT A TIME", A(24), A(31) - 0.02, 155, WHITE)
-    ttl2("NO ROOSTER", "NEEDED", A(31), A(35) - 0.02, 150, 175, WHITE, OKG)
-    ttl2("THE EGG IS", "NOT FERTILIZED", A(35), A(42) - 0.02, 125, 140, WHITE, PINKT)
-    ttl2("LIKE THE EGGS", "WE BUY", A(42), A(47) - 0.02, 140, 175, WHITE, WARM)
-    ttl("A LONG TUBE", A(47), A(54) - 0.02, 165, PINKT)
-    ttl2("THE WHITE", "3 HOURS", A(54), A(63) - 0.02, 140, 185, WHITE, WARM)
-    ttl("TWISTED CORDS", A(63), A(70) - 0.02, 150, WHITE)
-    ttl2("2 THIN", "MEMBRANES", A(70), A(77) - 0.02, 140, 170, WHITE, PINKT)
-    ttl("THE LONGEST PART", A(77), A(82) - 0.02, 128, WARM)
-    ttl("THE SHELL", A(82), A(84) - 0.02, 180, WHITE)
-    ttl2("CALCIUM", "20 HOURS", A(84), A(88) - 0.02, 130, 190, WHITE, WARM)
-    ttl2("THOUSANDS OF", "TINY HOLES", A(88), A(97) - 0.02, 135, 170, WHITE, AIRC)
-    ttl("FOR BROWN EGGS", A(97), A(100) - 0.02, 140, BROWN_L)
-    ttl2("THE COLOR", "COMES LAST", A(100), A(104) - 0.02, 135, 170, WHITE, BROWN_L)
-    ttl("IT TURNS AROUND", A(104), A(109) - 0.02, 140, WARM)
-    ttl2("BIG END", "FIRST", A(109), A(115) - 0.02, 150, 190, WHITE, WARM)
-    ttl("25 HOURS!", A(115), A(119) - 0.02, 210, WARM)
-    ttl("WITHIN AN HOUR", A(119), A(122) - 0.02, 145, WHITE)
-    ttl2("THE NEXT", "YOLK DROPS", A(122), A(126) - 0.02, 140, 170, WHITE, YOLKT)
-    ttl("AND AGAIN!", A(126), A(131) - 0.02, 180, WARM)
-    ttl("REMEMBER", A(131), A(141) - 0.02, 160, WHITE)
-    ttl2("SCRAMBLED", "OR FRIED?", A(141), TEND + 5, 150, 175, WHITE, WARM)
+    ttl2("HOW DOES A CHICKEN", "MAKE AN EGG?", -1, AW("without") - 0.02, 118, 185, WHITE, WARM)
+    ttl2("WITHOUT A", "ROOSTER?", AW("without"), AW("let's") - 0.02, 140, 190, WHITE, DANGER)
+    ttl("LET'S GO INSIDE", AW("let's"), AW("it all starts") - 0.02, 140, WHITE)
+    ttl("THE YOLK", AW("it all starts"), AW("it's the") - 0.02, 180, YOLKT)
+    ttl2("IT'S HER OWN", "EGG CELL", AW("it's the"), AW("packed") - 0.02, 130, 175, WHITE, YOLKT)
+    ttl2("FAT + PROTEIN", "FROM HER LIVER", AW("packed"), AW("her ovary") - 0.02, 130, 150, WHITE, YOLKT)
+    ttl2("HER OVARY", "A CLUSTER OF YOLKS", AW("her ovary"), AW("almost every") - 0.02, 140, 125, WHITE, YOLKT)
+    ttl2("ONE DROPS", "ALMOST EVERY DAY", AW("almost every"), AW("into a long") - 0.02, 150, 125, WHITE, YOLKT)
+    ttl("A LONG TUBE", AW("into a long"), AW("and the rooster") - 0.02, 165, PINKT)
+    ttl2("AND THE", "ROOSTER?", AW("and the rooster"), AW("he only") - 0.02, 140, 190, WHITE, DANGER)
+    ttl2("HE ONLY", "FERTILIZES IT", AW("he only"), AW("without him") - 0.02, 140, 150, WHITE, WARM)
+    ttl2("SAME EGG,", "NO CHICK", AW("without him"), AW("like the eggs") - 0.02, 150, 180, WHITE, WARM)
+    ttl2("LIKE THE EGGS", "WE BUY", AW("like the eggs"), AW("then for") - 0.02, 140, 175, WHITE, WARM)
+    ttl2("THE WHITE", "3 HOURS", AW("then for"), AW("mostly") - 0.02, 140, 185, WHITE, WARM)
+    ttl2("MOSTLY WATER", "+ PROTEIN", AW("mostly"), AW("and two twisted") - 0.02, 135, 170, WHITE, AIRC)
+    ttl("TWISTED CORDS", AW("and two twisted"), AW("next two") - 0.02, 150, WHITE)
+    ttl2("2 THIN", "MEMBRANES", AW("next two"), AW("and now") - 0.02, 140, 170, WHITE, PINKT)
+    ttl("THE LONGEST PART", AW("and now"), AW("the shell") - 0.02, 128, WARM)
+    ttl("THE SHELL", AW("the shell"), AW("twenty hours") - 0.02, 180, WHITE)
+    ttl2("CALCIUM", "20 HOURS", AW("twenty hours"), AW("from her food") - 0.02, 130, 190, WHITE, WARM)
+    ttl("FROM HER FOOD", AW("from her food"), AW("and even") - 0.02, 140, WHITE)
+    ttl2("AND EVEN", "HER BONES!", AW("and even"), AW("with thousands") - 0.02, 135, 175, WHITE, WARM)
+    ttl2("THOUSANDS OF", "TINY HOLES", AW("with thousands"), AW("for brown") - 0.02, 135, 170, WHITE, AIRC)
+    ttl("FOR BROWN EGGS", AW("for brown"), AW("the color") - 0.02, 140, WHITE)
+    ttl2("THE COLOR", "COMES LAST", AW("the color"), AW("finally") - 0.02, 135, 170, WHITE, BROWN_L)
+    ttl("IT TURNS AROUND", AW("finally"), AW("and come") - 0.02, 140, WARM)
+    ttl2("BIG END", "FIRST", AW("and come"), AW("twentyfive") - 0.02, 150, 190, WHITE, WARM)
+    ttl("25 HOURS!", AW("twentyfive"), AW("within") - 0.02, 210, WARM)
+    ttl("WITHIN AN HOUR", AW("within"), AW("the next yolk") - 0.02, 145, WHITE)
+    ttl2("THE NEXT", "YOLK DROPS", AW("the next yolk"), AW("and it all starts") - 0.02, 140, 170, WHITE, YOLKT)
+    ttl("AND AGAIN!", AW("and it all starts"), AW("so remember") - 0.02, 180, WARM)
+    ttl("REMEMBER", AW("so remember"), AW("scrambled") - 0.02, 160, WHITE)
+    ttl2("SCRAMBLED", "OR FRIED?", AW("scrambled"), TEND + 5, 150, 175, WHITE, WARM)
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
@@ -3231,7 +3435,7 @@ def sc_all(ctx, t, d, sc):
         g.add_color_stop_rgba(0, 0.01, 0.01, 0.05, 0.62 * ke); g.add_color_stop_rgba(0.6, 0.01, 0.01, 0.05, 0.40 * ke); g.add_color_stop_rgba(1, 0.01, 0.01, 0.05, 0)
         ctx.rectangle(0, 0, W, H); ctx.set_source(g); ctx.fill()
 
-SCN = ("hook", "yolk", "rooster", "white", "membr", "shell", "color", "lay", "again", "lesson")
+SCN = ("hook", "yolk", "ovary", "rooster", "white", "membr", "shell", "color", "lay", "again", "lesson")
 def _mk(sc): return lambda ctx, t, d: sc_all(ctx, t, d, sc)
 SCENES = {sc: _mk(sc) for sc in SCN}
 SHORT_SCENES = list(SCN)
@@ -3265,27 +3469,31 @@ def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t
 for (t_, fn) in SHOTS[1:]:
     _s("whoosh", t_ - 0.08, 0.10)
 _f("cluck", 0.02, 0.45); _s("shimmer", 0.85, 0.22)
-_f("cluck", A(7) + 0.05, 0.40); _s("hit", A(9) + 0.1, 0.22)
-_s("whoosh", A(10) + 0.3, 0.22)
-for i in range(3): _f("pop", A(19) + 0.15 + i * 0.18, 0.22)
-_f("plunk", A(27) + 0.55, 0.40)
-_f("cluck", A(31) + 0.1, 0.35); _s("hit", A(33) + 0.15, 0.20)
-_s("shimmer", A(41), 0.18)
-_s("ding", A(46) + 0.05, 0.22)
-for i in range(4): _s("tick", A(56) + i * 0.4, 0.30)
-_f("pop", A(65), 0.22)
-_f("pop", A(71), 0.20); _f("pop", A(73), 0.20)
-for i in range(6): _s("tick", A(77) + 0.2 + i * 0.25, 0.32)
-_s("shimmer", A(83), 0.22)
-for i in range(5): _s("tick", A(84) + i * 0.22, 0.28)
-_f("spray", A(100), 0.30)
-_s("whoosh", A(107), 0.25)
-_f("cluck", A(110), 0.35); _f("plunk", A(111) + 0.85, 0.40)
-_s("ding", A(115) + 0.05, 0.30); _s("shimmer", A(116), 0.22)
-for i in range(3): _s("tick", A(119) + 0.1 + i * 0.3, 0.30)
-_f("plunk", A(124) + 0.65, 0.35)
-for i, w_ in enumerate((133, 135, 137)): _f("pop", A(w_) + 0.02, 0.28)
-_s("ding", A(137) + 0.25, 0.25)
-_f("pop", A(141) + 0.05, 0.25); _f("pop", A(141) + 0.30, 0.25)
+_f("cluck", AW("without") + 0.05, 0.40); _s("hit", AW("rooster") + 0.1, 0.22)
+_s("whoosh", AW("let's") + 0.3, 0.22)
+_s("shimmer", AW("cell"), 0.20)
+for i in range(3): _f("pop", AW("a cluster") + 0.15 + i * 0.18, 0.22)
+_f("plunk", AW("drops") + 0.55, 0.40)
+_f("cluck", AW("and the rooster") + 0.1, 0.35)
+_s("shimmer", AW("here"), 0.20)
+_s("hit", AW("no chick") + 0.05, 0.20)
+_s("ding", AW("buy") + 0.05, 0.22)
+for i in range(4): _s("tick", AW("three hours") + i * 0.4, 0.30)
+_f("pop", AW("water"), 0.22); _f("pop", AW("and protein", 1) + 0.15, 0.22)
+_f("pop", AW("twisted"), 0.22)
+_f("pop", AW("two thin"), 0.20); _f("pop", AW("membranes"), 0.20)
+for i in range(6): _s("tick", AW("and now") + 0.2 + i * 0.25, 0.32)
+_s("shimmer", AW("shell"), 0.22)
+for i in range(5): _s("tick", AW("twenty hours") + i * 0.22, 0.28)
+_f("pop", AW("food"), 0.22); _f("pop", AW("bones"), 0.24)
+_f("spray", AW("the color"), 0.30)
+_s("whoosh", AW("turn"), 0.25)
+_f("cluck", AW("come out"), 0.35); _f("plunk", AW("out big") + 0.85, 0.40)
+_s("ding", AW("twentyfive") + 0.05, 0.30); _s("shimmer", AW("hours in all"), 0.22)
+for i in range(3): _s("tick", AW("within") + 0.1 + i * 0.3, 0.30)
+_f("plunk", AW("yolk drops") + 0.65, 0.35)
+for i, ph_ in enumerate((("no rooster", 0), ("no chick", 1), ("but still", 0))): _f("pop", AW(*ph_) + 0.02, 0.28)
+_s("ding", AW("but still") + 0.25, 0.25)
+_f("pop", AW("scrambled") + 0.05, 0.25); _f("pop", AW("scrambled") + 0.30, 0.25)
 if EC_T0:
     _s("whoosh", EC_T0 - 0.05, 0.14); _f("pop", EC_T0 + 0.36, 0.24); _s("ding", EC_T0 + 0.72, 0.30)
