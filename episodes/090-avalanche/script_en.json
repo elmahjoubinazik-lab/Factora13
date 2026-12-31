@@ -1,0 +1,44 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "If an avalanche hits you, how do you survive?"
+  ]
+ },
+ {
+  "scene": "swim",
+  "text": [
+   "First, try to get to the side, and if the snow carries you, swim! Kick and paddle hard to stay on top."
+  ]
+ },
+ {
+  "scene": "pocket",
+  "text": [
+   "Then, as it slows down, push one hand up, and cup the other in front of your face, to keep a pocket of air."
+  ]
+ },
+ {
+  "scene": "concrete",
+  "text": [
+   "Because when it stops, the snow sets hard, like concrete: you can't dig yourself out."
+  ]
+ },
+ {
+  "scene": "fifteen",
+  "text": [
+   "That's why your friends must find you fast: dug out within fifteen minutes, about nine in ten people survive."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: swim, make an air pocket, and never go alone."
+  ]
+ },
+ {
+  "scene": "share",
+  "text": [
+   "Tag a friend who skis."
+  ]
+ }
+]

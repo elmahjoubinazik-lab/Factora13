@@ -1,0 +1,91 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.05)",
+  "max_pause": 0.24
+ },
+ "music_gain_db": -9,
+ "music_file": "rw/beethoven.wav",
+ "theme": "how",
+ "title": "How to Survive an Avalanche ❄️",
+ "title_options": [
+  "How to Survive an Avalanche ❄️",
+  "You Have 15 Minutes in an Avalanche ❄️",
+  "Swim to Survive an Avalanche ❄️"
+ ],
+ "hook_choice": "sujet, accroche et titre validés par Nazik le 2026-12-31 (« Valider les 3 ») ; 1re phrase mise sous forme de question (règle du 2026-12-27) : « If an avalanche hits you, how do you survive? »",
+ "lesson": "Swim, make an air pocket, and never go alone.",
+ "runway_tasks": {
+  "voice": "551c4261-a1a8-4287-bbba-9e206cfc971f (une seule prise)"
+ },
+ "short_title": "How to Survive an Avalanche ❄️",
+ "music_credit": "Music: Ludwig van Beethoven, Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2 (\"Moonlight\"), 3rd movement, Presto agitato (published in 1802; Beethoven died in 1827), public domain. New arrangement for piano, strings and timpani made for this video, played with free instrument samples (FluidR3_GM); no existing recording used.",
+ "seo_intro": "How do you survive an avalanche? Get to the side, and if the snow carries you, swim hard to stay on top.\nAs it slows, push one hand up and cup the other in front of your face to keep an air pocket. Once it stops, the snow sets hard like concrete, so your partners must dig you out fast: about 9 in 10 buried people survive if they're dug out within about 15 minutes.",
+ "comment": "Would you have known to make an air pocket? ❄️ Tag the friend you ski with 👇",
+ "hashtags": [
+  "#avalanche",
+  "#skiing",
+  "#survival"
+ ],
+ "tags": [
+  "how to survive an avalanche",
+  "what to do in an avalanche",
+  "avalanche survival tips",
+  "how to survive being buried in an avalanche",
+  "avalanche air pocket",
+  "swim in an avalanche",
+  "can you dig yourself out of an avalanche",
+  "avalanche snow like concrete",
+  "avalanche survival time",
+  "avalanche safety",
+  "avalanche beacon probe shovel",
+  "skiing safety",
+  "backcountry skiing",
+  "survival tips",
+  "survival shorts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "related": [
+  "jMXTGhcOhbY",
+  "eF-ma0NSTYQ",
+  "CUY9lw_jENo"
+ ],
+ "sources_text": "Avalanche.org (U.S. avalanche centers), avalanche safety basics: try to escape to the side, fight to stay on the surface, push a hand up and make an air space as the avalanche slows, debris sets up hard; Colorado Avalanche Information Center, avalanche education; Falk, Brugger and Adler-Kastner (1994), Avalanche survival chances, Nature 368: 21; Haegeli and colleagues (2011), CMAJ, comparison of avalanche survival patterns in Canada and Switzerland; American Avalanche Association, transceiver, probe and shovel, never travel alone.",
+ "disclaimer": "Original illustrations (simplified, not to scale). Synthetic voice. Music: Ludwig van Beethoven, Piano Sonata No. 14 \"Moonlight\", 3rd movement, Presto agitato (1802, public domain), new arrangement. General safety information, not a substitute for avalanche training: check the local avalanche forecast and carry a beacon, probe and shovel.",
+ "tiktok_text": "How to survive an avalanche ❄️ If an avalanche hits you, how do you survive? First, try to get to the side, and if the snow carries you, swim! Kick and paddle hard to stay on top. Then, as it slows down, push one hand up, and cup the other in front of your face, to keep a pocket of air. Because when it stops, the snow sets hard, like concrete: you can't dig yourself out. That's why your friends must find you fast: dug out within fifteen minutes, about nine in ten people survive.\n\nRemember: swim, make an air pocket, and never go alone.\n\nTag a friend who skis ⛷️\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #avalanche #skiing",
+ "instagram_text": "How to survive an avalanche ❄️ If an avalanche hits you, how do you survive? First, try to get to the side, and if the snow carries you, swim! Kick and paddle hard to stay on top. Then, as it slows down, push one hand up, and cup the other in front of your face, to keep a pocket of air. Because when it stops, the snow sets hard, like concrete: you can't dig yourself out. That's why your friends must find you fast: dug out within fifteen minutes, about nine in ten people survive.\n\nRemember: swim, make an air pocket, and never go alone.\n\nTag a friend who skis ⛷️\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #factora #avalanche #skiing",
+ "facebook_text": "How to survive an avalanche ❄️ If an avalanche hits you, how do you survive? First, try to get to the side, and if the snow carries you, swim! Kick and paddle hard to stay on top. Then, as it slows down, push one hand up, and cup the other in front of your face, to keep a pocket of air. Because when it stops, the snow sets hard, like concrete: you can't dig yourself out. That's why your friends must find you fast: dug out within fifteen minutes, about nine in ten people survive.\n\nRemember: swim, make an air pocket, and never go alone.\n\nTag a friend who skis ⛷️\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#avalanche #skiing #survival",
+ "x_text": "Buried by an avalanche, you can't dig yourself out: the snow sets hard like concrete ❄️\n\nSwim to stay on top, push one hand up, cup the other over your face for air.\n\nWho's your ski buddy?\n\n#avalanche #skiing",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "description_youtube_geo": "description_youtube_geo.txt (version GEO/SEO : réponse directe, bloc QUICK ANSWER, FAQ, sources citées)",
+ "playlist_suggestion": "How Does It Work? ⚙️ (PLKY_up1k1FCo)"
+}

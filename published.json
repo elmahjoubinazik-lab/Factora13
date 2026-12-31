@@ -2731,6 +2731,72 @@
      "lecture": "ouverture efficace (65,9 % > objectif 55–60 %) ; plafond à ~1 000 vues malgré cela → hypothèse : durée (61 s) / % moyen regardé ; rétention attendue sous 2 jours"
     }
    }
+  },
+  {
+   "episode": "089",
+   "topic": "Never Run From a Bear (que faire face à un ours qui charge : ne jamais courir ; grizzly = faire le mort ; ours noir = se défendre ; reconnaître le grizzly à la bosse et aux oreilles) ; série de 3 Shorts demandée par Nazik le 2026-12-31 (« Produits moi 3 shorts viraux »), validée (« Valider les 3 »)",
+   "dir": "episodes/089-bear-attack",
+   "date": "2026-12-31",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (Nazik publie elle-même)",
+   "theme": "how",
+   "title": "Never Run From a Bear 🐻",
+   "title_options": [
+    "Never Run From a Bear 🐻",
+    "How to Survive a Bear Attack 🐻",
+    "The Bear Rule That Saves Your Life 🐻"
+   ],
+   "hook": "If a bear charges at you, do you run, play dead, or fight back?",
+   "voix": "Jessica (Runway eleven_v4), une seule prise",
+   "musique": "Grieg, « Dans le hall du roi de la montagne » (Peer Gynt, 1876, domaine public), arrangement neuf MIDI (grieg_mountain_king.py), −9 dB ; règle « toujours de la musique classique en fond » (Nazik, 2026-12-31)",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
+  },
+  {
+   "episode": "090",
+   "topic": "How to Survive an Avalanche (nager, poche d'air, neige qui prend comme du béton, ≈ 9 sur 10 survivent si dégagés en 15 min, jamais seul) ; série de 3 Shorts demandée par Nazik le 2026-12-31 (« Produits moi 3 shorts viraux »), validée (« Valider les 3 »)",
+   "dir": "episodes/090-avalanche",
+   "date": "2026-12-31",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (Nazik publie elle-même)",
+   "theme": "how",
+   "title": "How to Survive an Avalanche ❄️",
+   "title_options": [
+    "How to Survive an Avalanche ❄️",
+    "You Have 15 Minutes in an Avalanche ❄️",
+    "Swim to Survive an Avalanche ❄️"
+   ],
+   "hook": "If an avalanche hits you, how do you survive?",
+   "voix": "Jessica (Runway eleven_v4), une seule prise",
+   "musique": "Beethoven, Sonate « Clair de lune », 3e mouvement, Presto agitato (1802, domaine public), arrangement neuf MIDI (beethoven_presto.py), −9 dB ; règle « toujours de la musique classique en fond » (Nazik, 2026-12-31)",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
+  },
+  {
+   "episode": "091",
+   "topic": "Pilots Never Eat the Same Meal (deux repas différents contre l'intoxication des deux pilotes ; goût affaibli en altitude : sel jusqu'à ≈ 30 %) ; série de 3 Shorts demandée par Nazik le 2026-12-31 (« Produits moi 3 shorts viraux »), validée (« Valider les 3 »)",
+   "dir": "episodes/091-pilot-meals",
+   "date": "2026-12-31",
+   "format": "short_seul",
+   "long_id": null,
+   "short_id": null,
+   "status": "livre_a_nazik (Nazik publie elle-même)",
+   "theme": "why",
+   "title": "Pilots Never Eat the Same Meal ✈️",
+   "title_options": [
+    "Pilots Never Eat the Same Meal ✈️",
+    "Why Pilots Eat Different Meals ✈️",
+    "Your Pilots Didn't Eat the Same Meal ✈️"
+   ],
+   "hook": "Why do pilots never eat the same meal on a flight? It's not about taste.",
+   "voix": "Jessica (Runway eleven_v4), une seule prise",
+   "musique": "Johann Strauss II, « Le Beau Danube bleu » (1867, domaine public), arrangement neuf MIDI (strauss_danube.py), −9 dB ; règle « toujours de la musique classique en fond » (Nazik, 2026-12-31)",
+   "tiktok": "manuel (Nazik)",
+   "instagram": "manuel (Nazik)"
   }
  ],
  "chaine_stats": [

@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "If a bear charges at you, do you run, play dead, or fight back?"
+  ]
+ },
+ {
+  "scene": "run",
+  "text": [
+   "First, never run: a bear is way faster than you, and running can make it chase you."
+  ]
+ },
+ {
+  "scene": "depends",
+  "text": [
+   "Then, it depends on the bear."
+  ]
+ },
+ {
+  "scene": "grizzly",
+  "text": [
+   "A grizzly? Play dead: lie on your stomach, hands behind your neck, backpack on."
+  ]
+ },
+ {
+  "scene": "black",
+  "text": [
+   "But a black bear? Fight back, and hit its face."
+  ]
+ },
+ {
+  "scene": "color",
+  "text": [
+   "And don't trust the color: black bears can be brown! Look for the shoulder hump and the small round ears: that's a grizzly."
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: never run. Grizzly, play dead. Black bear, fight back."
+  ]
+ },
+ {
+  "scene": "share",
+  "text": [
+   "Send this to someone who loves hiking."
+  ]
+ }
+]

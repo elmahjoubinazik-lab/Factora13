@@ -1,0 +1,92 @@
+{
+ "format": "short_seul",
+ "fade": 0,
+ "cam": 0,
+ "out_size": "1080x1920",
+ "cap_y": 0.705,
+ "cap_cx": 0.46,
+ "cap_maxw": 0.74,
+ "cap_size": 74,
+ "cap_words": 3,
+ "cap_chars": 18,
+ "cap_hold_last": true,
+ "music": "none",
+ "finish": "photo",
+ "ai_generated": false,
+ "hook_text": " ",
+ "cap_style": "soft",
+ "cap_hi": [
+  1.0,
+  0.84,
+  0.48
+ ],
+ "end_card": true,
+ "end_card_dur": 2.0,
+ "voix": {
+  "provider": "files",
+  "files_dir": "rw/voice",
+  "voice_name": "Jessica (ElevenLabs cgSgspJ2msm6clMCkdW9, via Runway eleven_v4, speed 1.12, one take for the whole narration, atempo 1.05)",
+  "max_pause": 0.24
+ },
+ "music_gain_db": -9,
+ "music_file": "rw/strauss.wav",
+ "theme": "why",
+ "title": "Pilots Never Eat the Same Meal ✈️",
+ "title_options": [
+  "Pilots Never Eat the Same Meal ✈️",
+  "Why Pilots Eat Different Meals ✈️",
+  "Your Pilots Didn't Eat the Same Meal ✈️"
+ ],
+ "hook_choice": "sujet, accroche et titre validés par Nazik le 2026-12-31 (« Valider les 3 »)",
+ "lesson": "Two pilots, two meals, one safe flight.",
+ "runway_tasks": {
+  "voice": "cb0b1e32-3c2f-4835-b908-59e145bc088a (une seule prise)"
+ },
+ "short_title": "Pilots Never Eat the Same Meal ✈️",
+ "music_credit": "Music: Johann Strauss II, On the Beautiful Blue Danube, waltz, Op. 314 (1867; Strauss died in 1899), public domain. New arrangement for strings, flute, horns and harp made for this video, played with free instrument samples (FluidR3_GM); no existing recording used.",
+ "seo_intro": "Why do pilots never eat the same meal on a flight? So that one bad dish can't give food poisoning to both pilots at once.\nOn many airlines, the captain and the first officer get different meals, and some eat at different times. And plane food tastes bland because dry cabin air and low pressure dull your senses: salt can taste up to about 30% weaker.",
+ "comment": "Chicken or pasta? ✈️ And did you know your two pilots usually don't eat the same meal? 👇",
+ "hashtags": [
+  "#pilot",
+  "#aviation",
+  "#planefood"
+ ],
+ "tags": [
+  "why do pilots eat different meals",
+  "pilots never eat the same meal",
+  "do pilots eat the same food",
+  "why don't pilots eat the same meal",
+  "pilots food poisoning rule",
+  "pilot rules",
+  "captain and copilot different meals",
+  "why does airplane food taste bland",
+  "why does plane food taste bad",
+  "taste at high altitude",
+  "airplane food",
+  "airline meals",
+  "aviation facts",
+  "pilot facts",
+  "travel facts",
+  "science shorts",
+  "factora",
+  "factora official",
+  "factoraofficiel",
+  "factora shorts",
+  "factora quiz",
+  "factora science"
+ ],
+ "related": [
+  "eF-ma0NSTYQ",
+  "BBjDnUzDiDg",
+  "rmynrQkxe1g"
+ ],
+ "sources_text": "SKYbrary Aviation Safety, crew meals and food poisoning (flight crew should eat different meals and, ideally, at different times); FAA, 14 CFR 25.841 (cabin pressure altitude of no more than 8,000 feet in normal operation); Fraunhofer Institute for Building Physics (IBP), study for Lufthansa and LSG Sky Chefs (2010), taste perception in a low-pressure cabin simulator (salt about 20–30% weaker, sweet about 15–20% weaker, tomato juice tastes better); Yan and Dando (2015), Journal of Experimental Psychology: Human Perception and Performance, airplane noise and taste.",
+ "disclaimer": "Original illustrations (simplified, not to scale). Synthetic voice. Music: Johann Strauss II, The Blue Danube waltz, Op. 314 (1867, public domain), new arrangement. Airline policies vary; this is a common safety practice, not a universal law.",
+ "tiktok_text": "Pilots never eat the same meal ✈️ Why do pilots never eat the same meal on a flight? It's not about taste. If one dish is bad, food poisoning could knock out both pilots at once. So on many airlines, the captain and the co-pilot each get a different meal. Some even eat at different times, so one pilot is always okay. And your meal? Up there, the dry air and low pressure dull your senses: salt and sugar taste up to thirty percent weaker. That's why plane food tastes so bland!\n\nRemember: two pilots, two meals, one safe flight.\n\nChicken or pasta? Tell us in the comments ✈️\n\nFull videos on YouTube: @factoraofficiel\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#sciencetok #didyouknow #learnontiktok #factora #pilot #aviation",
+ "instagram_text": "Pilots never eat the same meal ✈️ Why do pilots never eat the same meal on a flight? It's not about taste. If one dish is bad, food poisoning could knock out both pilots at once. So on many airlines, the captain and the co-pilot each get a different meal. Some even eat at different times, so one pilot is always okay. And your meal? Up there, the dry air and low pressure dull your senses: salt and sugar taste up to thirty percent weaker. That's why plane food tastes so bland!\n\nRemember: two pilots, two meals, one safe flight.\n\nChicken or pasta? Tell us in the comments ✈️\n\nFull videos on YouTube: Factora (link in bio)\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#science #didyouknow #learnoninstagram #factora #pilot #aviation",
+ "facebook_text": "Pilots never eat the same meal ✈️ Why do pilots never eat the same meal on a flight? It's not about taste. If one dish is bad, food poisoning could knock out both pilots at once. So on many airlines, the captain and the co-pilot each get a different meal. Some even eat at different times, so one pilot is always okay. And your meal? Up there, the dry air and low pressure dull your senses: salt and sugar taste up to thirty percent weaker. That's why plane food tastes so bland!\n\nRemember: two pilots, two meals, one safe flight.\n\nChicken or pasta? Tell us in the comments ✈️\n\nFull video on YouTube: Factora — link in the comments\nThink fast. Learn something amazing.\nSynthetic voice, original illustrations.\n\n#pilot #aviation #planefood",
+ "x_text": "Your two pilots almost never eat the same meal ✈️\n\nIf one dish is bad, food poisoning could knock out both at once. So many airlines give them different meals, sometimes at different times.\n\nChicken or pasta?\n\n#aviation #pilot",
+ "x_reply": "Full video on YouTube 👇 https://youtu.be/<lien de la vidéo une fois publiée>",
+ "description_youtube_geo": "description_youtube_geo.txt (version GEO/SEO : réponse directe, bloc QUICK ANSWER, FAQ, sources citées)",
+ "playlist_suggestion": "Why Does It Happen? 🔬 (PLDfwVoPj5Ibs)"
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "scene": "hook",
+  "text": [
+   "Why do pilots never eat the same meal on a flight? It's not about taste."
+  ]
+ },
+ {
+  "scene": "poison",
+  "text": [
+   "If one dish is bad, food poisoning could knock out both pilots at once."
+  ]
+ },
+ {
+  "scene": "rule",
+  "text": [
+   "So on many airlines, the captain and the co-pilot each get a different meal. Some even eat at different times, so one pilot is always okay."
+  ]
+ },
+ {
+  "scene": "taste",
+  "text": [
+   "And your meal? Up there, the dry air and low pressure dull your senses: salt and sugar taste up to thirty percent weaker. That's why plane food tastes so bland!"
+  ]
+ },
+ {
+  "scene": "lesson",
+  "text": [
+   "So remember: two pilots, two meals, one safe flight."
+  ]
+ },
+ {
+  "scene": "end",
+  "text": [
+   "Chicken or pasta?"
+  ]
+ }
+]
