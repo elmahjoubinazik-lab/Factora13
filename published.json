@@ -2723,7 +2723,12 @@
       "autres_fonctionnalites": 0.4,
       "direct_inconnu": 0.1,
       "navigation": 0.1
-     }
+     },
+     "vues_engagees": 716,
+     "ont_continue_de_regarder": 65.9,
+     "ont_balaye": 34.1,
+     "boost": 0,
+     "lecture": "ouverture efficace (65,9 % > objectif 55–60 %) ; plafond à ~1 000 vues malgré cela → hypothèse : durée (61 s) / % moyen regardé ; rétention attendue sous 2 jours"
     }
    }
   }
