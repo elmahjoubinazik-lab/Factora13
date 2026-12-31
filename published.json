@@ -2716,7 +2716,14 @@
      "abonnes": 2,
      "fourchette_habituelle_studio": "950–1 400",
      "courbe": "≈ 1 000 vues dans les 2–3 premières heures, puis presque plat (plafond du 1er lot, comme ép. 022)",
-     "retention": "pas encore disponible"
+     "retention": "pas encore disponible",
+     "sources": {
+      "flux_shorts": 96.2,
+      "recherche_youtube": 3.2,
+      "autres_fonctionnalites": 0.4,
+      "direct_inconnu": 0.1,
+      "navigation": 0.1
+     }
     }
    }
   }
