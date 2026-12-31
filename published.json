@@ -2696,7 +2696,7 @@
    "format": "short_seul",
    "long_id": null,
    "short_id": null,
-   "status": "livre_a_nazik (fichiers + textes ; Nazik publie elle-même)",
+   "status": "public (mis en ligne par Nazik)",
    "theme": "how",
    "title": "How a Chicken Makes an Egg in 25 Hours 🥚",
    "title_options": [
@@ -2709,7 +2709,16 @@
    "musique": "Vivaldi, « Le Printemps » (Les Quatre Saisons, 1725, domaine public), arrangement neuf MIDI (vivaldi_spring.py, FluidSynth + FluidR3_GM), −9 dB ; demandé par Nazik le 2026-12-30",
    "tiktok": "manuel (Nazik)",
    "instagram": "manuel (Nazik)",
-   "version": "v2 (2026-12-30) : formation complète de l'œuf (jaune = ovule nourri par le foie, rôle du coq, blanc = eau + protéines, calcium de la nourriture et des os), ≈ 60 s ; la v1 (≈ 51 s) n'est pas à mettre en ligne"
+   "version": "v2 (2026-12-30) : formation complète de l'œuf (jaune = ovule nourri par le foie, rôle du coq, blanc = eau + protéines, calcium de la nourriture et des os), ≈ 60 s ; la v1 (≈ 51 s) n'est pas à mettre en ligne",
+   "stats": {
+    "2026-12-31 ~11 h après la mise en ligne (capture Studio de Nazik)": {
+     "vues": 1093,
+     "abonnes": 2,
+     "fourchette_habituelle_studio": "950–1 400",
+     "courbe": "≈ 1 000 vues dans les 2–3 premières heures, puis presque plat (plafond du 1er lot, comme ép. 022)",
+     "retention": "pas encore disponible"
+    }
+   }
   }
  ],
  "chaine_stats": [
