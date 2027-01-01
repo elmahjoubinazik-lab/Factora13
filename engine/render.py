@@ -874,6 +874,9 @@ if _mm.get("finish") == "photo":
 # couleurs exactes (meta « finish » = "flat", ép. 059 : simulation de la vision du chien, la saturation +75 % rendait le brun terne jaune vif)
 if _mm.get("finish") == "flat":
     FINISH = "eq=saturation=1.05:contrast=1.04,vignette=angle=PI/5" + (",unsharp=5:5:0.5:5:5:0.0" if MODE == "short" else "")
+if "vignette" in _mm:   # meta « vignette » : angle de la vignette ffmpeg (défaut PI/5 ; "PI/9" = bords moins sombres, false = aucune) — ép. 090 v2
+    _vg = _mm["vignette"]
+    FINISH = FINISH.replace(",vignette=angle=PI/5", (",vignette=angle=%s" % _vg) if _vg else "")
 if MODE == "short" and _mm.get("out_size"):   # ex. "1080x1920" : export à la taille demandée (rendu interne 1440×2560)
     FINISH += ",scale=%s:flags=lanczos" % _mm["out_size"].replace("x", ":")
 class _N:

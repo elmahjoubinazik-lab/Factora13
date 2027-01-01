@@ -2,43 +2,55 @@
  {
   "scene": "hook",
   "text": [
-   "If an avalanche hits you, how do you survive?"
+   "An avalanche is coming. What do you do first?"
+  ]
+ },
+ {
+  "scene": "side",
+  "text": [
+   "Pull your airbag if you have one, and get to the side."
   ]
  },
  {
   "scene": "swim",
   "text": [
-   "First, try to get to the side, and if the snow carries you, swim! Kick and paddle hard to stay on top."
+   "If the snow carries you, swim hard to keep your head up."
   ]
  },
  {
   "scene": "pocket",
   "text": [
-   "Then, as it slows down, push one hand up, and cup the other in front of your face, to keep a pocket of air."
+   "As it slows, push one hand up, and cup the other over your face to keep an air pocket."
   ]
  },
  {
   "scene": "concrete",
   "text": [
-   "Because when it stops, the snow sets hard, like concrete: you can't dig yourself out."
+   "Once it stops, the snow packs hard, like concrete: you usually can't move."
   ]
  },
  {
-  "scene": "fifteen",
+  "scene": "ten",
   "text": [
-   "That's why your friends must find you fast: dug out within fifteen minutes, about nine in ten people survive."
+   "So your friends must dig you out fast: within ten minutes, about nine in ten survive. Then the odds drop."
+  ]
+ },
+ {
+  "scene": "gear",
+  "text": [
+   "That's why everyone needs a beacon, a probe and a shovel."
   ]
  },
  {
   "scene": "lesson",
   "text": [
-   "So remember: swim, make an air pocket, and never go alone."
+   "So remember: swim, air pocket, and never go alone."
   ]
  },
  {
   "scene": "share",
   "text": [
-   "Tag a friend who skis."
+   "Send this to your ski buddy."
   ]
  }
 ]

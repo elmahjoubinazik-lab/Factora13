@@ -161,4 +161,4 @@ def main(out_wav, t_final):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 32.4)
+    main(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 33.7)

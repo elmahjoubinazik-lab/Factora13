@@ -2756,7 +2756,7 @@
   },
   {
    "episode": "090",
-   "topic": "How to Survive an Avalanche (nager, poche d'air, neige qui prend comme du béton, ≈ 9 sur 10 survivent si dégagés en 15 min, jamais seul) ; série de 3 Shorts demandée par Nazik le 2026-12-31 (« Produits moi 3 shorts viraux »), validée (« Valider les 3 »)",
+   "topic": "How to Survive an Avalanche (airbag, s'écarter sur le côté, nager la tête hors de la neige, poche d'air, neige qui se tasse comme du béton, ≈ 9 sur 10 survivent si dégagés en 10 min, DVA / sonde / pelle, jamais seul) ; série de 3 Shorts demandée par Nazik le 2026-12-31, validée (« Valider les 3 »)",
    "dir": "episodes/090-avalanche",
    "date": "2026-12-31",
    "format": "short_seul",
@@ -2767,14 +2767,16 @@
    "title": "How to Survive an Avalanche ❄️",
    "title_options": [
     "How to Survive an Avalanche ❄️",
-    "You Have 15 Minutes in an Avalanche ❄️",
-    "Swim to Survive an Avalanche ❄️"
+    "Avalanche: Every Second Counts ❄️",
+    "What to Do When an Avalanche Hits ❄️"
    ],
-   "hook": "If an avalanche hits you, how do you survive?",
+   "hook": "An avalanche is coming. What do you do first?",
    "voix": "Jessica (Runway eleven_v4), une seule prise",
-   "musique": "Beethoven, Sonate « Clair de lune », 3e mouvement, Presto agitato (1802, domaine public), arrangement neuf MIDI (beethoven_presto.py), −9 dB ; règle « toujours de la musique classique en fond » (Nazik, 2026-12-31)",
+   "musique": "Beethoven, Sonate « Clair de lune », 3e mouvement, Presto agitato (1802, domaine public), arrangement neuf MIDI (beethoven_presto.py, accord final à 33,7 s), −9 dB ; bruitages originaux (sfx90.py) ; règle « toujours de la musique classique en fond » (Nazik, 2026-12-31)",
    "tiktok": "manuel (Nazik)",
-   "instagram": "manuel (Nazik)"
+   "instagram": "manuel (Nazik)",
+   "version": "v2 du 2027-01-01, après une relecture transmise par Nazik : statistique corrigée (10 min, Rauch et al., JAMA Netw Open 2024, au lieu de 15 min), airbag, nouvelle accroche, aérosol de poudre et blocs irréguliers, échappée penchée, crawl alterné, poche d'air de profil, tassement progressif, secours DVA / sonde / pelle, bruitages originaux, vignette allégée (meta « vignette »), écran de fin 1,3 s. La v1 livrée le 2026-12-31 n'est PAS à publier.",
+   "date_v2": "2027-01-01"
   },
   {
    "episode": "091",

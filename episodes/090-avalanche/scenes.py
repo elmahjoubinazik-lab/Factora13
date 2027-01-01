@@ -1,8 +1,8 @@
 exec(open("engine/photo.py", encoding="utf-8").read())   # poster_text, scrim (aucune image extérieure n'est chargée)
-# Épisode 090 (Short seul, 9:16, ≈ 35 s, 2026-12-31) — « How to Survive an Avalanche ❄️ », en DESSINS MAISON (aucune image d'IA), style des ép. 080 / 084 – 088.
+# Épisode 090 (Short seul, 9:16, ≈ 35 s, 2026-12-31) — « How to Survive an Avalanche ❄️ (v2) », en DESSINS MAISON (aucune image d'IA), style des ép. 080 / 084 – 088.
 # Sujet choisi après recherche YouTube (2026-12-31) et validé par Nazik (« Valider les 3 ») ; 1re phrase = la question.
 # Voix Jessica (Runway eleven_v4) en une seule prise ; mots horodatés = build/words.json (faster-whisper ; add_words.py).
-# Musique : Beethoven, Sonate « Clair de lune », 3e mouvement (1802, domaine public), arrangement neuf : beethoven_presto.py → build/rw/beethoven.wav. Bibliothèque de dessin reprise des ép. 076–088 ; dessins de l'épisode : fin du fichier.
+# Musique : Beethoven, Sonate « Clair de lune », op. 27 n° 2, 3e mouvement Presto agitato (1802, domaine public), arrangement neuf (beethoven_presto.py), bruitages originaux (sfx90.py). Bibliothèque de dessin reprise des ép. 076–088 ; dessins de l'épisode : fin du fichier.
 import json as _json
 import random as _rnd
 
@@ -2344,15 +2344,20 @@ def blue_bg(ctx, T, c0=(0.12, 0.22, 0.50), c1=(0.03, 0.05, 0.18)):
 # fruit irrite ensuite la bouche (Live Science, McGill OSS : « may », d'où « scientists think ») ; la bouche se répare vite (Live Science) ;
 # la chaleur détruit l'enzyme : ananas grillé ou en conserve (Live Science ; McGill OSS, Jell-O « do not add fresh pineapple »).
 SIMPL = "Simplified illustration"
-# ================================================================ ép. 090 : « How to Survive an Avalanche » (dessins maison)
-# Faits vérifiés le 2026-12-31 : s'écarter sur le côté de la coulée ; si elle vous emporte, « nager » (battre des bras et des
-# jambes) pour rester en surface ; quand elle ralentit, pousser une main vers le haut et mettre l'autre devant le visage pour
-# garder une poche d'air ; à l'arrêt, la neige se tasse et durcit « comme du béton », on ne peut pas se dégager seul ; d'où les
-# compagnons équipés (DVA, sonde, pelle) et « ne jamais partir seul » ; survie ≈ 9 sur 10 si dégagé dans les 15 premières minutes
-# (Falk, Brugger & Adler-Kastner, Nature 1994 : > 90 % jusqu'à ≈ 18 min ; d'où « about nine in ten »). Schémas simplifiés.
+# ================================================================ ép. 090 v2 : « How to Survive an Avalanche » (dessins maison)
+# v2 du 2027-01-01, après une relecture transmise par Nazik : statistique corrigée (10 minutes, pas 15), airbag ajouté,
+# accroche « An avalanche is coming. What do you do first? », mouvements plus crédibles (aérosol de poudre et blocs
+# irréguliers, échappée sur le côté penché et genoux fléchis, bras qui alternent en nageant, poche d'air montrée de profil,
+# tassement progressif de la neige, secours avec DVA, sonde et pelle), bords moins sombres, un seul appel final.
+# Faits vérifiés le 2026-12-31 / 2027-01-01 : Rauch et al., JAMA Network Open 2024 (doi 10.1001/jamanetworkopen.2024.35253),
+# 1 643 personnes complètement ensevelies (Suisse, 1981–2020) : survie ≈ 91 % si dégagé dans les 10 premières minutes,
+# ≈ 76 % à 15 min, puis chute rapide ; survie ≈ 3 fois plus élevée quand ce sont les compagnons qui dégagent la victime.
+# Airbag : le déclencher tout de suite ; s'écarter sur le côté de la coulée ; « nager » pour rester en surface ; quand la coulée
+# ralentit, une main vers le haut et l'autre devant la bouche et le nez (poche d'air) ; à l'arrêt, la neige se tasse et durcit,
+# on ne peut en général plus bouger. Schémas simplifiés.
 EC_T0 = (S1("share") + 0.15) if _EC_ON else None
 TEND = S1("share") + 0.6
-BLINKS = [0.95, 4.30, 8.10, 12.10, 15.20, 18.30, 22.60, 26.10, 29.80, 33.10]
+BLINKS = [0.60, 3.40, 7.20, 10.10, 12.40, 16.20, 18.40, 23.30, 31.40, 34.60]
 DANGER = (1.0, 0.27, 0.30)
 SWIMC = (0.36, 0.86, 1.0)
 AIRC = (0.55, 0.92, 1.0)
@@ -2360,6 +2365,8 @@ GRPC = (0.40, 0.95, 0.55)
 BEANIE, BEANIE_D = (0.92, 0.18, 0.24), (0.60, 0.06, 0.12)
 SKIC = (0.10, 0.62, 0.95)
 CONC, CONC_D = (0.62, 0.64, 0.68), (0.42, 0.44, 0.50)
+AB, AB_D, AB_L = (1.0, 0.36, 0.10), (0.78, 0.16, 0.04), (1.0, 0.70, 0.40)      # airbag orange vif
+STRAP, STRAP_D = (0.16, 0.18, 0.26), (0.06, 0.07, 0.12)
 _rv = _rnd.Random(90)
 PUFFS = [(_rv.uniform(-1, 1), _rv.uniform(-1, 1), _rv.uniform(0.35, 1.0), _rv.random() * 6.28) for _ in range(46)]
 CHUNKS = [(_rv.uniform(-1, 1), _rv.uniform(-1, 1), _rv.uniform(0.4, 1.2), _rv.random() * 6.28) for _ in range(40)]
@@ -2368,6 +2375,13 @@ CRACKS = [[(_rv.random(), _rv.random())] for _ in range(14)]
 for c_ in CRACKS:
     for _ in range(4): c_.append((c_[-1][0] + _rv.uniform(-0.06, 0.06), c_[-1][1] + _rv.uniform(-0.04, 0.05)))
 FLAKES = [(_rv.random(), _rv.random(), _rv.uniform(0.5, 1.3), _rv.random() * 6.28) for _ in range(40)]
+BLOCKS = []
+for _ in range(34):
+    n_ = _rv.randint(5, 7)
+    BLOCKS.append((_rv.uniform(-1, 1), _rv.uniform(-1, 1), _rv.uniform(0.35, 1.35), _rv.random(),
+                   [(2 * math.pi * i / n_ + _rv.uniform(-0.35, 0.35), _rv.uniform(0.60, 1.0)) for i in range(n_)], _rv.choice((-1, 1))))
+SPRAY = [(_rv.uniform(-1, 1), _rv.uniform(0.5, 1.0), _rv.uniform(0.5, 1.3), _rv.random()) for _ in range(70)]
+PACK = [(_rv.random(), _rv.random(), _rv.uniform(0.6, 1.4), _rv.random() * 6.28) for _ in range(300)]
 
 import re
 def AW(phrase, n=0):
@@ -2537,7 +2551,7 @@ def _buried_scene(ctx, T, z, hard, conc, struggle=0.0, expr="worry"):
     buried(ctx, T, 1.0, 1.0, struggle, expr)
     ctx.restore()
 
-BURY = (W * 0.50, H * 0.74, W * 0.075)
+BURY = (W * 0.50, H * 0.68, W * 0.075)
 def buried(ctx, T, hand_up=1.0, cup=1.0, struggle=0.0, expr="worry"):
     bx, by, bs = BURY
     wob = struggle * math.sin(T * 14) * 6
@@ -2592,150 +2606,540 @@ def stopwatch(ctx, x, y, r, frac, T, label="15 MIN", col=WARM):
     ctx.new_path(); ctx.move_to(x, y); ctx.line_to(x + 0.70 * r * math.cos(an), y + 0.70 * r * math.sin(an)); ctx.set_line_width(0.06 * r); ctx.set_line_cap(RCAP); rgba(ctx, WHITE, 1); ctx.stroke()
     stext(ctx, label, x, y + 0.40 * r, 0.40 * r, WHITE, 1.0, 1.6 * r, halo=0.0)
 
-# ---------------------------------------------------------------- les plans
-SKX, SKY_, SKS = W * 0.50, H * 0.60, W * 0.085            # image 1 : le skieur, l'avalanche derrière lui
 
-def wave_y(T):
-    return H * (0.18 + 0.10 * clamp(T / 3.2))
+# ---------------------------------------------------------------- v2 : aérosol de poudre, blocs irréguliers, airbag
+def powder_cloud(ctx, cx, cy, rx, ry, T, a=1.0):
+    """Nuage de poudre (aérosol) qui gonfle au-dessus et devant la coulée : voiles clairs semi-transparents."""
+    for (dx, dy, dr, ph) in PUFFS[:22]:
+        r = max(rx, ry) * (0.28 + 0.30 * dr) * (1 + 0.12 * math.sin(T * 1.6 + ph))
+        x = cx + rx * 0.95 * dx + rx * 0.05 * math.sin(T * 1.2 + ph)
+        y = cy - ry * (0.40 + 0.50 * (dy + 1) / 2) - ry * 0.12 * math.sin(T * 0.9 + ph)
+        g = cairo.RadialGradient(x, y, 0, x, y, r)
+        g.add_color_stop_rgba(0, 1, 1, 1, 0.55 * a); g.add_color_stop_rgba(0.55, 0.95, 0.97, 1.0, 0.28 * a); g.add_color_stop_rgba(1, 0.92, 0.95, 1.0, 0)
+        ctx.new_path(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.set_source(g); ctx.fill()
+
+def spray(ctx, cx, cy, rx, ry, T, a=1.0, sp=1.0):
+    """Poussière de neige projetée vers l'avant par le front de la coulée (traînées fines)."""
+    ctx.set_line_cap(RCAP)
+    for (fx, fv, fs, ph) in SPRAY:
+        p = (T * 0.8 * sp * fv + ph) % 1
+        x = cx + rx * fx * (1 + 0.35 * p); y = cy + ry * 1.5 * p * fv
+        L = 34 * U * fs * (0.5 + p); dxn, dyn = 0.35 * fx, 1.0; nn = math.hypot(dxn, dyn)
+        ctx.new_path(); ctx.move_to(x, y); ctx.line_to(x - L * dxn / nn, y - L * dyn / nn)
+        ctx.set_line_width(6 * U * fs); rgba(ctx, WHITE, a * 0.8 * (1 - p)); ctx.stroke()
+
+def ice_blocks(ctx, cx, cy, r, T, a=1.0, sp=1.0, n=None, grow=1.0):
+    """Blocs de neige durcie IRRÉGULIERS (polygones à facettes, pas des boules) qui dévalent en tournant vers l'avant."""
+    for (dx, dy, ds, ph, verts, spin) in (BLOCKS if n is None else BLOCKS[:n]):
+        p = (T * 0.55 * sp + ph) % 1
+        x = cx + r * dx * (0.55 + 0.55 * p); y = cy + r * dy * 0.50 + r * 0.80 * p
+        s_ = 26 * U * ds * (0.7 + 0.8 * p * grow)
+        al = a * min(1.0, p * 6) * (1 - max(0.0, p - 0.8) / 0.2)
+        if al <= 0.01: continue
+        ctx.save(); ctx.translate(x, y); ctx.rotate(spin * T * 2.2 + ph * 6)
+        pts = [(s_ * rr * math.cos(an), s_ * rr * 0.8 * math.sin(an)) for (an, rr) in verts]
+        ctx.new_path(); ctx.move_to(*pts[0])
+        for q in pts[1:]: ctx.line_to(*q)
+        ctx.close_path(); pth = ctx.copy_path()
+        g = cairo.LinearGradient(0, -s_, 0, s_); g.add_color_stop_rgba(0, 0.99, 1.0, 1.0, al); g.add_color_stop_rgba(0.55, 0.86, 0.91, 0.99, al); g.add_color_stop_rgba(1, 0.62, 0.70, 0.88, al)
+        ctx.set_source(g); ctx.fill()
+        ctx.new_path(); ctx.move_to(0.1 * s_, 0.15 * s_); ctx.line_to(*pts[2]); ctx.line_to(*pts[3]); ctx.close_path(); rgba(ctx, (0.55, 0.64, 0.86), 0.55 * al); ctx.fill()
+        ctx.append_path(pth); ctx.set_line_join(RJOIN); ctx.set_line_width(3.5 * U); rgba(ctx, (0.36, 0.46, 0.72), 0.85 * al); ctx.stroke()
+        ctx.restore()
+
+def powder_front(ctx, cx, cy, rx, ry, T, a=1.0):
+    """Front de l'avalanche : volutes de neige aux bords flous qui gonflent et montent (pas de boules cernées)."""
+    ctx.push_group()
+    rb = min(rx, ry)
+    for (dx, dy, dr, ph) in sorted(PUFFS, key=lambda p: p[1]):
+        r = rb * 0.62 * dr * (1 + 0.10 * math.sin(T * 2.6 + ph))
+        x = cx + rx * dx * (1 - 0.2 * abs(dy)); y = cy + ry * 0.62 * dy + 0.05 * ry * math.sin(T * 3.5 + ph) - ry * 0.10 * ((T * 0.45 + ph) % 1)
+        gs = cairo.RadialGradient(x + 0.16 * r, y + 0.24 * r, 0, x + 0.16 * r, y + 0.24 * r, r * 1.05)
+        gs.add_color_stop_rgba(0, 0.56, 0.64, 0.86, 0.40); gs.add_color_stop_rgba(0.6, 0.60, 0.68, 0.90, 0.24); gs.add_color_stop_rgba(1, 0.66, 0.74, 0.92, 0)
+        ctx.new_path(); ctx.arc(x + 0.16 * r, y + 0.24 * r, r * 1.05, 0, 2 * math.pi); ctx.set_source(gs); ctx.fill()
+        g = cairo.RadialGradient(x - 0.25 * r, y - 0.30 * r, 0, x, y, r)
+        g.add_color_stop_rgba(0, 1, 1, 1, 1); g.add_color_stop_rgba(0.50, 0.97, 0.98, 1.0, 1); g.add_color_stop_rgba(0.82, 0.92, 0.95, 1.0, 0.65); g.add_color_stop_rgba(1, 0.90, 0.93, 0.99, 0)
+        ctx.new_path(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.set_source(g); ctx.fill()
+    ctx.pop_group_to_source(); ctx.paint_with_alpha(a)
+
+def avalanche_mass(ctx, cx, cy, rx, ry, T, a=1.0):
+    """Masse du front (silhouette à volutes, ombrée par en dessous) : donne du relief sans cerner chaque volute."""
+    n = 9; x0, x1 = cx - rx * 1.25, cx + rx * 1.25
+    ctx.new_path(); ctx.move_to(x0, cy + ry * 1.2); ctx.line_to(x0, cy - ry * 0.2)
+    for i in range(n):
+        xa = x0 + (x1 - x0) * i / n; xb = x0 + (x1 - x0) * (i + 1) / n
+        h = ry * (0.55 + 0.30 * math.sin(i * 2.3 + 0.7) + 0.08 * math.sin(T * 2.2 + i))
+        ctx.curve_to(xa, cy - h * 1.35, xb, cy - h * 1.35, xb, cy - ry * 0.2)
+    ctx.line_to(x1, cy + ry * 1.2); ctx.close_path()
+    g = cairo.LinearGradient(0, cy - ry * 0.9, 0, cy + ry * 1.2)
+    g.add_color_stop_rgba(0, 0.98, 0.99, 1.0, a); g.add_color_stop_rgba(0.42, 0.88, 0.92, 0.99, a); g.add_color_stop_rgba(0.78, 0.64, 0.72, 0.91, a); g.add_color_stop_rgba(1, 0.80, 0.86, 0.97, 0)
+    ctx.set_source(g); ctx.fill()
+
+def avalanche(ctx, cx, cy, rx, ry, T, a=1.0, sp=1.0, blocks=True):
+    """L'avalanche complète : aérosol de poudre derrière, front de neige, blocs et poussière projetés devant."""
+    powder_cloud(ctx, cx, cy, rx * 1.05, ry * 1.2, T, a)
+    avalanche_mass(ctx, cx, cy, rx, ry, T, a)
+    powder_front(ctx, cx, cy, rx, ry, T, a)
+    if blocks: ice_blocks(ctx, cx, cy + ry * 0.35, rx * 0.85, T, a, sp)
+    spray(ctx, cx, cy + ry * 0.2, rx * 0.9, ry, T, a * 0.9, sp)
+
+def _local(ctx, x, y, s, rot):
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.translate(0, -BCY)
+
+def hand_pos(P, key):
+    sd = 1 if key == "ra" else -1
+    p0, c, e, d = limb_geo((sd * SHO[0], SHO[1]), sd, P[key], LA1, LA2)
+    return e[0] + d[0] * 0.24, e[1] + d[1] * 0.24, d
+
+def arm_local(ctx, P, sd):
+    p0, c, e, d = limb_geo((sd * SHO[0], SHO[1]), sd, P["ra" if sd > 0 else "la"], LA1, LA2)
+    hand84(ctx, e[0] + d[0] * 0.24, e[1] + d[1] * 0.24, d, sd)
+    tube(ctx, (p0, c, e), 0.84, HD, HD_D, HD_L)
+    ctx.new_path(); ell(ctx, e[0], e[1], 0.46, 0.20, math.atan2(d[1], d[0]) + math.pi / 2); rgba(ctx, HD_D, 1); ctx.fill_preserve(); ink(ctx, 0.05)
+
+def airbag_local(ctx, k, T):
+    """Airbag d'avalanche (vu de face, derrière le skieur) : deux ballons orange qui se gonflent de part et d'autre de la tête."""
+    e = ease(clamp(k))
+    if e <= 0.01: return
+    fl = 0.06 * math.sin(T * 16) * clamp((1.05 - k) * 4)
+    ctx.save(); ctx.translate(0, 1.6); ctx.scale(e, e); ctx.translate(0, -1.6)
+    ctx.new_path(); ell(ctx, 0, -1.05, 1.40 + fl, 0.78); pth = ctx.copy_path(); rgrad(ctx, -0.3, -1.3, 1.5, AB, AB_D, AB_L); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.08)
+    for sd in (-1, 1):
+        ctx.new_path(); ell(ctx, sd * 1.48, 0.0, 0.80 + fl, 1.62, sd * 0.22); pth = ctx.copy_path()
+        rgrad(ctx, sd * 1.25, -0.6, 1.8, AB, AB_D, AB_L); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.08)
+        ctx.new_path(); ctx.move_to(sd * 1.62, -1.45); ctx.curve_to(sd * 1.22, -0.6, sd * 1.22, 0.5, sd * 1.55, 1.45); ink(ctx, 0.045, 0.55, AB_D)
+        ctx.new_path(); ell(ctx, sd * 1.30, -0.75, 0.16, 0.42, sd * 0.3); rgba(ctx, WHITE, 0.45); ctx.fill()
+    ctx.restore()
+
+def straps_local(ctx, P, grab=False):
+    """Sangles du sac airbag + poignée rouge (sur la sangle, ou dans la main droite si grab)."""
+    for sd in (-1, 1):
+        ctx.new_path(); ctx.move_to(sd * 0.80, 1.35); ctx.curve_to(sd * 0.70, 2.2, sd * 0.72, 3.0, sd * 0.88, 3.85)
+        ctx.set_line_width(0.36); ctx.set_line_cap(RCAP); rgba(ctx, INK, 1); ctx.stroke_preserve(); ctx.set_line_width(0.26); rgba(ctx, STRAP, 1); ctx.stroke()
+    ctx.new_path(); ctx.move_to(-0.74, 2.62); ctx.line_to(0.74, 2.62); ctx.set_line_width(0.16); rgba(ctx, INK, 1); ctx.stroke_preserve(); ctx.set_line_width(0.10); rgba(ctx, STRAP, 1); ctx.stroke()
+    if grab:
+        hx, hy, d = hand_pos(P, "ra")
+        ctx.new_path(); ctx.move_to(0.74, 1.95); ctx.line_to(hx + 0.05, hy + 0.30); ink(ctx, 0.14, 1, INK); ctx.new_path(); ctx.move_to(0.74, 1.95); ctx.line_to(hx + 0.05, hy + 0.30); ink(ctx, 0.08, 1, (0.95, 0.95, 0.98))
+        rrect(ctx, hx - 0.42, hy + 0.12, 0.84, 0.40, 0.18); rgba(ctx, DANGER, 1); ctx.fill_preserve(); ink(ctx, 0.07)
+        arm_local(ctx, P, 1)
+    else:
+        rrect(ctx, 0.74 - 0.30, 1.95 - 0.16, 0.60, 0.32, 0.14); rgba(ctx, DANGER, 1); ctx.fill_preserve(); ink(ctx, 0.06)
+
+def skis_local(ctx, P, sdir=0, a=1.0, tilt=0.0):
+    for sd in (-1, 1):
+        p0, c, e, d = limb_geo((sd * HIP[0], HIP[1]), sd, P["rl" if sd > 0 else "ll"], LL1, LL2)
+        fx, fy = e[0] + d[0] * 0.42, e[1] + d[1] * 0.42
+        if sdir == 0:                                             # de face : les skis viennent vers nous, pointes écartées
+            ax, ay = fx - sd * 0.05, fy - 0.45; bx_, by_ = fx + sd * 0.95, fy + 2.5
+            ang = math.atan2(by_ - ay, bx_ - ax); nx, ny = -math.sin(ang), math.cos(ang)
+            w0, w1 = 0.22, 0.30
+            ctx.new_path(); ctx.move_to(ax + nx * w0, ay + ny * w0); ctx.line_to(bx_ + nx * w1, by_ + ny * w1)
+            ctx.curve_to(bx_ + nx * w1 + 0.25 * math.cos(ang), by_ + ny * w1 + 0.25 * math.sin(ang), bx_ - nx * w1 + 0.25 * math.cos(ang), by_ - ny * w1 + 0.25 * math.sin(ang), bx_ - nx * w1, by_ - ny * w1)
+            ctx.line_to(ax - nx * w0, ay - ny * w0); ctx.close_path(); pth = ctx.copy_path()
+            lgrad(ctx, 0, ay, 0, by_, [(0, mix(SKIC, INK, 0.35)), (1, mix(SKIC, WHITE, 0.30))]); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.07, a)
+            ctx.new_path(); ctx.move_to(ax, ay); ctx.line_to(bx_, by_); ink(ctx, 0.05, 0.6 * a, WHITE)
+            continue
+        ctx.save(); ctx.translate(fx, fy + 0.50); ctx.rotate(tilt)
+        ctx.new_path(); ctx.move_to(-sdir * 1.8, 0); ctx.line_to(sdir * 1.9, 0)
+        ctx.curve_to(sdir * 2.4, 0, sdir * 2.55, -0.25, sdir * 2.45, -0.38)
+        ctx.set_line_width(0.36); ctx.set_line_cap(RCAP); rgba(ctx, INK, a); ctx.stroke_preserve(); ctx.set_line_width(0.24); rgba(ctx, SKIC, a); ctx.stroke()
+        ctx.restore()
+
+def skier(ctx, x, y, s, T, P, rot=0.0, expr="calm", look=(0, 0), view="front", skis=True, sil=False, a=1.0,
+          bag=0.0, straps=False, grab=False, poles=False, sdir=0, pack=False, tilt=0.0):
+    if bag > 0 and view == "front" and not sil:
+        _local(ctx, x, y, s, rot); airbag_local(ctx, bag, T); ctx.restore()
+    if skis and not sil:
+        _local(ctx, x, y, s, rot); skis_local(ctx, P, sdir, a, tilt); ctx.restore()
+    if poles and not sil:
+        _local(ctx, x, y, s, rot)
+        for key in ("la", "ra"):
+            hx, hy, d = hand_pos(P, key); sd = 1 if key == "ra" else -1
+            ctx.new_path(); ctx.move_to(hx, hy - 0.25); ctx.line_to(hx - sdir * 1.6, 8.9)
+            ctx.set_line_width(0.16); ctx.set_line_cap(RCAP); rgba(ctx, INK, a); ctx.stroke_preserve(); ctx.set_line_width(0.09); rgba(ctx, (0.85, 0.87, 0.93), a); ctx.stroke()
+            ctx.new_path(); ell(ctx, hx - sdir * 1.52, 8.75, 0.30, 0.10); ink(ctx, 0.07, a)
+        ctx.restore()
+    guy(ctx, x, y, s, T, P, rot=rot, expr=expr, look=look, view=view, sil=sil, a=a)
+    if not sil: beanie(ctx, x, y, s, rot, a)
+    if straps and view == "front" and not sil:
+        _local(ctx, x, y, s, rot); straps_local(ctx, P, grab); ctx.restore()
+    if pack and view == "back" and not sil:
+        _local(ctx, x, y, s, rot)
+        rrect(ctx, -0.98, 1.45, 1.96, 2.35, 0.42); lgrad(ctx, -1, 0, 1, 0, [(0, STRAP_D), (0.5, STRAP), (1, STRAP_D)]); ctx.fill_preserve(); ink(ctx, 0.08)
+        rrect(ctx, -0.62, 1.70, 1.24, 0.55, 0.18); rgba(ctx, AB, 1); ctx.fill_preserve(); ink(ctx, 0.05)
+        ctx.restore()
+
+def swim_pose(T, sp=6.0):
+    """Crawl : les bras ALTERNENT (l'un passe au-dessus de la tête pendant que l'autre tire vers le bas)."""
+    ph = math.sin(T * sp)
+    a1, a2 = 100 + 72 * ph, 100 - 72 * ph
+    return {"la": (a1, a1 + 16), "ra": (a2, a2 + 16), "ll": (20 + 14 * ph, 32), "rl": (20 - 14 * ph, 32)}
+
+def surface_front(ctx, T, y0, a=1.0, speed=1.0):
+    """Premier plan de neige en mouvement qui recouvre le bas du corps (la tête reste au-dessus)."""
+    ctx.new_path(); ctx.move_to(0, H)
+    for i in range(41):
+        xx = W * i / 40; yy = y0 + 20 * U * math.sin(i * 0.9 - T * 6 * speed) + 10 * U * math.sin(i * 2.3 + T * 4 * speed)
+        ctx.line_to(xx, yy)
+    ctx.line_to(W, H); ctx.close_path(); pth = ctx.copy_path()
+    g = cairo.LinearGradient(0, y0, 0, H); g.add_color_stop_rgba(0, 0.98, 0.99, 1.0, a); g.add_color_stop_rgba(1, 0.72, 0.80, 0.96, a)
+    ctx.set_source(g); ctx.fill()
+    ctx.append_path(pth); ctx.set_line_width(5 * U); rgba(ctx, (0.55, 0.66, 0.90), 0.6 * a); ctx.stroke()
+
+# ---------------------------------------------------------------- la tête de profil et la main en coupe (poche d'air)
+def profile_head(ctx, x, y, R, T, a=1.0):
+    """Tête de profil (regard vers la droite), bonnet, capuche ; yeux en amande, lèvres fermées (souffle retenu)."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(R, R)
+    ctx.new_path(); ctx.move_to(-2.0, 2.7); ctx.curve_to(-2.0, 1.55, -1.55, 1.08, -0.95, 1.00); ctx.line_to(-0.35, 0.98)
+    ctx.curve_to(0.05, 1.02, 0.35, 1.10, 0.55, 1.35); ctx.curve_to(0.80, 1.70, 0.90, 2.20, 0.95, 2.7); ctx.close_path()
+    pth = ctx.copy_path(); lgrad(ctx, -2.0, 0, 1.0, 0, [(0, HD_D), (0.45, HD), (0.75, HD_L), (1, HD)]); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.05)
+    ctx.new_path(); ell(ctx, -0.82, 1.02, 0.55, 0.30, -0.15); rgrad(ctx, -0.82, 1.0, 0.6, HD, HD_D, HD_L); ctx.fill_preserve(); ink(ctx, 0.04)
+    rrect(ctx, -0.40, 0.42, 0.66, 0.80, 0.22); rgrad(ctx, 0, 0.7, 0.5, SK_D, mix(SK_D, INK, 0.2)); ctx.fill_preserve(); ink(ctx, 0.04)
+    ctx.new_path(); ctx.move_to(0.05, -1.0)
+    ctx.curve_to(0.75, -0.85, 0.88, -0.45, 0.86, -0.22)
+    ctx.curve_to(0.90, -0.10, 1.12, 0.06, 1.10, 0.14)
+    ctx.curve_to(1.08, 0.22, 0.92, 0.25, 0.86, 0.27)
+    ctx.curve_to(0.92, 0.32, 0.92, 0.40, 0.87, 0.44)
+    ctx.curve_to(0.92, 0.50, 0.88, 0.58, 0.84, 0.62)
+    ctx.curve_to(0.82, 0.78, 0.65, 0.86, 0.45, 0.86)
+    ctx.curve_to(0.15, 0.90, -0.15, 0.76, -0.35, 0.70)
+    ctx.curve_to(-0.95, 0.55, -1.05, -0.35, -0.60, -0.85)
+    ctx.curve_to(-0.40, -1.02, -0.15, -1.03, 0.05, -1.0); ctx.close_path()
+    pth = ctx.copy_path(); rgrad(ctx, 0.25, -0.25, 1.1, SK, SK_D, SK_L); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.045)
+    ctx.new_path(); ctx.move_to(-0.93, -0.28); ctx.curve_to(-1.02, 0.05, -0.92, 0.38, -0.70, 0.52); ctx.curve_to(-0.55, 0.30, -0.42, 0.05, -0.36, -0.30); ctx.close_path()
+    rgrad(ctx, -0.7, 0.0, 0.5, HR, HR_D, HR_L); ctx.fill_preserve(); ink(ctx, 0.035)
+    ctx.new_path(); ctx.move_to(0.02, -0.40); ctx.curve_to(0.00, -0.15, 0.04, 0.05, 0.10, 0.14); ctx.curve_to(0.16, -0.02, 0.18, -0.22, 0.20, -0.42); ctx.close_path()
+    rgrad(ctx, 0.1, -0.2, 0.3, HR, HR_D, HR_L); ctx.fill_preserve(); ink(ctx, 0.03)
+    ctx.new_path(); ctx.move_to(0.40, -0.40); ctx.curve_to(0.55, -0.30, 0.70, -0.30, 0.82, -0.36); ctx.line_to(0.80, -0.44); ctx.close_path(); rgba(ctx, HR, 1); ctx.fill()
+    ctx.new_path(); ell(ctx, -0.20, 0.08, 0.15, 0.23); rgrad(ctx, -0.2, 0.08, 0.2, SK, SK_D); ctx.fill_preserve(); ink(ctx, 0.035)
+    ctx.new_path(); ctx.arc(-0.20, 0.08, 0.09, -1.2, 1.6); ink(ctx, 0.025, 0.6, SK_D)
+    ctx.new_path(); ctx.move_to(0.44, -0.13); ctx.curve_to(0.52, -0.23, 0.65, -0.21, 0.71, -0.13); ctx.curve_to(0.64, -0.07, 0.52, -0.06, 0.44, -0.13); ctx.close_path()
+    rgba(ctx, WHITE, 1); ctx.fill_preserve(); ink(ctx, 0.025)
+    dot(ctx, 0.63, -0.135, 0.055, (0.18, 0.30, 0.52)); dot(ctx, 0.645, -0.135, 0.028, INK); dot(ctx, 0.62, -0.16, 0.014, WHITE)
+    ctx.new_path(); ctx.move_to(0.43, -0.125); ctx.curve_to(0.52, -0.25, 0.66, -0.23, 0.73, -0.12); ink(ctx, 0.04)
+    bl = [b for b in BLINKS if 0 <= T - b < 0.14]
+    if bl:
+        ctx.new_path(); ctx.move_to(0.43, -0.13); ctx.curve_to(0.52, -0.22, 0.65, -0.20, 0.72, -0.12); ctx.curve_to(0.64, -0.07, 0.52, -0.06, 0.43, -0.13)
+        rgba(ctx, SK_D, 1); ctx.fill()
+    ctx.new_path(); ctx.move_to(0.44, -0.32); ctx.curve_to(0.55, -0.37, 0.68, -0.35, 0.78, -0.27); ink(ctx, 0.05, 1, mix(HAIR if "HAIR" in globals() else INK, INK, 0.3))
+    ctx.new_path(); ctx.move_to(0.97, 0.16); ctx.curve_to(0.95, 0.20, 0.91, 0.21, 0.89, 0.19); ink(ctx, 0.025, 0.7)
+    ctx.new_path(); ctx.move_to(0.78, 0.445); ctx.curve_to(0.82, 0.46, 0.86, 0.45, 0.88, 0.44); ink(ctx, 0.03, 0.8)
+    ctx.new_path(); ctx.move_to(0.74, -0.50); ctx.curve_to(0.64, -1.08, -0.38, -1.28, -0.90, -0.55); ctx.line_to(-0.95, -0.22)
+    ctx.curve_to(-0.40, -0.44, 0.30, -0.56, 0.80, -0.34); ctx.close_path(); pth = ctx.copy_path()
+    rgrad(ctx, -0.1, -0.8, 1.1, BEANIE, BEANIE_D, (1.0, 0.45, 0.45)); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.045)
+    ctx.new_path(); ctx.move_to(-0.93, -0.30); ctx.curve_to(-0.40, -0.52, 0.30, -0.62, 0.80, -0.42)
+    ctx.set_line_width(0.24); ctx.set_line_cap(RCAP); rgba(ctx, INK, 1); ctx.stroke_preserve(); ctx.set_line_width(0.18); rgba(ctx, WHITE, 1); ctx.stroke()
+    dot(ctx, -0.42, -1.16, 0.23, WHITE); ctx.new_path(); ctx.arc(-0.42, -1.16, 0.23, 0, 2 * math.pi); ink(ctx, 0.035)
+    ctx.restore()
+
+def cup_profile(ctx, x, y, R, k, T):
+    """Main en coupe vue de profil : la paume devant la bouche et le nez, les doigts jusqu'au front, le bras qui remonte du bas."""
+    if k <= 0: return
+    e = ease(clamp(k)); ox, oy = (1 - e) * 0.9, (1 - e) * 1.6
+    ctx.save(); ctx.translate(x, y); ctx.scale(R, R); ctx.translate(ox, oy)
+    tube(ctx, ((2.2, 2.9), (1.85, 1.9), (1.42, 1.00)), 0.66, HD, HD_D, HD_L, 0.05)
+    ctx.new_path(); ell(ctx, 1.44, 1.02, 0.36, 0.16, -0.75); rgba(ctx, HD_D, 1); ctx.fill_preserve(); ink(ctx, 0.035)
+    for i in range(4):                                                        # quatre doigts serrés, repliés vers le front
+        y0 = 0.02 - 0.13 * i
+        kx, ky = 1.70 - 0.03 * i, y0
+        tx, ty = 1.12 + 0.04 * i, y0 - 0.30 - 0.03 * i
+        ctx.new_path(); ctx.move_to(kx, ky); ctx.curve_to(1.76 - 0.03 * i, y0 - 0.34, tx + 0.26, ty - 0.03, tx, ty)
+        ctx.set_line_cap(RCAP); ctx.set_line_width(0.30); rgba(ctx, INK, 1); ctx.stroke_preserve()
+        ctx.set_line_width(0.22); rgba(ctx, mix(SK, SK_D, 0.12 * (3 - i)), 1); ctx.stroke()
+        dot(ctx, tx + 0.02, ty + 0.02, 0.06, mix(SK, WHITE, 0.5))
+    ctx.new_path(); ctx.move_to(1.16, 0.98)                                 # paume et dos de la main
+    ctx.curve_to(1.56, 0.90, 1.82, 0.45, 1.82, 0.02); ctx.curve_to(1.70, -0.10, 1.50, -0.08, 1.40, -0.04)
+    ctx.curve_to(1.40, 0.32, 1.30, 0.58, 1.08, 0.76); ctx.close_path(); pth = ctx.copy_path()
+    rgrad(ctx, 1.55, 0.35, 0.7, SK, SK_D, mix(SK, WHITE, 0.25)); ctx.fill(); ctx.append_path(pth); ink(ctx, 0.045)
+    ctx.new_path(); ctx.move_to(1.78, 0.05); ctx.curve_to(1.72, 0.30, 1.62, 0.50, 1.48, 0.66); ink(ctx, 0.025, 0.5, SK_D)
+    ctx.new_path(); ctx.move_to(1.32, 0.66); ctx.curve_to(1.20, 0.50, 1.00, 0.52, 0.96, 0.64); ctx.curve_to(0.98, 0.78, 1.16, 0.82, 1.28, 0.80); ctx.close_path()
+    rgrad(ctx, 1.15, 0.64, 0.25, SK, SK_D, mix(SK, WHITE, 0.25)); ctx.fill_preserve(); ink(ctx, 0.035)   # pouce, sous le menton
+    ctx.restore()
+
+def air_lens(ctx, x, y, R, k, T):
+    """L'espace d'air (bleu) entre le visage et la main, avec de petites bulles de souffle."""
+    if k <= 0: return
+    e = ease(clamp(k)); br = 1 + 0.06 * math.sin(T * 3.2)
+    cx, cy = x + 1.20 * R, y + 0.12 * R
+    glow(ctx, cx, cy, R * 0.9 * br, AIRC, 0.45 * e)
+    ctx.new_path(); ell(ctx, cx, cy, 0.30 * R * br, 0.62 * R, 0.05)
+    g = cairo.RadialGradient(cx, cy, 0, cx, cy, 0.62 * R); g.add_color_stop_rgba(0, 0.80, 0.97, 1.0, 0.85 * e); g.add_color_stop_rgba(1, 0.45, 0.85, 1.0, 0.75 * e)
+    ctx.set_source(g); ctx.fill_preserve(); ctx.set_line_width(0.035 * R); rgba(ctx, WHITE, 0.9 * e); ctx.stroke()
+
+def air_bubbles(ctx, x, y, R, k, T):
+    if k <= 0: return
+    for i in range(5):
+        ph = (T * 0.9 + i * 0.2) % 1
+        dot(ctx, x + R * (1.08 + 0.10 * math.sin(i * 2.1 + T * 2)), y + R * (0.40 - 0.75 * ph), R * 0.045 * (1 - 0.5 * ph), WHITE, 0.85 * k * (1 - ph))
+
+def snow_around(ctx, T, tint=0.0):
+    """Neige tassée tout autour (gros plan sous la neige)."""
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *mix((0.80, 0.88, 1.0), CONC, tint)); g.add_color_stop_rgb(1, *mix((0.50, 0.62, 0.88), CONC_D, tint))
+    ctx.rectangle(0, 0, W, H); ctx.set_source(g); ctx.fill()
+    for (gx, gy, gs, ph) in PACK:
+        dot(ctx, W * gx, H * gy, 12 * U * gs, mix(WHITE, (0.62, 0.72, 0.92), 0.4 + 0.3 * math.sin(ph)), 0.55)
+
+# ---------------------------------------------------------------- tassement progressif (plus de flèches abstraites)
+def settle_bg(ctx, T, k, conc=0.0, surf=0.36, jitter=0.0):
+    """Coupe : les grains de neige se serrent, grossissent et se soudent (k : 0 → 1), puis deviennent « béton » (conc)."""
+    surf2 = surf + 0.025 * k
+    g = cairo.LinearGradient(0, 0, 0, H * surf2); g.add_color_stop_rgb(0, 0.12, 0.38, 0.88); g.add_color_stop_rgb(1, 0.62, 0.84, 1.0)
+    ctx.rectangle(0, 0, W, H * surf2 + 20 * U); ctx.set_source(g); ctx.fill()
+    for (px, sc) in [(0.07, 1.0), (0.20, 0.7), (0.83, 0.8), (0.95, 1.1)]: pine(ctx, W * px, H * surf2 + 10 * U, H * 0.10 * sc, PINEC)
+    ctx.new_path(); ctx.move_to(0, H * surf2)
+    for i in range(21): ctx.line_to(W * i / 20, H * surf2 + 14 * U * math.sin(i * 1.7))
+    ctx.line_to(W, H); ctx.line_to(0, H); ctx.close_path(); sp = ctx.copy_path()
+    c0 = mix(mix((0.86, 0.92, 1.0), (0.74, 0.80, 0.94), k), CONC, conc); c1 = mix(mix((0.52, 0.64, 0.90), (0.44, 0.52, 0.76), k), CONC_D, conc)
+    g = cairo.LinearGradient(0, H * surf2, 0, H); g.add_color_stop_rgb(0, *c0); g.add_color_stop_rgb(1, *c1); ctx.set_source(g); ctx.fill()
+    ctx.save(); ctx.append_path(sp); ctx.clip()
+    for i in range(7):
+        yy = H * (surf2 + 0.05 + 0.09 * i) + H * 0.01 * k * i
+        ctx.new_path(); ctx.move_to(0, yy)
+        for j in range(21): ctx.line_to(W * j / 20, yy + 10 * U * math.sin(j * 1.3 + i * 2))
+        ink(ctx, 5 * U, 0.25, mix((0.40, 0.50, 0.80), (0.30, 0.32, 0.36), conc))
+    bx, by = BURY[0], BURY[1] - 1.5 * BURY[2]
+    for (gx, gy, gs, ph) in PACK:
+        x0, y0 = W * gx, H * (surf + 0.02 + (1 - surf) * gy)
+        x = lerp(x0, bx, 0.16 * k) + jitter * 10 * U * math.sin(T * 9 + ph); y = lerp(y0, by, 0.16 * k) + H * 0.02 * k + jitter * 8 * U * math.cos(T * 8 + ph)
+        r = (7 + 12 * ease(k)) * U * gs
+        col = mix(mix((0.99, 1.0, 1.0), (0.70, 0.77, 0.92), k), (0.50, 0.52, 0.56), conc)
+        dot(ctx, x, y, r, col, 0.80)
+        if k > 0.2:
+            ctx.new_path(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.set_line_width(2.5 * U); rgba(ctx, mix((0.45, 0.56, 0.84), (0.30, 0.32, 0.36), conc), 0.5 * k); ctx.stroke()
+    if conc > 0:
+        for c_ in CRACKS:
+            ctx.new_path(); ctx.move_to(W * c_[0][0], H * (surf + (1 - surf) * c_[0][1]))
+            for (cx_, cy_) in c_[1:]: ctx.line_to(W * cx_, H * (surf + (1 - surf) * cy_))
+            ink(ctx, 5 * U, 0.7 * conc, (0.28, 0.30, 0.34))
+    ctx.restore()
+
+def buried2(ctx, T, k=1.0, conc=0.0, hand_up=1.0, cup=1.0, struggle=0.0, expr="worry", jitter=0.0):
+    settle_bg(ctx, T, k, conc, jitter=jitter)
+    fx, fy = face_xy()
+    if cup > 0: air_pocket(ctx, fx, fy + 0.3 * BURY[2], 1.9 * BURY[2], cup, T)
+    buried(ctx, T, hand_up, cup, struggle, expr)
+
+# ---------------------------------------------------------------- les secours : DVA, sonde, pelle
+def beacon_dev(ctx, x, y, s, T, a=1.0, ang=0.6):
+    """DVA (détecteur de victimes d'avalanche) : boîtier orange, écran avec flèche de direction et distance."""
+    rrect(ctx, x - 0.65 * s, y - 1.0 * s, 1.3 * s, 2.0 * s, 0.32 * s); rgba(ctx, (1.0, 0.62, 0.10), a); ctx.fill_preserve(); ink(ctx, 0.08 * s, a)
+    rrect(ctx, x - 0.46 * s, y - 0.78 * s, 0.92 * s, 0.95 * s, 0.14 * s); rgba(ctx, (0.08, 0.14, 0.20), a); ctx.fill()
+    ctx.save(); ctx.translate(x, y - 0.36 * s); ctx.rotate(ang)
+    ctx.new_path(); ctx.move_to(0, -0.30 * s); ctx.line_to(0.18 * s, 0.0); ctx.line_to(0.06 * s, 0.0); ctx.line_to(0.06 * s, 0.26 * s); ctx.line_to(-0.06 * s, 0.26 * s); ctx.line_to(-0.06 * s, 0.0); ctx.line_to(-0.18 * s, 0.0); ctx.close_path()
+    rgba(ctx, GRPC, a); ctx.fill(); ctx.restore()
+    for i in range(3): dot(ctx, x + (i - 1) * 0.32 * s, y + 0.55 * s, 0.11 * s, (0.30, 0.30, 0.34), a)
+
+def signal_rings(ctx, x, y, r, T, a=1.0, col=GRPC):
+    for i in range(3):
+        ph = (T * 1.3 + i / 3) % 1
+        ctx.new_path(); ctx.arc(x, y, r * (0.2 + 0.8 * ph), 0, 2 * math.pi); ctx.set_line_width(7 * U); rgba(ctx, col, a * 0.9 * (1 - ph)); ctx.stroke()
+
+RESC_S = W * 0.042
+def resc_y(surf=0.46, s=RESC_S): return H * surf - 5.35 * s
+
+def sh_stub(ctx, T, lt, k): pass
+
+# ---------------------------------------------------------------- les plans
+SKX, SKY_, SKS = W * 0.50, H * 0.60, W * 0.085
 
 def sh_wave(ctx, T, lt, k):
-    sx, sy = shake(T, 0.5 + 0.7 * clamp(T / 1.7))
-    z = 1.03 + 0.06 * _sm(lt / 1.7)
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.5, z); ctx.translate(sx, sy)
+    """0 s : l'avalanche de poudre explose derrière la crête, le skieur (de dos, sac airbag) la voit arriver."""
+    sx, sy = shake(T, 0.5 + 0.8 * clamp(T / 0.9))
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.5, 1.02 + 0.07 * _sm(lt / 0.9)); ctx.translate(sx, sy)
     mountain_bg(ctx, T)
-    gk = _sm(clamp(T / 1.7))
-    puff_wall(ctx, W * 0.5, H * (0.38 + 0.06 * gk), W * (0.50 + 0.10 * gk), H * (0.15 + 0.05 * gk), T, 1.0)
-    snow_chunks(ctx, W * 0.5, H * (0.50 + 0.05 * gk), W * 0.42, T, 0.9)
-    skier(ctx, W * 0.50, H * 0.73, W * 0.072, T, pose("flail", la=(130, 160), ra=(130, 160)), view="back")
+    gk = _sm(clamp(T / 1.0))
+    avalanche(ctx, W * 0.5, H * (0.36 + 0.06 * gk), W * (0.48 + 0.12 * gk), H * (0.15 + 0.05 * gk), T)
+    skier(ctx, W * 0.50, H * 0.73, W * 0.074, T, pose("flail", la=(125, 150), ra=(125, 150)), view="back", pack=True)
     ctx.restore()
 
 def sh_face(ctx, T, lt, k):
-    sx, sy = shake(T, 1.2)
-    ctx.save(); ctx.translate(sx, sy); focus(ctx, SKX, SKY_ - 2.6 * SKS, 1.9 + 0.25 * _sm(lt / 1.4), 0.5, 0.50)
+    sx, sy = shake(T, 1.3)
+    ctx.save(); ctx.translate(sx, sy); focus(ctx, SKX, SKY_ - 2.2 * SKS, 1.85 + 0.25 * _sm(lt / 0.7), 0.5, 0.52)
     mountain_bg(ctx, T)
-    puff_wall(ctx, W * 0.5, H * 0.34, W * 0.70, H * 0.26, T, 1.0)
-    skier(ctx, SKX, SKY_, SKS, T, pose("flail", la=(110, 140), ra=(110, 140)), expr="shock", look=(0, -0.5))
+    avalanche(ctx, W * 0.5, H * 0.32, W * 0.72, H * 0.24, T, 1.0, 1.0, False)
+    skier(ctx, SKX, SKY_, SKS, T, pose("flail", la=(108, 136), ra=(108, 136)), expr="shock", look=(0, -0.5), straps=True)
     ctx.restore()
-    snow_chunks(ctx, W * 0.5, H * 0.30, W * 0.55, T, 0.9, 1.4)
+    ice_blocks(ctx, W * 0.5, H * 0.28, W * 0.60, T, 0.95, 1.4, 14)
+
+def sh_front(ctx, T, lt, k):
+    """« What do you do first? » : l'avalanche remplit le cadre derrière le skieur, les blocs volent vers nous."""
+    sx, sy = shake(T, 0.9)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.50, 1.10 - 0.08 * _sm(lt / 1.2)); ctx.translate(sx, sy)
+    mountain_bg(ctx, T)
+    gk = _sm(clamp(lt / 1.4))
+    avalanche(ctx, W * 0.5, H * (0.40 + 0.05 * gk), W * (0.62 + 0.10 * gk), H * (0.20 + 0.04 * gk), T, 1.0, 1.2)
+    skier(ctx, W * 0.50, H * 0.64, W * 0.070, T, pose("shrug", la=(70, 150), ra=(70, 150)), expr="worry", look=(0, -0.2), straps=True)
+    ctx.restore()
+
+def sh_airbag(ctx, T, lt, k):
+    """Il tire la poignée : les deux ballons de l'airbag se gonflent autour de sa tête."""
+    pk = ease(clamp(lt / 0.32))
+    P = pose("relax", la=(40, 55), ra=(lerp(15, 18, pk), lerp(-120, -98, pk)))
+    bk = clamp((lt - 0.22) / 0.55) * 1.0
+    sx, sy = shake(T, 0.7)
+    ctx.save(); ctx.translate(sx, sy); focus(ctx, SKX, SKY_ - 1.2 * SKS, 1.45 + 0.08 * _sm(lt / 1.4), 0.5, 0.56)
+    mountain_bg(ctx, T)
+    avalanche(ctx, W * 0.42, H * 0.30, W * 0.55, H * 0.20, T, 1.0, 1.0, False)
+    skier(ctx, SKX, SKY_, SKS, T, P, expr="focus", look=(0.1, 0.2), bag=bk, straps=True, grab=True)
+    ctx.restore()
+    if 0.22 < lt < 0.9: motion_lines(ctx, W * 0.5, H * 0.34, W * 0.30, T, 0.6 * (1 - clamp((lt - 0.6) / 0.3)), AB_L, 12)
 
 def sh_side(ctx, T, lt, k):
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.55, 1.0 + 0.04 * lt)
+    """Il file SUR LE CÔTÉ, penché, genoux fléchis, pendant que la coulée passe à gauche."""
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.58, 1.0 + 0.05 * lt)
     mountain_bg(ctx, T)
-    puff_wall(ctx, W * 0.42, H * (0.42 + 0.03 * lt), W * 0.24, H * 0.30, T, 1.0)
-    kx = ease(clamp((lt - 0.15) / 1.4))
-    x = lerp(W * 0.62, W * 0.84, kx); y = lerp(H * 0.66, H * 0.70, kx)
-    skier(ctx, x, y, W * 0.055, T, pose("relax", la=(40, 60), ra=(40, 60)), rot=0.20 * kx, expr="focus", look=(0.6, 0))
-    ka = clamp((lt - 0.1) / 0.5)
-    if ka > 0: arrow(ctx, W * 0.56, H * 0.86, W * 0.92, H * 0.86, GRPC, 34, ka)
+    avalanche(ctx, W * 0.34, H * (0.40 + 0.05 * lt), W * 0.30, H * 0.30, T, 1.0, 1.2)
+    kx = ease(clamp((lt - 0.05) / 1.3))
+    x = lerp(W * 0.56, W * 0.80, kx); y = lerp(H * 0.64, H * 0.67, kx)
+    s = W * 0.060
+    P = {"la": (55, 80), "ra": (30, 20), "ll": (42, -8), "rl": (20, -24)}
+    for i in range(14):                                          # neige soulevée par les skis
+        ph = (T * 2.2 + i / 14) % 1
+        dot(ctx, x - s * (1.5 + 5 * ph), y + s * (5.2 - 2.5 * ph) + 6 * U * math.sin(i), s * 0.28 * (1 - ph), WHITE, 0.9 * (1 - ph))
+    skier(ctx, x, y, s, T, P, rot=0.30, expr="focus", look=(0.6, 0), bag=1.0, straps=True, poles=True, sdir=1, tilt=-0.12)
     ctx.restore()
+    ka = clamp((lt - 0.1) / 0.45)
+    if ka > 0: arrow(ctx, W * 0.52, H * 0.86, W * 0.93, H * 0.86, GRPC, 34, ka)
 
 def sh_carried(ctx, T, lt, k):
-    sx, sy = shake(T, 0.8)
+    sx, sy = shake(T, 0.9)
     ctx.save(); ctx.translate(sx, sy)
     mountain_bg(ctx, T, 0.4)
-    flow(ctx, T, 0.52, 1.0, 1.5)
-    skier(ctx, W * 0.5, H * 0.58, W * 0.075, T, pose("flail"), rot=T * 3.0, expr="shock", skis=False)
-    puff_wall(ctx, W * 0.5, H * 0.72, W * 0.75, H * 0.14, T, 0.95)
-    snow_chunks(ctx, W * 0.5, H * 0.55, W * 0.55, T, 0.95, 1.6)
+    powder_cloud(ctx, W * 0.5, H * 0.50, W * 0.75, H * 0.30, T, 0.9)
+    flow(ctx, T, 0.52, 1.0, 1.6)
+    skier(ctx, W * 0.5, H * 0.56, W * 0.075, T, pose("flail"), rot=T * 3.2, expr="shock", skis=False)
+    powder_front(ctx, W * 0.5, H * 0.74, W * 0.78, H * 0.13, T, 0.95)
+    ice_blocks(ctx, W * 0.5, H * 0.48, W * 0.60, T, 0.95, 1.7)
+    spray(ctx, W * 0.5, H * 0.40, W * 0.55, H * 0.35, T, 0.8, 1.5)
     ctx.restore()
 
 def sh_swim(ctx, T, lt, k):
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.52, 1.15 - 0.08 * _sm(lt / 0.8))
+    """Il « nage » : bras qui alternent, la tête hors de la neige, le bas du corps pris dans la coulée."""
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.50, 1.12 - 0.08 * _sm(lt / 0.8))
     mountain_bg(ctx, T, 0.4)
-    flow(ctx, T, 0.55, 1.0, 1.3)
-    skier(ctx, W * 0.5, H * 0.50, W * 0.085, T, swim_pose(T), expr="focus", look=(0, -0.3), skis=False)
-    puff_wall(ctx, W * 0.5, H * 0.74, W * 0.80, H * 0.12, T, 0.95)
+    flow(ctx, T, 0.52, 1.0, 1.3)
+    y = H * 0.50
+    skier(ctx, W * 0.5, y, W * 0.085, T, swim_pose(T), expr="focus", look=(0, -0.4), skis=False)
+    surface_front(ctx, T, y + 0.6 * W * 0.085, 1.0, 1.3)
+    ice_blocks(ctx, W * 0.5, H * 0.66, W * 0.55, T, 0.9, 1.3, 16)
     ctx.restore()
 
-def sh_kick(ctx, T, lt, k):
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.50, 1.0 + 0.05 * lt)
+def sh_headup(ctx, T, lt, k):
+    s = W * 0.085; y = H * 0.50
+    ctx.save(); focus(ctx, W * 0.5, y - 1.6 * s, 1.55 + 0.10 * _sm(lt / 1.0), 0.5, 0.50)
     mountain_bg(ctx, T, 0.4)
-    flow(ctx, T, 0.50, 1.0, 1.2)
-    y = H * (0.47 - 0.03 * _sm(lt / 1.5))
-    skier(ctx, W * 0.5, y, W * 0.08, T, swim_pose(T, 9), rot=-0.15, expr="focus", look=(0, -0.3), skis=False)
-    puff_wall(ctx, W * 0.5, H * 0.72, W * 0.80, H * 0.12, T, 0.95)
+    flow(ctx, T, 0.52, 1.0, 1.2)
+    skier(ctx, W * 0.5, y - 0.15 * s * math.sin(T * 6), s, T, swim_pose(T, 7.0), expr="focus", look=(0, -0.6), skis=False)
+    surface_front(ctx, T, y + 0.2 * s, 1.0, 1.2)
     ctx.restore()
+    kk = clamp((lt - 0.1) / 0.35)
     for sd in (-1, 1):
-        kk = clamp((lt - 0.3) / 0.4)
-        if kk > 0: arrow(ctx, W * (0.5 + sd * 0.30), H * 0.50, W * (0.5 + sd * 0.30), H * 0.36, SWIMC, 30, kk)
+        if kk > 0: arrow(ctx, W * (0.5 + sd * 0.34), H * 0.56, W * (0.5 + sd * 0.34), H * 0.38, SWIMC, 30, kk)
 
 def sh_slow(ctx, T, lt, k):
-    sp = 1.0 - 0.8 * clamp(lt / 1.5)
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.52, 1.0 + 0.04 * lt)
+    sp = 1.0 - 0.85 * clamp(lt / 1.0)
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.52, 1.0 + 0.05 * lt)
     mountain_bg(ctx, T, 0.3)
     flow(ctx, T * sp, 0.52, 1.0, sp)
-    skier(ctx, W * 0.5, H * (0.55 + 0.05 * clamp(lt / 1.5)), W * 0.08, T, pmix(swim_pose(T), pose("upright", la=(60, 60), ra=(150, 250)), clamp(lt / 1.2)), expr="worry", look=(0, -0.4), skis=False)
-    puff_wall(ctx, W * 0.5, H * 0.70, W * 0.85, H * 0.16, T * sp, 0.95)
+    s = W * 0.08; y = H * (0.52 + 0.06 * clamp(lt / 1.0))
+    skier(ctx, W * 0.5, y, s, T, pmix(swim_pose(T), pose("upright", la=(60, 60), ra=(150, 250)), clamp(lt / 0.9)), expr="worry", look=(0, -0.4), skis=False)
+    surface_front(ctx, T * sp, y - 0.1 * s, 1.0, sp)
     ctx.restore()
 
 def sh_hand(ctx, T, lt, k):
     ctx.save(); focus(ctx, W * 0.5, H * 0.56, 1.06 + 0.05 * lt, 0.5, 0.52)
-    cross_bg(ctx, T)
+    settle_bg(ctx, T, 0.0, jitter=0.6)
     buried(ctx, T, hand_up=ease(clamp(lt / 0.5)), cup=0.0)
     ctx.restore()
+    bx, by, bs = BURY
+    kk = clamp((lt - 0.3) / 0.35)
+    if kk > 0: arrow(ctx, bx + 3.4 * bs, by - 4.2 * bs, bx + 3.4 * bs, by - 7.6 * bs, WARM, 28, kk)
     _TAG[0] = SIMPL
 
-def sh_cup(ctx, T, lt, k):
-    fx, fy = face_xy()
-    ctx.save(); focus(ctx, fx, fy + 0.4 * BURY[2], 2.1 + 0.12 * _sm(lt / 1.2), 0.5, 0.50)
-    cross_bg(ctx, T)
-    buried(ctx, T, hand_up=1.0, cup=clamp(lt / 0.5))
+PROF = (W * 0.42, H * 0.50, W * 0.20)
+def _profile(ctx, T, z, cup_k, air_k):
+    px, py, R = PROF
+    ctx.save(); focus(ctx, px + 0.5 * R, py, z, 0.5, 0.50)
+    snow_around(ctx, T)
+    air_lens(ctx, px, py, R, air_k, T)
+    profile_head(ctx, px, py, R, T)
+    cup_profile(ctx, px, py, R, cup_k, T)
+    air_bubbles(ctx, px, py, R, air_k, T)
     ctx.restore()
 
+def sh_cup(ctx, T, lt, k):
+    _profile(ctx, T, 1.0 + 0.06 * _sm(lt / 1.5), clamp(lt / 0.55), 0.0)
+    _TAG[0] = SIMPL
+
 def sh_pocket(ctx, T, lt, k):
-    fx, fy = face_xy()
-    z = 2.2 - 0.9 * _sm(lt / 1.4)
-    ctx.save(); focus(ctx, fx, fy + 0.4 * BURY[2], z, 0.5, 0.50)
-    cross_bg(ctx, T)
-    air_pocket(ctx, fx, fy + 0.3 * BURY[2], 1.9 * BURY[2], clamp(lt / 0.4), T)
-    buried(ctx, T, hand_up=1.0, cup=1.0)
-    ctx.restore()
+    _profile(ctx, T, 1.22 - 0.16 * _sm(lt / 1.4), 1.0, clamp(lt / 0.35))
     _TAG[0] = SIMPL
 
 def sh_stops(ctx, T, lt, k):
-    _buried_scene(ctx, T, 1.0 + 0.05 * lt, clamp(lt / 1.2), 0.0)
-    for i in range(6):
-        kk = clamp((lt - 0.2 - 0.08 * i) / 0.4)
-        if kk <= 0: continue
-        an = i * math.pi / 3 + 0.5; r0, r1 = W * 0.47, W * 0.30
-        x0, y0 = W * 0.5 + r0 * math.cos(an), H * 0.56 + r0 * 1.1 * math.sin(an)
-        x1, y1 = W * 0.5 + r1 * math.cos(an), H * 0.56 + r1 * 1.1 * math.sin(an)
-        arrow(ctx, x0, y0, x1, y1, ICE, 28, kk)
+    ctx.save(); focus(ctx, W * 0.5, H * 0.58, 1.0 + 0.04 * lt, 0.5, 0.58)
+    buried2(ctx, T, 0.0, 0.0, jitter=1.0 - clamp(lt / 0.5))
+    ctx.restore()
 
-def sh_hard(ctx, T, lt, k):
-    _buried_scene(ctx, T, 1.05 + 0.04 * lt, 1.0, 0.35 * clamp(lt / 1.2))
-    _TAG[0] = SIMPL
-
-def sh_concrete(ctx, T, lt, k):
-    _buried_scene(ctx, T, 1.25 - 0.10 * _sm(lt / 0.6), 1.0, 0.35 + 0.65 * ease(clamp(lt / 0.4)))
-
-def sh_cantdig(ctx, T, lt, k):
-    _buried_scene(ctx, T, 1.5 + 0.08 * lt, 1.0, 1.0, 1.0, "pain")
-    no_x(ctx, W * 0.5, H * 0.50, W * 0.28, clamp((lt - 0.5) / 0.5), 0.9)
-
-def sh_friends(ctx, T, lt, k):
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.45, 1.0 + 0.05 * lt)
-    cross_bg(ctx, T, 0.46, hard=1.0, conc=0.0)
-    friend_sil(ctx, W * 0.28, H * 0.36, W * 0.045, T, pose("point", la=(30, 30), ra=(60, 120)), "probe")
-    friend_sil(ctx, W * 0.66, H * 0.36, W * 0.045, T, pose("relax", la=(40, 90), ra=(60, 120)), "shovel")
-    beacon(ctx, W * 0.12, H * 0.31, W * 0.05, T)
-    bx, by, bs = W * 0.50, H * 0.76, W * 0.05
-    skier(ctx, bx, by, bs, T, {"la": (5, 211), "ra": (172, 178), "ll": (20, 18), "rl": (24, 26)}, rot=-0.06, expr="worry", look=(0, -0.4), skis=False)
-    cup_hand(ctx, bx, by, bs, -0.06, 1.0)
+def sh_pack(ctx, T, lt, k):
+    ctx.save(); focus(ctx, W * 0.5, H * 0.60, 1.04 + 0.08 * _sm(lt / 1.2), 0.5, 0.58)
+    buried2(ctx, T, ease(clamp(lt / 1.1)), 0.0)
     ctx.restore()
     _TAG[0] = SIMPL
 
-def sh_fifteen(ctx, T, lt, k):
+def sh_concrete(ctx, T, lt, k):
+    ctx.save(); focus(ctx, W * 0.5, H * 0.60, 1.26 - 0.12 * _sm(lt / 0.5), 0.5, 0.58)
+    buried2(ctx, T, 1.0, ease(clamp(lt / 0.35)))
+    ctx.restore()
+
+def sh_stuck(ctx, T, lt, k):
+    fx, fy = face_xy()
+    ctx.save(); focus(ctx, W * 0.5, fy + 1.2 * BURY[2], 1.55 + 0.08 * lt, 0.5, 0.52)
+    buried2(ctx, T, 1.0, 1.0, struggle=0.35, expr="worry")
+    ctx.restore()
+
+def _rescue_bg(ctx, T, bx, by, bs, hole=0.0):
+    cross_bg(ctx, T, 0.46, hard=1.0, conc=0.0)
+    if hole > 0:
+        top = H * 0.46; bot = lerp(top, by - 3.6 * bs, hole)
+        ctx.new_path(); ctx.move_to(bx - 3.0 * bs, top - 4 * U); ctx.curve_to(bx - 2.6 * bs, bot, bx + 2.6 * bs, bot, bx + 3.0 * bs, top - 4 * U); ctx.close_path()
+        g = cairo.LinearGradient(0, top, 0, bot + 1); g.add_color_stop_rgb(0, 0.52, 0.66, 0.95); g.add_color_stop_rgb(1, 0.34, 0.46, 0.80); ctx.set_source(g); ctx.fill()
+    skier(ctx, bx, by, bs, T, {"la": (5, 211), "ra": (172, 178), "ll": (20, 18), "rl": (24, 26)}, rot=-0.06, expr="worry", look=(0, -0.5), skis=False)
+    cup_hand(ctx, bx, by, bs, -0.06, 1.0)
+
+RB = (W * 0.58, H * 0.875, W * 0.045)
+
+def sh_run(ctx, T, lt, k):
+    """« Your friends » : deux compagnons arrivent en courant au-dessus de la victime."""
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.5, 1.0 + 0.04 * lt)
+    _rescue_bg(ctx, T, *RB)
+    e = ease(clamp(lt / 0.8))
+    for sd, x0, x1 in ((-1, -0.05, 0.34), (1, 1.05, 0.78)):
+        ph = math.sin(T * 12)
+        P = {"la": (40 + 35 * ph, 60), "ra": (40 - 35 * ph, 60), "ll": (25 - 25 * ph, 10), "rl": (25 + 25 * ph, 10)}
+        friend_sil(ctx, W * lerp(x0, x1, e), resc_y() - abs(ph) * 8 * U, RESC_S, T, P, None)
+    ctx.restore()
+    _TAG[0] = SIMPL
+
+def sh_dig(ctx, T, lt, k):
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.52, 1.04 + 0.05 * lt)
+    _rescue_bg(ctx, T, *RB, hole=0.25 + 0.45 * clamp(lt / 1.3))
+    friend_sil(ctx, W * 0.36, resc_y(), RESC_S, T, pose("relax", la=(40, 90), ra=(60, 120)), "shovel", 1.0, 1)
+    friend_sil(ctx, W * 0.80, resc_y(), RESC_S, T + 0.4, pose("relax", la=(60, 120), ra=(40, 90)), "shovel", 1.0, -1)
+    ice_blocks(ctx, W * 0.58, H * 0.36, W * 0.22, T, 0.9, 2.2, 10, 0.4)
+    ctx.restore()
+    _TAG[0] = SIMPL
+
+def sh_ten(ctx, T, lt, k):
     cross_bg(ctx, T, 0.46, hard=1.0)
-    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.12), 0.55); ctx.fill()
+    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.12), 0.50); ctx.fill()
     kk = ease(clamp(lt / 0.3))
-    ctx.save(); ctx.translate(W * 0.5, H * 0.45); ctx.scale(0.7 + 0.3 * kk, 0.7 + 0.3 * kk); ctx.translate(-W * 0.5, -H * 0.45)
-    stopwatch(ctx, W * 0.5, H * 0.45, W * 0.30, clamp(lt / 1.3) * 0.25, T, "15 MIN", WARM)
+    ctx.save(); ctx.translate(W * 0.5, H * 0.44); ctx.scale(0.7 + 0.3 * kk, 0.7 + 0.3 * kk); ctx.translate(-W * 0.5, -H * 0.44)
+    stopwatch(ctx, W * 0.5, H * 0.44, W * 0.30, clamp(lt / 1.0) / 6.0, T, "10 MIN", GRPC)
     ctx.restore()
 
 def sh_nine(ctx, T, lt, k):
     cross_bg(ctx, T, 0.46, hard=1.0)
-    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.12), 0.55); ctx.fill()
+    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.12), 0.50); ctx.fill()
     for i in range(10):
         r_, c_ = divmod(i, 5)
         kk = clamp((lt - 0.06 * i) / 0.25)
@@ -2743,8 +3147,82 @@ def sh_nine(ctx, T, lt, k):
         col = GRPC if i < 9 else (0.55, 0.58, 0.66)
         x = W * (0.18 + 0.16 * c_); y = H * (0.36 + 0.15 * r_)
         person_icon(ctx, x, y + (1 - ease(kk)) * 40 * U, H * 0.10, col, ease(kk))
-    kb = clamp((lt - 0.8) / 0.3)
+    kb = clamp((lt - 0.9) / 0.3)
     if kb > 0: check_mark(ctx, W * 0.82, H * 0.62, W * 0.08, kb, OKG)
+
+CURVE = [(0, 100), (4, 98), (8, 94), (10, 91), (12, 86), (15, 76), (18, 64), (22, 50), (26, 40), (30, 33), (35, 29), (45, 26)]
+def sh_drop(ctx, T, lt, k):
+    """« Then the odds drop » : courbe de survie simplifiée, haute jusqu'à 10 min puis en chute (Rauch et al. 2024)."""
+    cross_bg(ctx, T, 0.46, hard=1.0)
+    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.04, 0.12), 0.62); ctx.fill()
+    x0, x1, yb, yt = W * 0.13, W * 0.90, H * 0.58, H * 0.29
+    X = lambda m: x0 + (x1 - x0) * m / 45.0; Y = lambda p: yb - (yb - yt) * p / 100.0
+    ctx.new_path(); ctx.move_to(x0, yt - 20 * U); ctx.line_to(x0, yb); ctx.line_to(x1 + 10 * U, yb); ink(ctx, 7 * U, 0.9, WHITE)
+    rv = ease(clamp(lt / 1.0))
+    ctx.save(); ctx.rectangle(0, 0, x0 + (x1 - x0) * rv + 2 * U, H); ctx.clip()
+    for (m0, m1, col) in ((0, 10, GRPC), (10, 45, DANGER)):
+        ctx.new_path(); ctx.move_to(X(m0), yb)
+        for (m, p) in CURVE:
+            if m0 <= m <= m1: ctx.line_to(X(m), Y(p))
+        ctx.line_to(X(m1), yb); ctx.close_path(); rgba(ctx, col, 0.22); ctx.fill()
+    ctx.new_path(); ctx.move_to(X(0), Y(100))
+    for (m, p) in CURVE[1:]: ctx.line_to(X(m), Y(p))
+    ctx.set_line_width(14 * U); ctx.set_line_join(RJOIN); ctx.set_line_cap(RCAP); rgba(ctx, WHITE, 1); ctx.stroke()
+    ctx.restore()
+    ctx.save(); ctx.set_dash([18 * U, 14 * U]); ctx.new_path(); ctx.move_to(X(10), yt - 10 * U); ctx.line_to(X(10), yb); ink(ctx, 6 * U, 0.9, GRPC); ctx.restore()
+    stext(ctx, "10 MIN", X(10), yb + 60 * U, 64 * U, GRPC, 1.0, W * 0.3, halo=0.0)
+    _TAG[0] = SIMPL
+
+def sh_team(ctx, T, lt, k):
+    """« Everyone needs » : le skieur et ses deux compagnons, chacun équipé."""
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.55, 1.08 - 0.06 * _sm(lt / 1.2))
+    mountain_bg(ctx, T)
+    for (x, ph) in ((0.22, 0.0), (0.78, 0.7)):
+        friend_sil(ctx, W * x, H * 0.62, W * 0.050, T + ph, pose("relax", la=(30, 40), ra=(30, 40)))
+    skier(ctx, W * 0.5, H * 0.60, W * 0.070, T, pose("relax", la=(35, 50), ra=(35, 50)), expr="happy", look=(0, 0), straps=True)
+    ctx.restore()
+
+def sh_beacon(ctx, T, lt, k):
+    """DVA : le secouriste capte le signal de la victime ; l'écran montre la direction."""
+    bx, by, bs = RB
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.56, 1.08 + 0.06 * lt)
+    _rescue_bg(ctx, T, bx, by, bs)
+    signal_rings(ctx, bx, by - 1.0 * bs, W * 0.30, T, 0.9)
+    P = pose("relax", la=(30, 40), ra=(70, 95))
+    x, y, s = W * 0.30, resc_y(), RESC_S
+    friend_sil(ctx, x, y, s, T, P)
+    hx, hy, d = hand_pos(P, "ra")
+    beacon_dev(ctx, x + hx * s + 0.6 * s, y + (hy - BCY) * s - 0.6 * s, s * 1.5, T, 1.0, 2.3)
+    ctx.restore()
+    _TAG[0] = SIMPL
+
+def sh_probe(ctx, T, lt, k):
+    """Sonde : le secouriste l'enfonce droit dans la neige et touche la victime."""
+    bx, by, bs = RB
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.58, 1.10 + 0.06 * lt)
+    _rescue_bg(ctx, T, bx, by, bs)
+    P = {"la": (15, -25), "ra": (15, -25), "ll": (14, 4), "rl": (14, 4)}
+    x, y, s = bx - 1.7 * bs, resc_y(), RESC_S
+    friend_sil(ctx, x, y, s, T, P)
+    dk = ease(clamp(lt / 0.40))
+    top = y + 1.2 * s; tip = lerp(H * 0.47, by - 0.9 * bs, dk)
+    ctx.new_path(); ctx.move_to(x, top); ctx.line_to(x, tip); ctx.set_line_width(0.34 * s); ctx.set_line_cap(RCAP); rgba(ctx, INK, 1); ctx.stroke_preserve()
+    ctx.set_line_width(0.20 * s); rgba(ctx, (0.88, 0.90, 0.96), 1); ctx.stroke()
+    yy = top + 0.9 * s
+    while yy < tip - 10 * U:
+        ctx.new_path(); ctx.move_to(x - 0.10 * s, yy); ctx.line_to(x + 0.10 * s, yy); ink(ctx, 3 * U, 0.8, DANGER); yy += 0.9 * s
+    if dk >= 1: ring(ctx, x, tip, W * 0.05, clamp((lt - 0.40) / 0.2), WARM, T)
+    ctx.restore()
+    _TAG[0] = SIMPL
+
+def sh_shovel(ctx, T, lt, k):
+    bx, by, bs = RB
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.58, 1.12 + 0.05 * lt)
+    _rescue_bg(ctx, T, bx, by, bs, hole=0.55 + 0.45 * ease(clamp(lt / 0.9)))
+    friend_sil(ctx, bx - 3.2 * bs - W * 0.06, resc_y(), RESC_S, T, pose("relax", la=(40, 90), ra=(60, 120)), "shovel", 1.0, 1)
+    ice_blocks(ctx, bx - W * 0.05, H * 0.36, W * 0.20, T, 0.95, 2.4, 12, 0.4)
+    ctx.restore()
+    _TAG[0] = SIMPL
 
 def lesson_rows(ctx, T, ks):
     rows = ((lambda c_, x_, y_, T_: guy(c_, x_, y_ - 10 * U, W * 0.022, T_, swim_pose(T_), sil=True), "SWIM", SWIMC),
@@ -2752,33 +3230,58 @@ def lesson_rows(ctx, T, ks):
             (lambda c_, x_, y_, T_: (guy(c_, x_ - W * 0.03, y_ - 8 * U, W * 0.018, T_, pose("relax"), sil=True), guy(c_, x_ + W * 0.03, y_ - 8 * U, W * 0.018, T_, pose("relax"), sil=True)), "NEVER GO ALONE", GRPC))
     for i, ((icon, txt, col), kk) in enumerate(zip(rows, ks)):
         if kk <= 0: continue
-        y = H * (0.255 + 0.140 * i); e = ease(kk)
+        y = H * (0.27 + 0.140 * i); e = ease(kk)
         ctx.save(); ctx.translate((1 - e) * W * 0.3, 0)
-        rrect(ctx, W * 0.05, y - H * 0.060, W * 0.90, H * 0.12, 54 * U); rgba(ctx, (0.04, 0.05, 0.12), 0.82 * e); ctx.fill_preserve(); ctx.set_line_width(8 * U); rgba(ctx, col, e); ctx.stroke()
+        rrect(ctx, W * 0.05, y - H * 0.060, W * 0.90, H * 0.12, 54 * U); rgba(ctx, (0.04, 0.05, 0.12), 0.80 * e); ctx.fill_preserve(); ctx.set_line_width(8 * U); rgba(ctx, col, e); ctx.stroke()
         dot(ctx, W * 0.18, y, H * 0.047, (1.0, 0.98, 0.92), e)
         ctx.save(); ctx.new_path(); ctx.arc(W * 0.18, y, H * 0.047, 0, 2 * math.pi); ctx.clip(); icon(ctx, W * 0.18, y, T); ctx.restore()
         stext(ctx, txt, W * 0.60, y, 104 * U, col, e, W * 0.62)
         ctx.restore()
 
-def sh_remember(ctx, T, lt, k):
-    ctx.save(); zoom(ctx, W * 0.5, H * 0.5, 1.06 - 0.04 * lt)
-    mountain_bg(ctx, T)
-    skier(ctx, W * 0.5, H * 0.58, W * 0.085, T, pose("cheer", la=(150, 200), ra=(150, 200)), expr="happy", look=(0, 0))
-    ctx.restore()
-
 def sh_rules(ctx, T, lt, k):
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.5, 1.04 - 0.03 * clamp(lt / 4))
     mountain_bg(ctx, T)
-    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.03, 0.10), 0.45); ctx.fill()
-    ks = [clamp((T - AW("swim", 1) + 0.05) / 0.3), clamp((T - AW("make an") + 0.05) / 0.3), clamp((T - AW("and never") + 0.05) / 0.3)]
+    ctx.restore()
+    ctx.rectangle(0, 0, W, H); rgba(ctx, (0.02, 0.03, 0.10), 0.22); ctx.fill()
+    for (xx, ph) in ((0.30, 0.0), (0.70, 0.6)): friend_sil(ctx, W * xx, H * 0.86, W * 0.034, T + ph, pose("cheer", la=(140, 160), ra=(140, 160)))
+    skier(ctx, W * 0.5, H * 0.85, W * 0.040, T, pose("cheer", la=(140, 160), ra=(140, 160)), expr="happy", look=(0, 0))
+    ks = [clamp((T - AW("swim", 1) + 0.05) / 0.3), clamp((T - AW("air pocket", 1) + 0.05) / 0.3), clamp((T - AW("and never") + 0.05) / 0.3)]
     lesson_rows(ctx, T, ks)
 
+def phone(ctx, x, y, s, a=1.0):
+    rrect(ctx, x - 0.55 * s, y - 1.0 * s, 1.1 * s, 2.0 * s, 0.22 * s); rgba(ctx, (0.10, 0.11, 0.16), a); ctx.fill_preserve(); ink(ctx, 0.06 * s, a)
+    rrect(ctx, x - 0.44 * s, y - 0.86 * s, 0.88 * s, 1.66 * s, 0.12 * s); rgba(ctx, (0.30, 0.70, 1.0), a); ctx.fill()
+
+def sh_share(ctx, T, lt, k):
+    """« Send this to your ski buddy » : le skieur envoie la vidéo à son compagnon (silhouette)."""
+    ctx.save(); zoom(ctx, W * 0.5, H * 0.55, 1.06 - 0.05 * _sm(lt / 1.5))
+    mountain_bg(ctx, T)
+    friend_sil(ctx, W * 0.80, H * 0.63, W * 0.050, T, pose("relax", la=(35, 50), ra=(110, 160)))
+    P = pose("relax", la=(35, 50), ra=(60, 150))
+    x, y, s = W * 0.40, H * 0.60, W * 0.075
+    skier(ctx, x, y, s, T, P, expr="happy", look=(0.5, 0.1), straps=False)
+    hx, hy, d = hand_pos(P, "ra")
+    px, py = x + hx * s, y + (hy - BCY) * s - 0.9 * s
+    phone(ctx, px, py, s * 0.9)
+    _local(ctx, x, y, s, 0.0); arm_local(ctx, P, 1); ctx.restore()
+    fk = clamp((lt - 0.35) / 0.8)
+    if fk > 0:
+        ax, ay = lerp(px, W * 0.78, ease(fk)), lerp(py, H * 0.50, ease(fk)) - math.sin(math.pi * fk) * H * 0.06
+        ctx.save(); ctx.translate(ax, ay); ctx.rotate(-0.3)
+        ctx.new_path(); ctx.move_to(-40 * U, -10 * U); ctx.line_to(50 * U, -30 * U); ctx.line_to(-10 * U, 30 * U); ctx.close_path()
+        rgba(ctx, WHITE, 1); ctx.fill_preserve(); ink(ctx, 5 * U, 1, (0.2, 0.4, 0.9))
+        ctx.restore()
+    ctx.restore()
+
 SHOTS = [
-    (0.0, sh_wave), (AW("how do you"), sh_face),
-    (AW("first"), sh_side), (AW("and if"), sh_carried), (AW("swim"), sh_swim), (AW("kick"), sh_kick),
-    (AW("then as"), sh_slow), (AW("push one"), sh_hand), (AW("and cup"), sh_cup), (AW("to keep"), sh_pocket),
-    (AW("because"), sh_stops), (AW("the snow sets"), sh_hard), (AW("like concrete"), sh_concrete), (AW("you can't"), sh_cantdig),
-    (AW("that's why"), sh_friends), (AW("dug out"), sh_fifteen), (AW("about nine"), sh_nine),
-    (AW("so remember"), sh_remember), (AW("swim", 1), sh_rules),
+    (0.0, sh_wave), (AW("coming"), sh_face), (AW("what"), sh_front),
+    (AW("pull"), sh_airbag), (AW("and get"), sh_side),
+    (AW("if the"), sh_carried), (AW("swim"), sh_swim), (AW("keep your head"), sh_headup),
+    (AW("as it"), sh_slow), (AW("push one"), sh_hand), (AW("and cup"), sh_cup), (AW("to keep", 1), sh_pocket),
+    (AW("once it"), sh_stops), (AW("the snow packs"), sh_pack), (AW("like concrete"), sh_concrete), (AW("you usually"), sh_stuck),
+    (AW("so your"), sh_run), (AW("dig you"), sh_dig), (AW("within ten"), sh_ten), (AW("about nine"), sh_nine), (AW("then the odds"), sh_drop),
+    (AW("that's why"), sh_team), (AW("beacon"), sh_beacon), (AW("a probe"), sh_probe), (AW("and a shovel"), sh_shovel),
+    (S0("lesson"), sh_rules), (AW("send"), sh_share),
 ]
 
 def draw_shot(ctx, T):
@@ -2789,7 +3292,7 @@ def draw_shot(ctx, T):
     fn(ctx, T, lt, k)
 
 def titles(ctx, T):
-    def vis(a, b, fin=0.22, fout=0.16):
+    def vis(a, b, fin=0.18, fout=0.12):
         kin = 1.0 if a <= 0 else ease(clamp((T - a) / fin))
         return kin * (1 - ease(clamp((T - (b - fout)) / fout))), kin
     def ttl(s, a, b, size=150, col=WHITE, y=P1 + 0.012, maxw=None):
@@ -2800,40 +3303,48 @@ def titles(ctx, T):
         if al > 0:
             stext(ctx, s1, W * 0.5, H * (P1 - 0.004) + (1 - kin) * 24 * U, z1 * U, c1, al, W * 0.90)
             stext(ctx, s2, W * 0.5, H * (P1 - 0.004) + 0.39 * (z1 + z2) * U + 6 * U + (1 - kin) * 24 * U, z2 * U, c2, al, W * 0.90)
-    ttl("AVALANCHE!", -1, AW("how do you") - 0.02, 190, WHITE)
-    ttl2("HOW DO YOU", "SURVIVE?", AW("how do you"), AW("first") - 0.02, 140, 190, WHITE, WARM)
-    ttl2("GET TO", "THE SIDE", AW("first"), AW("and if") - 0.02, 140, 180, WHITE, GRPC)
-    ttl("CAUGHT?", AW("and if"), AW("swim") - 0.02, 190, DANGER)
-    ttl("SWIM!", AW("swim"), AW("kick") - 0.02, 230, SWIMC)
-    ttl("STAY ON TOP", AW("kick"), AW("then as") - 0.02, 170, SWIMC)
-    ttl2("AS IT", "SLOWS DOWN", AW("then as"), AW("push one") - 0.02, 130, 170, WHITE, WARM)
+    t_end = (EC_T0 + 0.1) if EC_T0 else TEND + 5
+    ttl("AVALANCHE!", -1, AW("what") - 0.02, 200, WHITE)
+    ttl2("WHAT DO YOU", "DO FIRST?", AW("what"), AW("pull") - 0.02, 140, 185, WHITE, CYANT)
+    ttl2("PULL YOUR", "AIRBAG", AW("pull"), AW("and get") - 0.02, 140, 200, WHITE, AB_L)
+    ttl2("GET TO", "THE SIDE", AW("and get"), AW("if the") - 0.02, 140, 185, WHITE, GRPC)
+    ttl("CAUGHT?", AW("if the"), AW("swim") - 0.02, 200, DANGER)
+    ttl("SWIM!", AW("swim"), AW("keep your head") - 0.02, 230, SWIMC)
+    ttl("HEAD UP", AW("keep your head"), AW("as it") - 0.02, 210, SWIMC)
+    ttl("AS IT SLOWS", AW("as it"), AW("push one") - 0.02, 170, WARM)
     ttl("ONE HAND UP", AW("push one"), AW("and cup") - 0.02, 170, WARM)
-    ttl2("CUP YOUR", "FACE", AW("and cup"), AW("to keep") - 0.02, 140, 200, WHITE, WARM)
-    ttl("AIR POCKET", AW("to keep"), AW("because") - 0.02, 180, AIRC)
-    ttl2("THEN THE SNOW", "SETS HARD", AW("because"), AW("like concrete") - 0.02, 120, 180, WHITE, ICE)
-    ttl("LIKE CONCRETE", AW("like concrete"), AW("you can't") - 0.02, 160, (0.80, 0.82, 0.88))
-    ttl2("YOU CAN'T", "DIG OUT", AW("you can't"), AW("that's why") - 0.02, 140, 200, WHITE, DANGER)
-    ttl2("FRIENDS MUST", "FIND YOU FAST", AW("that's why"), AW("dug out") - 0.02, 125, 150, WHITE, GRPC)
-    ttl("DUG OUT IN", AW("dug out"), AW("about nine") - 0.02, 160, WHITE)
-    ttl2("9 IN 10", "SURVIVE", AW("about nine"), AW("so remember") - 0.02, 190, 150, GRPC, WHITE)
-    ttl("REMEMBER", AW("so remember"), AW("swim", 1) - 0.02, 175, WHITE)
-    ttl("3 AVALANCHE RULES", AW("swim", 1), TEND + 5, 120, WARM)
+    ttl2("CUP YOUR", "FACE", AW("and cup"), AW("to keep", 1) - 0.02, 140, 200, WHITE, WARM)
+    ttl("AIR POCKET", AW("to keep", 1), AW("once it") - 0.02, 190, AIRC)
+    ttl("THEN IT STOPS", AW("once it"), AW("the snow packs") - 0.02, 150, WHITE)
+    ttl2("SNOW PACKS", "HARD", AW("the snow packs"), AW("like concrete") - 0.02, 140, 200, WHITE, ICE)
+    ttl("LIKE CONCRETE", AW("like concrete"), AW("you usually") - 0.02, 160, (0.85, 0.87, 0.92))
+    ttl2("YOU MAY BE", "TRAPPED", AW("you usually"), AW("so your") - 0.02, 140, 200, WHITE, DANGER)
+    ttl("YOUR FRIENDS", AW("so your"), AW("dig you") - 0.02, 170, WHITE)
+    ttl("DIG FAST!", AW("dig you"), AW("within ten") - 0.02, 200, GRPC)
+    ttl2("9 IN 10", "SURVIVE", AW("about nine"), AW("then the odds") - 0.02, 200, 150, GRPC, WHITE)
+    ttl2("EVERY SECOND", "COUNTS", AW("then the odds"), AW("that's why") - 0.02, 135, 190, WHITE, DANGER)
+    ttl("EVERYONE NEEDS", AW("that's why"), AW("beacon") - 0.02, 150, WHITE)
+    ttl("BEACON", AW("beacon"), AW("a probe") - 0.02, 210, (1.0, 0.70, 0.22))
+    ttl("PROBE", AW("a probe"), AW("and a shovel") - 0.02, 210, (0.88, 0.92, 1.0))
+    ttl("SHOVEL", AW("and a shovel"), S0("lesson") - 0.02, 210, DANGER)
+    ttl("REMEMBER", S0("lesson"), AW("send") - 0.02, 180, WHITE)
+    ttl2("SEND THIS TO", "YOUR SKI BUDDY", AW("send"), t_end, 135, 160, WHITE, CYANT)
 
 def sc_all(ctx, t, d, sc):
     T = S0(sc) + t
     if TNOW < 2.0 / FPS: T = TNOW
     _TAG[0] = False
     draw_shot(ctx, T)
-    scrim(ctx, 0.25, 0.40)
+    scrim(ctx, 0.22, 0.30)
     if _TAG[0]: tag(ctx, _TAG[0], 1.0)
     titles(ctx, T)
     if EC_T0 and T > EC_T0:
-        ke = ease(clamp((T - EC_T0) / 0.35))
+        ke = ease(clamp((T - EC_T0) / 0.30))
         g = cairo.RadialGradient(W * 0.5, H * 0.28, 0, W * 0.5, H * 0.28, W * 0.52)
         g.add_color_stop_rgba(0, 0.01, 0.01, 0.05, 0.62 * ke); g.add_color_stop_rgba(0.6, 0.01, 0.01, 0.05, 0.40 * ke); g.add_color_stop_rgba(1, 0.01, 0.01, 0.05, 0)
         ctx.rectangle(0, 0, W, H); ctx.set_source(g); ctx.fill()
 
-SCN = ("hook", "swim", "pocket", "concrete", "fifteen", "lesson", "share")
+SCN = ("hook", "side", "swim", "pocket", "concrete", "ten", "gear", "lesson", "share")
 def _mk(sc): return lambda ctx, t, d: sc_all(ctx, t, d, sc)
 SCENES = {sc: _mk(sc) for sc in SCN}
 SHORT_SCENES = list(SCN)
@@ -2841,30 +3352,39 @@ SHORT_SCENES = list(SCN)
 def _cover(ctx, safe):
     T = 1.2
     mountain_bg(ctx, T)
-    wy = H * (0.30 if not safe else 0.36)
-    puff_wall(ctx, W * 0.5, wy, W * 0.80, H * 0.22, T, 1.0)
-    snow_chunks(ctx, W * 0.5, wy + H * 0.10, W * 0.45, T, 0.9)
-    s = SKS * (1.15 if not safe else 0.95)
-    skier(ctx, W * 0.5, H * (0.64 if not safe else 0.62), s, T, pose("flail", la=(120, 150), ra=(120, 150)), expr="shock", look=(0, -0.4))
-    scrim(ctx, 0.34 if not safe else 0.40, 0.60)
-    y1, y2 = (0.13, 0.205) if not safe else (0.245, 0.315)
-    stext(ctx, "HOW TO SURVIVE", W * 0.5, H * y1, (140 if not safe else 118) * U, WHITE, 1.0, W * 0.90, halo=1.4)
-    stext(ctx, "AN AVALANCHE", W * 0.5, H * y2, (165 if not safe else 140) * U, CYANT, 1.0, W * 0.90, halo=1.4)
+    wy = H * (0.45 if not safe else 0.47)
+    avalanche(ctx, W * 0.5, wy, W * 0.78, H * 0.17, T)
+    s = SKS * (1.40 if not safe else 1.05)
+    skier(ctx, W * 0.5, H * (0.66 if not safe else 0.61), s, T, pose("flail", la=(118, 146), ra=(118, 146)), expr="shock", look=(0, -0.4), straps=True)
+    scrim(ctx, 0.30 if not safe else 0.40, 0.42)
+    y1, y2 = (0.115, 0.195) if not safe else (0.255, 0.325)
+    stext(ctx, "AVALANCHE!", W * 0.5, H * y1, (190 if not safe else 165) * U, WHITE, 1.0, W * 0.90, halo=1.4)
+    stext(ctx, "WHAT DO YOU DO FIRST?", W * 0.5, H * y2, (112 if not safe else 96) * U, CYANT, 1.0, W * 0.92, halo=1.4)
 
 def cover(ctx): _cover(ctx, False)
 def cover_yt(ctx): _cover(ctx, True)
 
 SFX_EXTRA = []
-MUSIC_DUCK = []
+MUSIC_DUCK = [(S0("concrete"), 1.0, 16), (S0("concrete") + 1.0, S1("concrete") - S0("concrete") - 1.1, 7)]
 def _s(kind, t_, vol=1.0, **kw): SFX_EXTRA.append({"type": kind, "t": max(0.0, t_), "vol": vol, **kw})
+def _f(name, t_, vol=1.0): SFX_EXTRA.append({"type": "file", "file": "rw/sfx/" + name, "t": max(0.0, t_), "vol": vol})
 for (t_, fn) in SHOTS[1:]:
-    _s("whoosh", t_ - 0.08, 0.10)
-_s("hit", 0.02, 0.30); _s("whoosh", 0.3, 0.20); _s("hit", AW("how do you") + 0.05, 0.22)
-_s("pop", AW("side"), 0.22); _s("hit", AW("carries"), 0.22); _s("ding", AW("swim") + 0.05, 0.25)
-_s("pop", AW("hand up") + 0.1, 0.22); _s("shimmer", AW("pocket") , 0.22)
-_s("hit", AW("sets hard") + 0.1, 0.22); _s("hit", AW("concrete") + 0.1, 0.28); _s("hit", AW("out") + 0.1, 0.22)
-_s("tick", AW("fifteen") , 0.25); _s("tick", AW("fifteen") + 0.4, 0.22); _s("ding", AW("survive", 1) + 0.1, 0.25)
-for ph_ in (("swim", 1), ("make an", 0), ("and never", 0)): _s("pop", AW(*ph_) + 0.02, 0.28)
-_s("ding", AW("alone") + 0.3, 0.25)
+    if fn not in (sh_beacon, sh_probe, sh_shovel, sh_pocket, sh_pack, sh_concrete, sh_stuck):
+        _s("whoosh", t_ - 0.08, 0.09)
+_f("rumble.wav", 0.0, 0.85); _s("hit", AW("coming") + 0.02, 0.22)
+_f("airbag.wav", AW("pull") + 0.27, 0.55)
+_f("rumble.wav", AW("if the") - 0.05, 0.45); _s("hit", AW("carries"), 0.20)
+_s("ding", AW("swim") + 0.05, 0.22)
+_s("tick", AW("hand up") + 0.1, 0.35); _s("shimmer", AW("to keep", 1) + 0.2, 0.30)
+_s("hit", AW("packs hard") + 0.1, 0.20); _s("hit", AW("concrete") + 0.08, 0.32)
+_f("dig.wav", AW("dig you") + 0.05, 0.45)
+for i_ in range(4): _s("tick", AW("within ten") + 0.05 + 0.30 * i_, 0.30)
+_s("ding", AW("survive") + 0.1, 0.25)
+_s("whoosh", AW("then the odds"), 0.16, dur=0.8)
+_f("beacon.wav", AW("beacon") - 0.02, 0.55)
+_s("tick", AW("a probe") + 0.42, 0.45)
+_f("dig.wav", AW("and a shovel") + 0.05, 0.50)
+for ph_ in (("swim", 1), ("air pocket", 1), ("and never", 0)): _s("tick", AW(*ph_) + 0.02, 0.40)
+_s("ding", AW("alone") + 0.35, 0.22)
 if EC_T0:
-    _s("whoosh", EC_T0 - 0.05, 0.14); _s("pop", EC_T0 + 0.36, 0.24); _s("ding", EC_T0 + 0.72, 0.30)
+    _s("whoosh", EC_T0 - 0.05, 0.14); _s("tick", EC_T0 + 0.36, 0.35); _s("ding", EC_T0 + 0.72, 0.30)
